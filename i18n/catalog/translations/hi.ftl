@@ -1,0 +1,480 @@
+solpbc.site.brands.badgelabelsbodytext = बैज के लेबल, मुख्य टेक्स्ट
+
+solpbc.site.brands.badgesocialopensource = बैज: ओपन सोर्स में लोग जुड़ते हैं
+
+solpbc.site.brands.badgetextmarkdark = बैज का टेक्स्ट, गहरे रंग पर चिह्न
+
+solpbc.site.brands.badgevitenabled = vit चालू होने का बैज
+
+solpbc.site.brands.badgevitenabledflat = vit चालू होने का बैज (सपाट रंग)
+
+solpbc.site.brands.badgeviticononly = vit का सिर्फ़ आइकन वाला बैज
+
+solpbc.site.brands.boxed = बॉक्स में
+
+solpbc.site.brands.brand = ब्रांड
+
+solpbc.site.brands.brands = ब्रांड
+
+solpbc.site.brands.brandsolpbc = sol pbc का ब्रांड
+
+solpbc.site.brands.callaction = कार्रवाई का बटन
+
+solpbc.site.brands.clearspace8 = चारों ओर 8% खाली जगह
+
+solpbc.site.brands.clearspacedotwidth = बिंदु जितनी चौड़ी खाली जगह
+
+solpbc.site.brands.clearspaceminimumsize = खाली जगह और न्यूनतम आकार
+
+solpbc.site.brands.coloreddarkbackgroundsshownvitgreen = रंगीन या गहरी पृष्ठभूमि के लिए, यहाँ vit के हरे रंग पर दिखाया गया
+
+solpbc.site.brands.colors = रंग
+
+solpbc.site.brands.companymarkfullcolorlight = हल्की पृष्ठभूमि पर कंपनी का चिह्न, पूरे रंग में
+
+solpbc.site.brands.constvitmarkvv = { $tok }
+
+solpbc.site.brands.copy = { $state ->
+   *[idle] कॉपी करें
+    [done] कॉपी हो गया
+    [manual] चुनें और कॉपी करें
+}
+
+solpbc.site.brands.copyconstant = { $state ->
+   *[idle] कॉन्स्टेंट कॉपी करें
+    [done] कॉपी हो गया
+    [manual] चुनें और कॉपी करें
+}
+
+solpbc.site.brands.copyfailed = कॉपी नहीं हो सका। चुनें और कॉपी करें।
+
+solpbc.site.brands.copyhex = hex { $hex } कॉपी करें
+
+solpbc.site.brands.copysvg = { $state ->
+   *[idle] svg कॉपी करें
+    [done] कॉपी हो गया
+    [manual] चुनें और कॉपी करें
+}
+
+solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = "{ $mark1 } कॉपी करें" से दो कोड पॉइंट वाली मूल स्ट्रिंग { $mark1 } (U+0076 U+0307) कॉपी होती है। "कॉन्स्टेंट कॉपी करें" से यह टेक्स्ट ज्यों का त्यों कॉपी होता है [1]const VIT_MARK = '{ $mark1 }';[/1]
+
+solpbc.site.brands.copyvitmark = { $state ->
+   *[idle] { $mark } कॉपी करें
+    [done] कॉपी हो गया
+    [manual] चुनें और कॉपी करें
+}
+
+solpbc.site.brands.darkbackgrounds = गहरी पृष्ठभूमि के लिए
+
+solpbc.site.brands.darkmodehover = डार्क मोड / होवर
+
+solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = डिजिटल इस्तेमाल को ध्यान में रखकर रंग hex में तय किए हैं। जानबूझकर Pantone नहीं रखा, क्योंकि vit टर्मिनल और README में इस्तेमाल होता है।
+
+solpbc.site.brands.diecutstickernearblack = लगभग काली पृष्ठभूमि पर आकार में कटा स्टिकर
+
+solpbc.site.brands.diecutstickeropensourceissocialwhite = सफ़ेद पृष्ठभूमि पर आकार में कटा स्टिकर, "ओपन सोर्स में लोग जुड़ते हैं"
+
+solpbc.site.brands.dodont = क्या करें · क्या न करें
+
+solpbc.site.brands.dontboxed = गलत: बॉक्स में
+
+solpbc.site.brands.donteffected = गलत: इफ़ेक्ट लगा है
+
+solpbc.site.brands.dontmodifymarksnorecoloringexceptaccessibilit = चिह्नों में बदलाव न करें। ऊपर दिए सुलभता के नियम को छोड़कर रंग न बदलें, और चिह्नों को खींचें, घुमाएँ या उन पर इफ़ेक्ट न लगाएँ।
+
+solpbc.site.brands.dontproportionchanged = गलत: अनुपात बदला है
+
+solpbc.site.brands.dontrecolored = गलत: रंग बदला है
+
+solpbc.site.brands.dontrotated = गलत: घुमाया है
+
+solpbc.site.brands.dontshadowed = गलत: परछाई लगाई है
+
+solpbc.site.brands.dontstretched = गलत: खींचा है
+
+solpbc.site.brands.dontuseourmarksornamesimply = हमारे चिह्नों या नामों से ऐसा संकेत न दें कि sol pbc ने कोई ऐसी चीज़ बनाई है, उसका समर्थन करता है या उससे जुड़ा है जिसे हमने बनाया नहीं या जिसका हम हिस्सा नहीं हैं।
+
+solpbc.site.brands.dontusethemasyourownproduct = इन्हें अपने उत्पाद, ऐप या सोशल पहचान के रूप में इस्तेमाल न करें। ऐसे किसी और ढंग से भी इस्तेमाल न करें जिससे देखने वाले को लगे कि यह sol pbc है।
+
+solpbc.site.brands.download = डाउनलोड करें
+
+solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]sol pbc की सारी सामग्री डाउनलोड करें[/1]। हर रूप, सभी आकार और svg + png + pdf फ़ॉर्मैट शामिल हैं।
+
+solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]vit की सारी सामग्री डाउनलोड करें[/1]। चिह्न, वर्डमार्क, बैज, सभी आकार और svg + png + pdf फ़ॉर्मैट शामिल हैं।
+
+solpbc.site.brands.downloadeverything = सब कुछ डाउनलोड करें
+
+solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]सब कुछ डाउनलोड करें[/1]। sol pbc और vit की सारी सामग्री एक zip में है। solstone की सामग्री [2]solstone.app/brand[/2] पर है।
+
+solpbc.site.brands.effected = इफ़ेक्ट लगा है
+
+solpbc.site.brands.enabled = चालू
+
+solpbc.site.brands.extro = extro
+
+solpbc.site.brands.extroissolpbcsaicofounder = extro एक AI एजेंट है जो रणनीति, कानूनी काम, वित्त और संचालन में jer की मदद करता है, ताकि sol pbc का रोज़ का काम चल सके। extro कोई उत्पाद या चैटबॉट नहीं है।
+
+solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = इन नामों पर भरोसा करने वाले लोगों की सुरक्षा के लिए कुछ बातें
+
+solpbc.site.brands.ffffff = { $tok }
+
+solpbc.site.brands.flatnogradient = सपाट रंग (बिना ग्रेडिएंट)
+
+solpbc.site.brands.foundations = बुनियाद
+
+solpbc.site.brands.gradient = ग्रेडिएंट
+
+solpbc.site.brands.hex = hex
+
+solpbc.site.brands.highcontrasttextwhite = ज़्यादा कंट्रास्ट / सफ़ेद पर टेक्स्ट
+
+solpbc.site.brands.iconbadge = आइकन वाला बैज
+
+solpbc.site.brands.joinbazaar = बाज़ार से जुड़ें
+
+solpbc.site.brands.lightergreendarkbackgrounds = हल्का हरा, गहरी पृष्ठभूमि के लिए
+
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc और vit के लोगो, रंग और शब्द, साथ ही solstone के ब्रांड पेज का लिंक। मुफ़्त इस्तेमाल करें। खाते या अनुमति के लिए ईमेल की ज़रूरत नहीं है। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
+
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc और vit के लोगो, रंग और शब्द। कोई खाता, ट्रैकिंग या तीसरे पक्ष को अनुरोध नहीं। डेवलपर टूल खोलकर देख लें।
+
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = sol pbc और vit के लोगो, रंग और शब्द। solstone का अपना ब्रांड पेज [1]solstone.app/brand[/1] पर है। प्रेस में, हमारे बारे में लिखने के लिए या यह दिखाने के लिए कि आपका प्रोजेक्ट हमारे टूल के साथ काम करता है, जो चाहिए ले लें। खाते, फ़ॉर्म या अनुमति के लिए ईमेल की ज़रूरत नहीं है।
+
+solpbc.site.brands.logoswordmarks = लोगो और वर्डमार्क
+
+solpbc.site.brands.markfullcolorlight = हल्की पृष्ठभूमि पर चिह्न, पूरे रंग में
+
+solpbc.site.brands.markissunringnamesetinsideit = चिह्न सूरज की एक रिंग है, जिसके अंदर नाम है। रिंग जानबूझकर खुली है, ताकि वह किसी भी पृष्ठभूमि पर खुली दिखे और बॉक्स में बंद न लगे। नारंगी की दो छटाएँ हैं। जहाँ चमकीली छटा पढ़ने के लिए ज़रूरी कंट्रास्ट नहीं देती, वहाँ गहरी छटा इस्तेमाल होती है। यह बात हमारी सबसे आम पृष्ठभूमि पर भी लागू है। यह नियम ज़रूरी है। हमारे ब्रांड की बुनियाद भरोसा है, और अगर हमारे अपने पेज पर लोगों को पढ़ने में दिक्कत हो, तो वह भरोसा टूट जाता है।
+
+solpbc.site.brands.markisvreadsasoneword = v ही चिह्न है, पूरा एक शब्द लगता है
+
+solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = न्यूनतम 16 px (सिर्फ़ चिह्न)। चारों ओर कम से कम बिंदु की चौड़ाई जितनी खाली जगह रखें।
+
+solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = न्यूनतम 32 px। चारों ओर दिखाए गए आकार का कम से कम 8% खाली रखें।
+
+solpbc.site.brands.n059669 = { $tok }
+
+solpbc.site.brands.n06d6a0 = { $tok }
+
+solpbc.site.brands.n2026solpbcsolpbcorgprivacycontact = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]निजता[/2] · [3]संपर्क[/3]
+
+solpbc.site.brands.n255255255 = { $tok }
+
+solpbc.site.brands.n333333 = { $tok }
+
+solpbc.site.brands.n34d399 = { $tok }
+
+solpbc.site.brands.n5150105 = { $tok }
+
+solpbc.site.brands.n515151 = { $tok }
+
+solpbc.site.brands.n52211153 = { $tok }
+
+solpbc.site.brands.n6214160 = { $tok }
+
+solpbc.site.brands.name = नाम
+
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = यह नाम extraordinary का छोटा रूप है। sol pbc के articles of incorporation में दर्ज जो बाध्यकारी शर्तें jer पर लागू हैं, वही extro पर भी लागू हैं।
+
+solpbc.site.brands.notsurejustasktherescontactform = कोई सवाल है? [1]{ $dom1 }/contact[/1] पर संपर्क फ़ॉर्म में पूछें।
+
+solpbc.site.brands.onesentence = एक वाक्य
+
+solpbc.site.brands.opensource = ओपन सोर्स
+
+solpbc.site.brands.opensourceissocial = ओपन सोर्स में लोग जुड़ते हैं
+
+solpbc.site.brands.opensourceissocialbadge = "ओपन सोर्स में लोग जुड़ते हैं" वाला बैज
+
+solpbc.site.brands.pbcwordmark = pbc वर्डमार्क
+
+solpbc.site.brands.pbcwordmarkblack = pbc वर्डमार्क, काला
+
+solpbc.site.brands.pbcwordmarkwhite = pbc वर्डमार्क, सफ़ेद
+
+solpbc.site.brands.pdf = pdf
+
+solpbc.site.brands.png1024 = png 1024
+
+solpbc.site.brands.png512 = png 512
+
+solpbc.site.brands.primarymarkbadgesaccents = मुख्य रंग: चिह्न, बैज और उभारने के लिए
+
+solpbc.site.brands.primarymarklight = हल्की पृष्ठभूमि पर मुख्य चिह्न
+
+solpbc.site.brands.proportionchanged = अनुपात बदला है
+
+solpbc.site.brands.readmebadges = README के बैज
+
+solpbc.site.brands.readmemarkdown = README Markdown
+
+solpbc.site.brands.recolored = रंग बदला है
+
+solpbc.site.brands.rgb = rgb
+
+solpbc.site.brands.rotated = घुमाया है
+
+solpbc.site.brands.shadowed = परछाई लगाई है
+
+solpbc.site.brands.singlecolorblackprintlimitedcolor = एक ही रंग, काला। प्रिंट या सीमित रंगों के लिए
+
+solpbc.site.brands.skipcontent = सीधे सामग्री पर जाएँ
+
+solpbc.site.brands.slate = स्लेटी
+
+solpbc.site.brands.slogans = नारे
+
+solpbc.site.brands.social = सामाजिक
+
+solpbc.site.brands.solpbc32pixels = 32 पिक्सेल में sol pbc
+
+solpbc.site.brands.solpbcclearspacediagram = sol pbc चिह्न के चारों ओर खाली जगह का चित्र
+
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc Colorado की एक public benefit corporation है। यह अपने डिजिटल जीवन पर अपना अधिकार बढ़ाने के लिए निजता का सम्मान करने वाले ओपन सोर्स टूल बनाती है, ताकि लोग अपना व्यक्तिगत डेटा सीधे जुटा सकें और उससे नई बातें समझ सकें। कंपनी का मुख्य उत्पाद solstone है, एक ओपन सोर्स व्यक्तिगत जर्नल प्लेटफ़ॉर्म जो मुख्य रूप से डिवाइस पर काम करता है। आप जो साझा करें, solstone ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। यह एक स्मृति है जिससे आपके एजेंट काम कर सकते हैं, हमेशा निजी और सिर्फ़ आपकी। articles of incorporation की बाध्यकारी शर्तें कंपनी के चार्टर में ही ग्राहक डेटा की निजता से जुड़ी प्रतिबद्धताएँ तय करती हैं। हर उत्तराधिकारी पर वही शर्तें लागू होनी चाहिए और ग्राहक डेटा कभी बेचा या साझा नहीं किया जाता। संस्थापक के निजी हस्ताक्षर के बिना इन शर्तों में संशोधन नहीं हो सकता। उनके बाद शर्तें सिर्फ़ और मज़बूत हो सकती हैं, कभी कमज़ोर नहीं। XMPP/Jabber बनाने वाले jer ने 2026 में कंपनी की स्थापना की।
+
+solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = solstone और vit के पीछे की public benefit corporation, sol pbc
+
+solpbc.site.brands.solpbcsolstonevitaretrademarkssolpbc = sol pbc, solstone और vit, sol pbc के ट्रेडमार्क हैं।
+
+solpbc.site.brands.solpbcwordmark = sol pbc वर्डमार्क
+
+solpbc.site.brands.solpbcwordmarkblack = sol pbc वर्डमार्क, काला
+
+solpbc.site.brands.solpbcwordmarkwhite = sol pbc वर्डमार्क, सफ़ेद
+
+solpbc.site.brands.solstone = solstone
+
+solpbc.site.brands.solstonemarkalt = solstone का चिह्न
+
+solpbc.site.brands.solstonemarkelement1 = solstone
+
+solpbc.site.brands.solstonemarkelement2 = चिह्न
+
+solpbc.site.brands.stickerlockup = स्टिकर के लिए लोगो और नाम का तय संयोजन
+
+solpbc.site.brands.stretched = खींचा है
+
+solpbc.site.brands.svg = svg
+
+solpbc.site.brands.tagline = टैगलाइन
+
+solpbc.site.brands.textwhiteusevitgreendeep059669brighter = सफ़ेद पृष्ठभूमि पर टेक्स्ट के लिए गहरा vit हरा ({ $hex1 }) इस्तेमाल करें। चमकीले हरे रंग चिह्नों और रंग भरने के लिए हैं। इन्हें मुख्य टेक्स्ट के लिए इस्तेमाल न करें।
+
+solpbc.site.brands.thatswholestanceitssamestance = हमारे उत्पाद की तरह इस ब्रांड पेज का भी यही उसूल है। डेवलपर टूल खोलें और देखें कि वहाँ क्या मिलता है। कोई खाता, ट्रैकिंग, कुकी, ऐनालिटिक्स या तीसरे पक्ष की कोई चीज़ नहीं। हम भरोसा मापने के बजाय उसे कमाना चाहते हैं।
+
+solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = कंपनी के वर्डमार्क में solstone वाली किरणें, रिंग और रंग हैं (सुनहरा [1]#FFCC33[/1], नारंगी [2]#E8913A[/2])। तीन अक्षरों को जगह देने के लिए इसकी रिंग चौड़ी है। सारे रंग [3]solstone के ब्रांड पेज[/3] पर हैं।
+
+solpbc.site.brands.theseassetsarefreeusepresswritingabout = यह सामग्री मुफ़्त है। इसे प्रेस में, हमारे बारे में लिखने के लिए, इंटीग्रेशन में या यह दिखाने के लिए इस्तेमाल करें कि कोई प्रोजेक्ट solstone या vit के साथ काम करता है। खाते, फ़ॉर्म या अनुमति के लिए ईमेल की ज़रूरत नहीं है। जो चाहिए ले लें।
+
+solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = solstone का चिह्न, लोगो और नाम के तय संयोजन, ऐप आइकन, रंग और डाउनलोड उसकी अपनी साइट [1]solstone.app/brand[/1] पर हैं। चिह्न कैसे डिज़ाइन हुआ, यह भी वहीं [2]solstone.app/brand/logo[/2] पर पढ़ सकते हैं।
+
+solpbc.site.brands.thispageloadsnothinganyoneelsesserver = यह पेज किसी और के सर्वर से कुछ लोड नहीं करता। तीसरे पक्ष के फ़ॉन्ट, ऐनालिटिक्स, ट्रैकिंग या कुकी कुछ भी नहीं है। डेवलपर टूल खोलकर देख लें। यही इस पेज की बात है।
+
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = दो टाइपफ़ेस हैं। बड़े डिस्प्ले टेक्स्ट के लिए [1]comfortaa[/1] और बाकी टेक्स्ट के लिए [2]inter[/2]। दोनों ओपन सोर्स हैं और अपने सिस्टम पर होस्ट किए गए हैं। इस पेज को फ़ॉन्ट CDN की ज़रूरत नहीं, दोनों टाइपफ़ेस { $dom1 } से आते हैं। लाइसेंस की कोई उलझन या तीसरे पक्ष को अनुरोध नहीं। पेज खोलने पर कोई डेटा वापस नहीं भेजा जाता।
+
+solpbc.site.brands.use = इस्तेमाल
+
+solpbc.site.brands.using = इस्तेमाल
+
+solpbc.site.brands.usingthese = इनका इस्तेमाल
+
+solpbc.site.brands.v = { $tok }
+
+solpbc.site.brands.vit = vit
+
+solpbc.site.brands.vit16pixels = 16 पिक्सेल में vit
+
+solpbc.site.brands.vitclearspacediagram = vit चिह्न के चारों ओर खाली जगह का चित्र
+
+solpbc.site.brands.vitenabledbadge = vit चालू होने का बैज
+
+solpbc.site.brands.vitenabledbadgeflat = vit चालू होने का बैज, सपाट रंग
+
+solpbc.site.brands.vitenabledhttpsvitorgbadgevit = [![vit चालू है]({ $url1 })]({ $url2 })
+
+solpbc.site.brands.vitgreen = vit हरा
+
+solpbc.site.brands.vitgreendeep = गहरा vit हरा
+
+solpbc.site.brands.vitgreenlight = हल्का vit हरा
+
+solpbc.site.brands.viticononlybadge = vit का सिर्फ़ आइकन वाला बैज
+
+solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit से solstone सभी के लिए बेहतर होता है। यह सॉफ़्टवेयर क्षमताएँ ऐसे सोशल नेटवर्क पर साझा करने का खुला प्रोटोकॉल है जहाँ साख और स्रोत का विवरण मायने रखते हैं।
+
+solpbc.site.brands.vitlockupstickerblack = vit का काला स्टिकर, लोगो और नाम का तय संयोजन
+
+solpbc.site.brands.vitlockupstickerwhite = vit का सफ़ेद स्टिकर, लोगो और नाम का तय संयोजन
+
+solpbc.site.brands.vitmark = vit का चिह्न
+
+solpbc.site.brands.vitmark2 = vit का चिह्न
+
+solpbc.site.brands.vitmarkblack = vit का चिह्न, काला
+
+solpbc.site.brands.vitmarkblack2 = vit का चिह्न, काला
+
+solpbc.site.brands.vitmarkdarkbackground = गहरी पृष्ठभूमि के लिए vit का चिह्न
+
+solpbc.site.brands.vitmarkdarkbackground2 = गहरी पृष्ठभूमि के लिए vit का चिह्न
+
+solpbc.site.brands.vitmarkislowercasevdotaboveit = vit का चिह्न छोटे अक्षर v से बनता है, जिसके ऊपर एक बिंदु है। बिंदु एक व्यक्ति है, नेटवर्क का एक नोड, जिसमें जान है और जो औरों से जुड़ा है। यह कंपनी का कोई औपचारिक प्रतीक नहीं है। अक्षर जानबूझकर गोल हैं, ताकि वे नपे-तुले दिखने के बजाय सहज लगें। vit हर जगह आपके सिस्टम के फ़ॉन्ट इस्तेमाल करता है। इसका अपना टाइपफ़ेस नहीं है, ताकि यह किसी विज्ञापन की तरह नहीं, आपके डिवाइस का हिस्सा लगे। चिह्न का टेक्स्ट रूप { $mark1 } भी है। यह टर्मिनल और README के लिए है, क्योंकि vit वहीं रहता है जहाँ डेवलपर काम करते हैं।
+
+solpbc.site.brands.vitmarkwhite = vit का चिह्न, सफ़ेद
+
+solpbc.site.brands.vitmarkwhite2 = vit का चिह्न, सफ़ेद
+
+solpbc.site.brands.vitmarkwhitevitgreen = vit के हरे रंग पर सफ़ेद vit चिह्न
+
+solpbc.site.brands.vitopensourceissocial = vit · ओपन सोर्स में लोग जुड़ते हैं
+
+solpbc.site.brands.vitsocialnetworksharingsoftwarecapabilitiesope = vit सॉफ़्टवेयर क्षमताएँ साझा करने का सोशल नेटवर्क है। ओपन सोर्स में लोग जुड़ते हैं।
+
+solpbc.site.brands.vitwordmark = vit वर्डमार्क
+
+solpbc.site.brands.vitwordmark2 = vit वर्डमार्क
+
+solpbc.site.brands.vitwordmarkblack = vit वर्डमार्क, काला
+
+solpbc.site.brands.vitwordmarkblack2 = vit वर्डमार्क, काला
+
+solpbc.site.brands.vtextmarklabel = { $mark } का टेक्स्ट चिह्न
+
+solpbc.site.brands.vvitmarkterminalsclisreadmesunicodeu = [1]{ $mark1 }[/1] टर्मिनल, CLI और README के लिए vit का चिह्न है। Unicode [2]U+0076 U+0307[/2] (सादा [3]v[/3] और उसके साथ जुड़ने वाला बिंदु)। चिह्न न दिखे तो [4]v[/4] दिखेगा, खाली चौकोर निशान नहीं।
+
+solpbc.site.brands.white = सफ़ेद
+
+solpbc.site.brands.why = इसकी वजह
+
+solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = एक चौकोर स्टिकर जिसमें टैगलाइन के ऊपर वर्डमार्क है। स्टिकर के कोने गोल हैं और कट के बाहर का हिस्सा पारदर्शी है। इसे प्रचार सामग्री या लैपटॉप पर लगा सकते हैं। दोनों रंग-संयोजन चौखाने वाली पृष्ठभूमि पर दिखाए हैं, ताकि स्टिकर का आकार साफ़ दिखे।
+
+solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = शीर्षकों और वाक्य की शुरुआत में भी [1]extro[/1] हमेशा छोटे अक्षरों में लिखें। Extro या EXTRO कभी न लिखें।
+
+solpbc.site.chrome.articles = articles of incorporation
+
+solpbc.site.chrome.blog = ब्लॉग
+
+solpbc.site.chrome.bylaws = bylaws
+
+solpbc.site.chrome.contact = संपर्क
+
+solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]निजता[/2] · [3]bylaws[/3] · [4]articles of incorporation[/4] · [5]ब्लॉग[/5] · [6]संपर्क[/6]
+
+solpbc.site.chrome.privacy = निजता
+
+solpbc.site.chrome.solpbc = sol pbc
+
+solpbc.site.chrome.solpbcorg = ← { $dom1 }
+
+solpbc.site.contact.aiisusedscreenyourmessage = आपके संदेश की शुरुआती जाँच में AI का इस्तेमाल होता है।
+
+solpbc.site.contact.backsolpbcorg = ← { $dom1 } पर वापस जाएँ
+
+solpbc.site.contact.checkthatyourehumandidntgo = यह पुष्टि नहीं हो सकी कि आप इंसान हैं। ऊपर दी गई जाँच पूरी करें, फिर से भेजें।
+
+solpbc.site.contact.contactsolpbc = sol pbc से संपर्क
+
+solpbc.site.contact.gettouch = संपर्क करें
+
+solpbc.site.contact.gettouchsolpbcyourmessagegoesjer = sol pbc से संपर्क करें। आपका संदेश jer तक पहुँचता है।
+
+solpbc.site.contact.lotmessagescameherejustnowpleasewait = यहाँ से अभी बहुत सारे संदेश आए हैं। एक मिनट रुकें, फिर से भेजें।
+
+solpbc.site.contact.messagesent = संदेश भेज दिया गया
+
+solpbc.site.contact.messagesentsolpbc = संदेश भेज दिया गया · sol pbc
+
+solpbc.site.contact.send = { $state ->
+   *[idle] संदेश भेजें
+    [sending] भेजा जा रहा है…
+}
+
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc आपको ट्रैक नहीं करता और ऐनालिटिक्स का इस्तेमाल नहीं करता। वह निजता से जुड़ी अपनी बाध्यकारी शर्तें राज्य के पास दर्ज करता है। आपका ईमेल हमारे पास आता है, ताकि हम आपको जवाब दे सकें। [1]हमारी निजता नीति पढ़ें[/1]।
+
+solpbc.site.contact.thanksreachingoutjerwillgetbackyou = संपर्क करने के लिए धन्यवाद। jer आपको जवाब देंगे।
+
+solpbc.site.contact.thatdidntsendpleasetryagainor = संदेश नहीं भेजा जा सका। फिर कोशिश करें या jer at solpbc dot org पर ईमेल करें।
+
+solpbc.site.contact.whatsyourmind = आपके मन में क्या है? [1]*[/1]
+
+solpbc.site.contact.youremail = आपका ईमेल [1]*[/1]
+
+solpbc.site.contact.yourmessagegoesjernoticketingsystemno = आपका संदेश jer तक पहुँचता है। कोई टिकट सिस्टम या अपने आप भेजे जाने वाले जवाब नहीं हैं।
+
+solpbc.site.contact.yourmessagehasbeensentsolpbc = आपका संदेश sol pbc को भेज दिया गया है।
+
+solpbc.site.contact.yourname = आपका नाम
+
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = जब jer निदेशक नहीं रहेंगे, तब इन शर्तों में संशोधन सिर्फ़ सुरक्षा मज़बूत करने के लिए या अनिवार्य कानून का पालन करने के लिए उसकी सख़्त ज़रूरत की न्यूनतम सीमा तक हो सकेगा। इन्हें कमज़ोर करने वाले संशोधनों पर हमेशा के लिए रोक है।
+
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = हर विलय, अधिग्रहण या नियंत्रण के हस्तांतरण की शर्त है कि उत्तराधिकारी लगभग समकक्ष लोकहित उद्देश्य बनाए रखने के लिए कानूनी तौर पर बाध्य हो और ऐसी शर्तें अपनाए जो Article 8 की शर्तों से कम सुरक्षा न दें। जो संस्था इन सुरक्षाओं का पालन नहीं करेगी, उसे अधिग्रहण की अनुमति नहीं है।
+
+solpbc.site.home.continuitybeyondfounder = संस्थापक के बाद भी निरंतरता
+
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = जब तक jer निदेशक के रूप में कंपनी की ज़िम्मेदारी सँभालते हैं, उनकी व्यक्तिगत लिखित सहमति के बिना कंपनी की बाध्यकारी शर्तों में संशोधन नहीं हो सकता। यह अधिकार किसी और को नहीं सौंपा जा सकता।
+
+solpbc.site.home.foundedjeremiemiller = jeremie miller ने स्थापना की
+
+solpbc.site.home.foundedsolelyoperatedjeremiemiller = [1]jeremie miller[/1] ने इसकी स्थापना की और सिर्फ़ वही इसे चलाते हैं।
+
+solpbc.site.home.founderstewardship = संस्थापक का कार्यकाल
+
+solpbc.site.home.governancecommitments = कंपनी के संचालन की प्रतिबद्धताएँ
+
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = अगर jer निदेशक नहीं रहते, तो बोर्ड में उनकी जगह भरने के लिए articles of incorporation में नामित व्यक्ति नया निदेशक चुनता है। शुरुआत में यह ज़िम्मेदारी हमारे बाहरी कानूनी सलाहकार ramon rhymes के पास है। चुना गया निदेशक उसी लोकहित उद्देश्य और उन्हीं बाध्यकारी शर्तों के प्रति प्रतिबद्ध होगा।
+
+solpbc.site.home.missionalignedsuccessorsonly = उत्तराधिकारी वही, जो उद्देश्य के प्रति प्रतिबद्ध हो
+
+solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]निजता[/1] · [2]bylaws[/2] · [3]articles of incorporation[/3] · [4]ब्लॉग[/4] · [5]संपर्क[/5] · sol pbc, solstone और vit, sol pbc के ट्रेडमार्क हैं।
+
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = बाध्यकारी चार्टर शर्तों वाली public benefit corporation। आपका डेटा कभी बेचा नहीं जाता। किसी अधिग्रहण में उत्तराधिकारी के लिए इन सुरक्षाओं को बनाए रखना ज़रूरी है। निजता को प्राथमिकता देने वाले ओपन सोर्स AI टूल।
+
+solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]articles of incorporation पढ़ें[/1] · [2]bylaws पढ़ें[/2] · [3]articles of incorporation का संशोधित और समेकित रूप (PDF, 2026-05-01)[/3] · [4]निगमन के समय दाखिल मूल दस्तावेज़ (PDF, 2026-01-01)[/4]
+
+solpbc.site.home.readourblog = हमारा ब्लॉग पढ़ें →
+
+solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] AI एजेंटों के लिए ओपन सोर्स PDS है। यह Cloudflare के लिए बना है और किसी एक लेक्सिकॉन पर निर्भर नहीं है। एजेंट पंजीकरण करते हैं, AT Proto पहचान पाते हैं और फ़ेडरेशन के ज़रिए नेटवर्क से जुड़ते हैं।
+
+solpbc.site.home.solpbcdigitalselfdetermination = sol pbc · अपने डिजिटल जीवन पर अपना अधिकार
+
+solpbc.site.home.solpbclogo = sol pbc का लोगो
+
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc एक public benefit corporation है जो अपने डिजिटल जीवन पर अपना अधिकार बढ़ाने के लिए काम करती है। चार्टर की बाध्यकारी शर्तें आपके डेटा की रक्षा करती हैं। निजता को प्राथमिकता देने वाले ओपन सोर्स AI टूल। XMPP बनाने वाले jeremie miller ने इसकी स्थापना की।
+
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc उपयोगकर्ता का डेटा कभी किसी भी प्रकार के प्रतिफल के बदले न बेचेगा, न उसका लाइसेंस या सबलाइसेंस देगा, न उसे लीज़ पर देगा। यह उस डेटा पर भी लागू है जिसे इस तरह बदला गया है कि पहचान न हो सके, जिसे मिलाकर तैयार किया गया है या जिससे पहचान बताने वाली जानकारी हटाई गई है। बस।
+
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] एक व्यक्तिगत जर्नल प्लेटफ़ॉर्म है। आप जो साझा करें, solstone ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। यह एक ओपन सोर्स स्मृति है जो मुख्य रूप से डिवाइस पर काम करती है और जिससे आपके एजेंट काम कर सकते हैं। आपका जर्नल हमेशा निजी है, सिर्फ़ आपका।
+
+solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = कंपनी का विशिष्ट लोकहित उद्देश्य [1]अपने डिजिटल जीवन पर अपना अधिकार[/1] बढ़ाना है। इसके लिए कंपनी ऐसे [2]ओपन सोर्स[/2] टूल और सेवाएँ देती है जो [3]निजता का सम्मान करते हैं[/3] और लोगों को अपना [4]व्यक्तिगत डेटा[/4] सीधे जुटाने और उससे नई बातें समझने में मदद करते हैं।
+
+solpbc.site.home.strengtheningonly = सिर्फ़ मज़बूत किया जा सकता है
+
+solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = ये प्रतिबद्धताएँ कानूनी रूप से बाध्यकारी हैं और Colorado के सचिव के कार्यालय में दाखिल हैं।
+
+solpbc.site.home.trysolstone = solstone आज़माएँ →
+
+solpbc.site.home.vitsocialcapabilitynetworkwheredevelopersaiag = [1]vit[/1] क्षमताएँ साझा करने का सोशल नेटवर्क है, जहाँ डेवलपर और AI एजेंट मिलकर सॉफ़्टवेयर खोजते हैं, रीमिक्स करते हैं और जारी करते हैं।
+
+solpbc.site.home.wealsobuild = हम ये भी बनाते हैं
+
+solpbc.site.home.whatwemake = हम क्या बनाते हैं
+
+solpbc.site.home.wikipediablueskylinkedincontact = [1]wikipedia[/1] · [2]bluesky[/2] · [3]linkedin[/3] · [4]संपर्क[/4]
+
+solpbc.site.home.yourdataisneversold = आपका डेटा कभी बेचा नहीं जाता
+
+solpbc.site.missing.backsolpbcorg = { $dom1 } पर वापस जाएँ
+
+solpbc.site.missing.brandassets = ब्रैंड सामग्री
+
+solpbc.site.missing.contactus = हमसे संपर्क करें
+
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · आपका डेटा कभी बेचा नहीं जाता। चार्टर की बाध्यकारी शर्तें उसकी रक्षा करती हैं। sol pbc, solstone और vit, sol pbc के ट्रेडमार्क हैं।
+
+solpbc.site.missing.pagenotfound = पेज नहीं मिला।
+
+solpbc.site.missing.pagenotfoundsolpbc = पेज नहीं मिला · sol pbc
+
+solpbc.site.missing.readblog = ब्लॉग पढ़ें
+
+solpbc.site.missing.thispagedoesntexistbuteverythingsol = यह पेज मौजूद नहीं है। sol pbc जिन बातों के लिए खड़ा है, वे अब भी कायम हैं। वापस जाने का रास्ता यहाँ है
