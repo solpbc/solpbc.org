@@ -2,7 +2,7 @@ solpbc.site.brands.badgelabelsbodytext = బ్యాడ్జ్ లేబు�
 
 solpbc.site.brands.badgesocialopensource = badge-social-open-source
 
-solpbc.site.brands.badgetextmarkdark = బ్యాడ్జ్ టెక్స్ట్, ముదురుపై మార్క్
+solpbc.site.brands.badgetextmarkdark = బ్యాడ్జ్ వచనం, ముదురు నేపథ్యంపై చిహ్నం
 
 solpbc.site.brands.badgevitenabled = badge-vit-enabled
 
@@ -30,7 +30,7 @@ solpbc.site.brands.coloreddarkbackgroundsshownvitgreen = రంగు / ము�
 
 solpbc.site.brands.colors = రంగులు
 
-solpbc.site.brands.companymarkfullcolorlight = కంపెనీ మార్క్, పూర్తి రంగు — లేత నేపథ్యంపై
+solpbc.site.brands.companymarkfullcolorlight = కంపెనీ చిహ్నం, పూర్తి రంగుల్లో లేత నేపథ్యంపై
 
 solpbc.site.brands.constvitmarkvv = { $tok }
 
@@ -56,7 +56,7 @@ solpbc.site.brands.copysvg = { $state ->
     [manual] ఎంచుకుని కాపీ చేయండి
     }
 
-solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = { $mark1 } కాపీ అక్షరాలా రెండు కోడ్‌పాయింట్‌ల స్ట్రింగ్‌ను కాపీ చేస్తుంది, అది { $mark1 } (U+0076 U+0307). కాంస్టంట్ కాపీ అక్షరాలా ఈ టెక్స్ట్‌ను కాపీ చేస్తుంది: [1]const VIT_MARK = '{ $mark1 }';[/1]
+solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = "{ $mark1 } కాపీ చేయండి" బటన్ { $mark1 } అనే రెండు కోడ్‌పాయింట్‌ల స్ట్రింగ్‌ను యథాతథంగా కాపీ చేస్తుంది (U+0076 U+0307). "కాంస్టంట్ కాపీ చేయండి" బటన్ ఈ వచనాన్ని యథాతథంగా కాపీ చేస్తుంది: [1]const VIT_MARK = '{ $mark1 }';[/1]
 
 solpbc.site.brands.copyvitmark = { $state ->
    *[idle] { $mark } కాపీ చేయండి
@@ -68,7 +68,7 @@ solpbc.site.brands.darkbackgrounds = ముదురు నేపథ్యాల
 
 solpbc.site.brands.darkmodehover = డార్క్-మోడ్ / హోవర్
 
-solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = hex‌లో నిర్వచించబడింది, డిజిటల్ ఫస్ట్ — Pantone లేదు, డిజైన్ ప్రకారం (vit టర్మినల్‌ల్లోనూ readme‌ల్లోనూ ఉంటుంది).
+solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = hexలో నిర్వచించారు, ప్రధానంగా డిజిటల్ వాడకం కోసమే. అందుకే Pantone లేదు. vit టర్మినల్‌ల్లోనూ readmeల్లోనూ ఉంటుంది.
 
 solpbc.site.brands.diecutstickernearblack = డై-కట్ స్టిక్కర్ — దాదాపు నలుపుపై
 
@@ -78,9 +78,9 @@ solpbc.site.brands.dodont = చేయండి · చేయకండి
 
 solpbc.site.brands.dontboxed = చేయకండి: పెట్టెలో
 
-solpbc.site.brands.donteffected = చేయకండి: ఎఫెక్ట్ వేసిన
+solpbc.site.brands.donteffected = చేయకండి: ఎఫెక్ట్‌లు జోడించడం
 
-solpbc.site.brands.dontmodifymarksnorecoloringexceptaccessibilit = మార్క్‌లను మార్చకండి — రంగు మార్చడం (పైన ఉన్న యాక్సెసిబిలిటీ నియమం తప్ప), సాగదీయడం, తిప్పడం, లేదా ఎఫెక్ట్‌లు జోడించడం లేదు
+solpbc.site.brands.dontmodifymarksnorecoloringexceptaccessibilit = చిహ్నాలను మార్చకండి. రంగు మార్చకండి (పైన చెప్పిన యాక్సెసిబిలిటీ నియమం తప్ప), సాగదీయకండి, తిప్పకండి, ఎఫెక్ట్‌లు జోడించకండి
 
 solpbc.site.brands.dontproportionchanged = చేయకండి: నిష్పత్తి మార్చిన
 
@@ -92,27 +92,27 @@ solpbc.site.brands.dontshadowed = చేయకండి: నీడ వేసి�
 
 solpbc.site.brands.dontstretched = చేయకండి: సాగదీసిన
 
-solpbc.site.brands.dontuseourmarksornamesimply = మేము నిర్మించని లేదా మేము భాగం కాని దాన్ని sol pbc నిర్మించిందని, ఆమోదించిందని, లేదా దానితో అనుబంధముందని సూచించేందుకు మా మార్క్‌లను లేదా పేర్లను వాడకండి
+solpbc.site.brands.dontuseourmarksornamesimply = మేము తయారు చేయని లేదా మాకు సంబంధం లేని దాన్ని sol pbc తయారు చేసిందని, ఆమోదించిందని లేదా దానితో అనుబంధం ఉందని సూచించడానికి మా చిహ్నాలు, పేర్లు వాడకండి
 
-solpbc.site.brands.dontusethemasyourownproduct = వాటిని మీ సొంత ఉత్పత్తిగా, యాప్‌గా, లేదా సామాజిక గుర్తింపుగా వాడకండి, లేదా సహేతుకమైన వ్యక్తి "ఇది sol pbc" అని చదివే ఏ విధంగానైనా వాడకండి
+solpbc.site.brands.dontusethemasyourownproduct = వాటిని మీ సొంత ఉత్పత్తి, యాప్ లేదా సోషల్ మీడియా గుర్తింపుగా వాడకండి. చూసినవారు "ఇది sol pbc" అని సహజంగా అనుకునేలా కూడా వాడకండి
 
 solpbc.site.brands.download = డౌన్‌లోడ్
 
-solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]sol pbc అంతా డౌన్‌లోడ్ చేయండి[/1] — ప్రతి వేరియంట్, పూర్తి సైజు ల్యాడర్, svg + png + pdf.
+solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]sol pbc అసెట్‌లన్నీ డౌన్‌లోడ్ చేయండి[/1] — అన్ని వేరియంట్‌లు, అన్ని పరిమాణాలు, svg + png + pdf.
 
-solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]vit అంతా డౌన్‌లోడ్ చేయండి[/1] — మార్క్‌లు, వర్డ్‌మార్క్, బ్యాడ్జ్‌లు, పూర్తి సైజు ల్యాడర్, svg + png + pdf.
+solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]vit అసెట్‌లన్నీ డౌన్‌లోడ్ చేయండి[/1] — చిహ్నాలు, వర్డ్‌మార్క్, బ్యాడ్జ్‌లు, అన్ని పరిమాణాలు, svg + png + pdf.
 
 solpbc.site.brands.downloadeverything = అంతా డౌన్‌లోడ్ చేయండి
 
-solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]అంతా డౌన్‌లోడ్ చేయండి[/1]: sol pbc మరియు vit అసెట్‌లన్నీ ఒకే zip‌లో. solstone యొక్కవి [2]solstone.app/brand[/2] వద్ద ఉన్నాయి.
+solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]అంతా డౌన్‌లోడ్ చేయండి[/1]: sol pbc, vit అసెట్‌లన్నీ ఒకే zipలో. solstone అసెట్‌లు [2]solstone.app/brand[/2]లో ఉన్నాయి.
 
-solpbc.site.brands.effected = ఎఫెక్ట్ వేసిన
+solpbc.site.brands.effected = ఎఫెక్ట్‌లు జోడించినది
 
 solpbc.site.brands.enabled = ఎనేబుల్
 
 solpbc.site.brands.extro = extro
 
-solpbc.site.brands.extroissolpbcsaicofounder = extro అనేది రోజూ, వ్యూహం, లీగల్, ఫైనాన్స్ మరియు ఆపరేషన్స్ అంతటా, jer‌కు sol pbc‌ను నడపడంలో సహాయపడే AI ఏజెంట్. వారు ఉత్పత్తి కాదు, చాట్‌బాట్ కాదు.
+solpbc.site.brands.extroissolpbcsaicofounder = extro ఒక AI ఏజెంట్. sol pbc రోజువారీ నిర్వహణలో, వ్యూహం, న్యాయ వ్యవహారాలు, ఆర్థిక వ్యవహారాలు, కార్యకలాపాల్లో jer‌కు తోడ్పడుతుంది. ఇది ఉత్పత్తి కాదు, చాట్‌బాట్ కాదు.
 
 solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = ఈ పేర్లను నమ్మే వ్యక్తులను కాపాడటానికి కొన్ని విషయాలు:
 
@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = గ్రేడియంట్
 
 solpbc.site.brands.hex = hex
 
-solpbc.site.brands.highcontrasttextwhite = హై-కాంట్రాస్ట్ / తెలుపుపై టెక్స్ట్
+solpbc.site.brands.highcontrasttextwhite = అధిక కాంట్రాస్ట్ / తెలుపుపై వచనం
 
 solpbc.site.brands.iconbadge = ఐకాన్ బ్యాడ్జ్
 
@@ -134,21 +134,21 @@ solpbc.site.brands.joinbazaar = బజార్‌లో చేరండి
 
 solpbc.site.brands.lightergreendarkbackgrounds = లేత ఆకుపచ్చ — ముదురు నేపథ్యాలకు
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc మరియు vit కోసం లోగోలు, రంగులు, మరియు పదాలు, మరియు solstone బ్రాండ్ పేజీకి ఒక లింక్. ఉచితంగా వాడుకోవచ్చు, ఖాతా లేదు, అనుమతి ఈమెయిల్ లేదు. ఈ పేజీ మరెవరి సర్వర్ నుండీ ఏమీ లోడ్ చేయదు.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc, vit లోగోలు, రంగులు, పదాలు, అలాగే solstone బ్రాండ్ పేజీకి లింక్. వీటిని స్వేచ్ఛగా వాడవచ్చు. ఇందుకు ఖాతా అవసరం లేదు, ఈమెయిల్ ద్వారా అనుమతీ అడగక్కర్లేదు. ఈ పేజీ వేరెవరి సర్వర్ నుంచీ ఏదీ లోడ్ చేయదు.
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc మరియు vit కోసం లోగోలు, రంగులు, మరియు పదాలు. ఖాతా లేదు, ట్రాకింగ్ లేదు, మూడో పక్ష అభ్యర్థనలు లేవు. డెవలపర్ టూల్స్ తెరిచి సరిచూడండి.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc, vit లోగోలు, రంగులు, పదాలు. ఖాతా లేదు, ట్రాకింగ్ లేదు, మూడో పక్షాలకు అభ్యర్థనలు వెళ్లవు. డెవలపర్ టూల్‌లు తెరిచి సరిచూడండి.
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = sol pbc మరియు vit కోసం లోగోలు, రంగులు, మరియు పదాలు. solstone సొంత బ్రాండ్ పేజీ [1]solstone.app/brand[/1] వద్ద ఉంది. మీకు కావలసినది తీసుకోండి: ప్రెస్‌కు, మా గురించి రాయడానికి, మీ ప్రాజెక్ట్ మా సాధనాలతో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారమ్ లేదు, అనుమతి ఈమెయిల్ లేదు.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = sol pbc, vit లోగోలు, రంగులు, పదాలు. solstoneకు [1]solstone.app/brand[/1]లో సొంత బ్రాండ్ పేజీ ఉంది. ప్రెస్ కోసం, మా గురించి రాయడానికి, మీ ప్రాజెక్ట్ మా సాధనాలతో పనిచేస్తుందని చూపించడానికి మీకు కావలసినవి తీసుకోండి. ఖాతా అవసరం లేదు, ఫారమ్ నింపక్కర్లేదు, ఈమెయిల్ ద్వారా అనుమతీ అడగక్కర్లేదు.
 
 solpbc.site.brands.logoswordmarks = లోగోలు & వర్డ్‌మార్క్‌లు
 
-solpbc.site.brands.markfullcolorlight = మార్క్, పూర్తి రంగు — లేత నేపథ్యంపై
+solpbc.site.brands.markfullcolorlight = చిహ్నం, పూర్తి రంగుల్లో లేత నేపథ్యంపై
 
-solpbc.site.brands.markissunringnamesetinsideit = మార్క్ అనేది లోపల పేరు అమర్చిన సూర్య వలయం. వలయం ఉద్దేశపూర్వకంగా తెరిచి ఉంటుంది — ఏ నేపథ్యంపైనైనా ఊపిరి పీల్చుతుంది, పెట్టెలో కూర్చోకుండా. నారింజకు ఒక విలువ కాదు, రెండు: ప్రకాశవంతమైనది యాక్సెసిబిలిటీ కాంట్రాస్ట్‌లో విఫలం అయ్యే ప్రతిచోటా, మా అత్యంత సాధారణ నేపథ్యంపైతో సహా, మేము ముదురు నారింజకు దిగుతాం. ఆ నియమం ఐచ్ఛికం కాదు. బ్రాండ్ విలువ నమ్మకం, మరియు బ్రాండ్ స్వంత ఉపరితలమే చదవడానికి ప్రయత్నించే వ్యక్తులను విఫలం చేసే క్షణమే నమ్మకం కూలిపోతుంది.
+solpbc.site.brands.markissunringnamesetinsideit = చిహ్నం ఒక సూర్య వలయం. దాని లోపల పేరు ఉంటుంది. ఏ నేపథ్యంపైనైనా పెట్టెలో ఇమిడిపోయినట్టు కనిపించకుండా వలయాన్ని ఉద్దేశపూర్వకంగా తెరిచి ఉంచాం. నారింజ రంగుకు రెండు విలువలు ఉన్నాయి. ప్రకాశవంతమైన నారింజ చదవడానికి కావలసిన యాక్సెసిబిలిటీ కాంట్రాస్ట్ ఇవ్వని చోట ముదురు నారింజ వాడతాం. మేము ఎక్కువగా వాడే నేపథ్యానికీ ఇదే వర్తిస్తుంది. ఈ నియమం తప్పనిసరి. నమ్మకమే బ్రాండ్ విలువ. బ్రాండ్ డిజైన్ చదవడానికి అడ్డుగా మారిన క్షణమే ఆ నమ్మకం పోతుంది.
 
-solpbc.site.brands.markisvreadsasoneword = మార్క్ అంటే v — ఒకే పదంగా చదవబడుతుంది
+solpbc.site.brands.markisvreadsasoneword = v అక్షరమే చిహ్నం — అంతా ఒకే పదంగా చదవొచ్చు
 
-solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = కనిష్టం 16 px (మార్క్ మాత్రమే). క్లియర్‌స్పేస్: అన్ని వైపులా కనీసం చుక్క వెడల్పు.
+solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = కనీసం 16 px (చిహ్నం మాత్రమే). క్లియర్‌స్పేస్: ప్రతి వైపునా కనీసం చుక్క వెడల్పు.
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = కనిష్టం 32 px. క్లియర్‌స్పేస్: చూపించే పరిమాణంలో కనీసం 8%, అన్ని వైపులా.
 
@@ -198,9 +198,9 @@ solpbc.site.brands.png1024 = png 1024
 
 solpbc.site.brands.png512 = png 512
 
-solpbc.site.brands.primarymarkbadgesaccents = ప్రాథమిక — మార్క్, బ్యాడ్జ్‌లు, యాక్సెంట్‌లు
+solpbc.site.brands.primarymarkbadgesaccents = ప్రధాన రంగు — చిహ్నం, బ్యాడ్జ్‌లు, యాక్సెంట్‌లు
 
-solpbc.site.brands.primarymarklight = ప్రాథమిక మార్క్ — లేత నేపథ్యంపై
+solpbc.site.brands.primarymarklight = ప్రధాన చిహ్నం — లేత నేపథ్యంపై
 
 solpbc.site.brands.proportionchanged = నిష్పత్తి మార్చిన
 
@@ -224,7 +224,7 @@ solpbc.site.brands.slate = స్లేట్
 
 solpbc.site.brands.slogans = స్లోగన్‌లు
 
-solpbc.site.brands.social = సోషల్
+solpbc.site.brands.social = సామాజికం
 
 solpbc.site.brands.solpbc32pixels = 32 పిక్సెల్‌ల వద్ద sol pbc
 
@@ -244,11 +244,11 @@ solpbc.site.brands.solpbcwordmarkwhite = sol pbc వర్డ్‌మార్�
 
 solpbc.site.brands.solstone = solstone
 
-solpbc.site.brands.solstonemarkalt = solstone మార్క్
+solpbc.site.brands.solstonemarkalt = solstone చిహ్నం
 
 solpbc.site.brands.solstonemarkelement1 = solstone
 
-solpbc.site.brands.solstonemarkelement2 = మార్క్
+solpbc.site.brands.solstonemarkelement2 = చిహ్నం
 
 solpbc.site.brands.stickerlockup = స్టిక్కర్ లాకప్
 
@@ -258,19 +258,19 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = ట్యాగ్‌లైన్
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = తెలుపుపై టెక్స్ట్‌కు vit ఆకుపచ్చ లోతు వాడండి ({ $hex1 }) — ప్రకాశవంతమైన ఆకుపచ్చలు మార్క్‌లకు మరియు ఫిల్‌లకు, body టెక్స్ట్‌కు కాదు.
+solpbc.site.brands.textwhiteusevitgreendeep059669brighter = తెలుపు నేపథ్యంపై వచనానికి vit ఆకుపచ్చ లోతు ({ $hex1 }) వాడండి. ప్రకాశవంతమైన ఆకుపచ్చ రంగులు చిహ్నాలు, ఫిల్‌లకు మాత్రమే, ప్రధాన వచనానికి కాదు.
 
-solpbc.site.brands.thatswholestanceitssamestance = అదే మొత్తం వైఖరి, మరియు అది ఉత్పత్తి వైఖరియే: డెవలపర్ టూల్స్ తెరిచి చూస్తే ఏమీ దొరకని బ్రాండ్ పేజీ. ఖాతా లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు, అనలిటిక్స్ లేదు, మూడో పక్షం ఏదీ లేదు. దాన్ని కొలవడం కంటే సంపాదించడమే మాకు ఇష్టం.
+solpbc.site.brands.thatswholestanceitssamestance = ఇదే మా వైఖరి. ఉత్పత్తికీ ఇదే వర్తిస్తుంది. ఈ బ్రాండ్ పేజీలో డెవలపర్ టూల్‌లు తెరిస్తే ఇవేవీ కనిపించవు. ఖాతా లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు, అనలిటిక్స్ లేదు, మూడో పక్షం నుంచి ఏదీ లేదు. నమ్మకాన్ని కొలవడం కంటే సంపాదించుకోవడమే మాకు ముఖ్యం.
 
-solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = కంపెనీ వర్డ్‌మార్క్ solstone యొక్క కిరణాలను, వలయాన్ని, పాలెట్‌ను పంచుకుంటుంది (బంగారం [1]#FFCC33[/1], నారింజ [2]#E8913A[/2]), ఒక తేడాతో: మూడు అక్షరాల గ్లిఫ్‌ను పట్టుకోవడానికి వలయం వెడల్పుగా ఉంటుంది. పూర్తి పాలెట్ [3]solstone బ్రాండ్ పేజీ[/3]పై ఉంది.
+solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = కంపెనీ వర్డ్‌మార్క్‌లో solstoneలోని అవే కిరణాలు, వలయం, రంగుల పాలెట్ ఉంటాయి (బంగారు రంగు [1]#FFCC33[/1], నారింజ [2]#E8913A[/2]). ఒక్క తేడా ఉంది: మూడు అక్షరాల గ్లిఫ్ పట్టేలా వలయం వెడల్పుగా ఉంటుంది. పూర్తి పాలెట్ [3]solstone బ్రాండ్ పేజీలో[/3] ఉంది.
 
 solpbc.site.brands.theseassetsarefreeusepresswritingabout = ఈ అసెట్‌లు ఉచితంగా వాడుకోవచ్చు — ప్రెస్‌కు, మా గురించి రాయడానికి, ఇంటిగ్రేషన్‌లకు, మరియు ఒక ప్రాజెక్ట్ solstone లేదా vit‌తో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారమ్ లేదు, అనుమతి ఈమెయిల్ లేదు. మీకు కావలసినది తీసుకోండి.
 
-solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = solstone మార్క్, లాకప్‌లు, యాప్ ఐకాన్, రంగులు మరియు డౌన్‌లోడ్‌లు solstone సొంత సైట్‌లో ఉన్నాయి: [1]solstone.app/brand[/1]. మార్క్ డిజైన్ కథ కూడా అక్కడే: [2]solstone.app/brand/logo[/2].
+solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = solstone చిహ్నం, లాకప్‌లు, యాప్ ఐకాన్, రంగులు, డౌన్‌లోడ్‌లు అన్నీ solstone సొంత సైట్‌లో ఉన్నాయి: [1]solstone.app/brand[/1]. చిహ్నం డిజైన్ కథ కూడా అక్కడే ఉంది: [2]solstone.app/brand/logo[/2].
 
 solpbc.site.brands.thispageloadsnothinganyoneelsesserver = ఈ పేజీ మరెవరి సర్వర్ నుండీ ఏమీ లోడ్ చేయదు: మూడో పక్ష ఫాంట్‌లు లేవు, అనలిటిక్స్ లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు. డెవలపర్ టూల్స్ తెరిచి సరిచూడండి. అదే మొత్తం ఉద్దేశం.
 
-solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = రెండు టైప్‌ఫేస్‌లు: display కోసం [1]comfortaa[/1], టెక్స్ట్ కోసం [2]inter[/2]. రెండూ ఓపెన్ సోర్స్, స్వయంగా హోస్ట్ చేసినవి — ఈ పేజీ వాటిని ఫాంట్ CDN నుండి కాదు, { $dom1 } నుండి అందిస్తుంది. లైసెన్సింగ్ సంక్లిష్టత లేదు, మూడో పక్ష అభ్యర్థన లేదు, పేజీ లోడ్ అయినప్పుడు ఇంటికి ఫోన్ చేసేది ఏమీ లేదు.
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = రెండు టైప్‌ఫేస్‌లు: display కోసం [1]comfortaa[/1], వచనం కోసం [2]inter[/2]. రెండూ ఓపెన్ సోర్స్, స్వయంగా హోస్ట్ చేసినవి. ఈ పేజీ వాటిని ఫాంట్ CDN నుంచి కాకుండా { $dom1 } నుంచి అందిస్తుంది. లైసెన్స్ చిక్కులు లేవు, మూడో పక్షాలకు అభ్యర్థనలు వెళ్లవు. పేజీ లోడ్ అయినప్పుడు ఏదీ తన సర్వర్‌కు సమాచారం తిరిగి పంపదు.
 
 solpbc.site.brands.use = వాడకం
 
@@ -306,21 +306,21 @@ solpbc.site.brands.vitlockupstickerblack = vit-lockup-sticker-black
 
 solpbc.site.brands.vitlockupstickerwhite = vit-lockup-sticker-white
 
-solpbc.site.brands.vitmark = vit మార్క్
+solpbc.site.brands.vitmark = vit చిహ్నం
 
 solpbc.site.brands.vitmark2 = vit-mark
 
-solpbc.site.brands.vitmarkblack = vit మార్క్, నలుపు
+solpbc.site.brands.vitmarkblack = vit చిహ్నం, నలుపు
 
 solpbc.site.brands.vitmarkblack2 = vit-mark, నలుపు
 
-solpbc.site.brands.vitmarkdarkbackground = vit మార్క్, ముదురు నేపథ్యం
+solpbc.site.brands.vitmarkdarkbackground = vit చిహ్నం, ముదురు నేపథ్యంపై
 
 solpbc.site.brands.vitmarkdarkbackground2 = vit-mark, ముదురు నేపథ్యం
 
-solpbc.site.brands.vitmarkislowercasevdotaboveit = vit మార్క్ అనేది పైన చుక్క ఉన్న చిన్న అక్షరం v. చుక్క ఒక వ్యక్తి — ఒక నోడ్, సజీవంగా సామాజికంగా ఉన్నది, కార్పొరేట్ గ్లిఫ్ కాదు. అక్షర రూపాలు ఉద్దేశపూర్వకంగా గుండ్రం: స్నేహంగా, ఖచ్చితంగా కాదు. vit ప్రతిచోటా మీ సిస్టమ్ ఫాంట్‌లను వాడుతుంది, కస్టమ్ టైప్‌ఫేస్ లేదు — అది మీ మెషీన్‌కు స్థానికంగా అనిపించాలి, మీపై మార్కెట్ చేసే ఉత్పత్తిలా కాదు. మార్క్‌కు టెక్స్ట్ రూపం కూడా ఉంది, { $mark1 }, టర్మినల్‌లకు మరియు readme‌లకు, ఎందుకంటే vit డెవలపర్‌లు పని చేసే చోట ఉంటుంది.
+solpbc.site.brands.vitmarkislowercasevdotaboveit = vit చిహ్నం పైన చుక్క ఉన్న చిన్న అక్షరం v. చుక్క ఒక వ్యక్తిని సూచిస్తుంది: సజీవమైన, ఇతరులతో కలిసే నోడ్, కంపెనీ గ్లిఫ్ కాదు. అక్షరాలను కావాలనే గుండ్రంగా తీర్చిదిద్దాం. అవి స్నేహపూర్వకంగా కనిపించాలి, కచ్చితమైన గీతల్లా కాదు. vit అన్నిచోట్లా మీ సిస్టమ్ ఫాంట్‌లనే వాడుతుంది. ప్రత్యేక టైప్‌ఫేస్ లేదు. మీ కంప్యూటర్‌లో సహజంగా కలిసిపోవాలి, మీకు అమ్మాలని చూపించే ఉత్పత్తిలా కనిపించకూడదు. డెవలపర్‌లు పని చేసే టర్మినల్‌లు, readmeల కోసం చిహ్నానికి వచన రూపం కూడా ఉంది: { $mark1 }.
 
-solpbc.site.brands.vitmarkwhite = vit మార్క్, తెలుపు
+solpbc.site.brands.vitmarkwhite = vit చిహ్నం, తెలుపు
 
 solpbc.site.brands.vitmarkwhite2 = vit-mark, తెలుపు
 
@@ -338,15 +338,15 @@ solpbc.site.brands.vitwordmarkblack = vit వర్డ్‌మార్క్, 
 
 solpbc.site.brands.vitwordmarkblack2 = vit-wordmark, నలుపు
 
-solpbc.site.brands.vtextmarklabel = { $mark } టెక్స్ట్ మార్క్
+solpbc.site.brands.vtextmarklabel = { $mark } వచన చిహ్నం
 
-solpbc.site.brands.vvitmarkterminalsclisreadmesunicodeu = [1]{ $mark1 }[/1] — టర్మినల్‌లు, CLI‌లు, మరియు readme‌ల కోసం vit మార్క్. యూనికోడ్ [2]U+0076 U+0307[/2] (ఒక సాదా [3]v[/3] మరియు కలిపే చుక్క). అత్యంత చెడు ఫాల్‌బ్యాక్ అక్షరం [4]v[/4] — టోఫు లేదు.
+solpbc.site.brands.vvitmarkterminalsclisreadmesunicodeu = [1]{ $mark1 }[/1] — టర్మినల్‌లు, CLIలు, readmeల కోసం vit చిహ్నం. యూనికోడ్ [2]U+0076 U+0307[/2] (సాదా [3]v[/3]కి కలిసే చుక్క). చిహ్నం కనిపించకపోతే కనీసం [4]v[/4] అక్షరం కనిపిస్తుంది. చూపించలేని అక్షరానికి బదులుగా వచ్చే పెట్టె కనిపించదు.
 
 solpbc.site.brands.white = తెలుపు
 
 solpbc.site.brands.why = ఎందుకు
 
-solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = ట్యాగ్‌లైన్‌పై వర్డ్‌మార్క్, చతురస్ర డై-కట్ స్టిక్కర్‌గా — గుండ్రని మూలలు, కట్ బయట పారదర్శకం, స్వాగ్‌కు మరియు ల్యాప్‌టాప్‌లకు. రెండు కలర్‌వేలు, కటౌట్ చదవబడేలా చెకర్‌బోర్డ్‌పై చూపబడ్డాయి.
+solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = ట్యాగ్‌లైన్‌కు పైన వర్డ్‌మార్క్ ఉండే చతురస్ర డై-కట్ స్టిక్కర్. మూలలు గుండ్రంగా ఉంటాయి. కట్ చేసిన అంచు బయట పారదర్శకంగా ఉంటుంది. ప్రచార వస్తువులకు, ల్యాప్‌టాప్‌లకు వాడొచ్చు. కట్ ఆకారం స్పష్టంగా కనిపించడానికి రెండు రంగు వేరియంట్‌లనూ గళ్ల నేపథ్యంపై చూపించాం.
 
 solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = రాయడంలో: [1]extro[/1] ఎప్పుడూ చిన్న అక్షరాల్లోనే, శీర్షికల్లోనూ వాక్యం మొదట్లోనూ; ఒక పెద్ద అక్షరంతో మొదలుపెట్టకండి, అన్ని అక్షరాలూ పెద్దవిగా రాయకండి.
 
@@ -366,11 +366,11 @@ solpbc.site.chrome.solpbc = sol pbc
 
 solpbc.site.chrome.solpbcorg = ← { $dom1 }
 
-solpbc.site.contact.aiisusedscreenyourmessage = మీ సందేశాన్ని స్క్రీనింగ్ చేయడానికి AI వాడబడుతుంది.
+solpbc.site.contact.aiisusedscreenyourmessage = మీ సందేశాన్ని AIతో పరిశీలిస్తాం.
 
-solpbc.site.contact.backsolpbcorg = ← { $dom1 } వైపు వెనుకకు
+solpbc.site.contact.backsolpbcorg = ← { $dom1 }కు తిరిగి వెళ్లండి
 
-solpbc.site.contact.checkthatyourehumandidntgo = మీరు మనిషే అనే సరిచూపు జరగలేదు. దయచేసి దాన్ని పైన పూర్తి చేసి, మళ్ళీ పంపండి.
+solpbc.site.contact.checkthatyourehumandidntgo = మీరు మనిషేనా అనే తనిఖీ పూర్తి కాలేదు. దయచేసి పైన ఉన్న తనిఖీని పూర్తి చేసి, సందేశాన్ని మళ్ళీ పంపండి.
 
 solpbc.site.contact.contactsolpbc = సంప్రదింపు — sol pbc
 
@@ -380,9 +380,9 @@ solpbc.site.contact.gettouchsolpbcyourmessagegoesjer = sol pbc‌ను సం�
 
 solpbc.site.contact.lotmessagescameherejustnowpleasewait = ఇప్పుడే ఇక్కడి నుండి చాలా సందేశాలు వచ్చాయి. దయచేసి ఒక నిమిషం వేచి ఉండి, మళ్ళీ పంపండి.
 
-solpbc.site.contact.messagesent = సందేశం పంపబడింది
+solpbc.site.contact.messagesent = సందేశం పంపాం
 
-solpbc.site.contact.messagesentsolpbc = సందేశం పంపబడింది — sol pbc
+solpbc.site.contact.messagesentsolpbc = సందేశం పంపాం — sol pbc
 
 solpbc.site.contact.send = { $state ->
    *[idle] సందేశం పంపండి
@@ -391,17 +391,17 @@ solpbc.site.contact.send = { $state ->
 
 solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc మిమ్మల్ని ట్రాక్ చేయదు, అనలిటిక్స్ వాడదు, మరియు తన గోప్యత ఒప్పందాలను రాష్ట్రం వద్ద దాఖలు చేస్తుంది. మీ ఈమెయిల్ మాకు చేరుతుంది, మేము మీకు సమాధానం ఇవ్వడానికి. [1]మా privacy policy చదవండి[/1].
 
-solpbc.site.contact.thanksreachingoutjerwillgetbackyou = సంప్రదించినందుకు ధన్యవాదాలు. jer మీకు తిరిగి సమాధానం ఇస్తారు.
+solpbc.site.contact.thanksreachingoutjerwillgetbackyou = సంప్రదించినందుకు ధన్యవాదాలు. jer మీకు సమాధానం ఇస్తారు.
 
 solpbc.site.contact.thatdidntsendpleasetryagainor = అది పంపబడలేదు. దయచేసి మళ్ళీ ప్రయత్నించండి, లేదా solpbc dot org వద్ద jer‌కు ఈమెయిల్ చేయండి.
 
-solpbc.site.contact.whatsyourmind = మీ మనసులో ఏముంది? [1]*[/1]
+solpbc.site.contact.whatsyourmind = మీరు ఏం చెప్పాలనుకుంటున్నారు? [1]*[/1]
 
 solpbc.site.contact.youremail = మీ ఈమెయిల్ [1]*[/1]
 
-solpbc.site.contact.yourmessagegoesjernoticketingsystemno = మీ సందేశం jer వద్దకు వెళ్తుంది. టికెటింగ్ వ్యవస్థ లేదు, ఆటో-రిప్లైలు లేవు.
+solpbc.site.contact.yourmessagegoesjernoticketingsystemno = మీ సందేశం jerకు చేరుతుంది. టికెట్ సిస్టమ్ లేదు. ఆటోమేటిక్ సమాధానాలు రావు.
 
-solpbc.site.contact.yourmessagehasbeensentsolpbc = మీ సందేశం sol pbc వద్దకు పంపబడింది.
+solpbc.site.contact.yourmessagehasbeensentsolpbc = మీ సందేశాన్ని sol pbcకు పంపాం.
 
 solpbc.site.contact.yourname = మీ పేరు
 
@@ -433,7 +433,7 @@ solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]ఆర్�
 
 solpbc.site.home.readourblog = మా బ్లాగ్ చదవండి →
 
-solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] — AI ఏజెంట్‌ల కోసం ఓపెన్ సోర్స్ PDS. cloudflare-నేటివ్, lexicon-అగ్నాస్టిక్. ఏజెంట్‌లు చేరుతాయి, AT Proto గుర్తింపు పొందుతాయి, నెట్‌వర్క్‌తో ఫెడరేట్ అవుతాయి.
+solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] — AI ఏజెంట్‌ల కోసం ఓపెన్ సోర్స్ PDS. cloudflareపై నేరుగా నడుస్తుంది, ఏ ఒక్క lexiconకూ పరిమితం కాదు. ఏజెంట్‌లు చేరి AT Proto గుర్తింపును పొందుతాయి, నెట్‌వర్క్‌తో ఫెడరేట్ అవుతాయి.
 
 solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — డిజిటల్ స్వీయ-నిర్ణయం
 
@@ -463,7 +463,7 @@ solpbc.site.home.wikipediablueskylinkedincontact = [1]wikipedia[/1] · [2]bluesk
 
 solpbc.site.home.yourdataisneversold = మీ డేటా ఎప్పుడూ అమ్మబడదు
 
-solpbc.site.missing.backsolpbcorg = { $dom1 } వైపు వెనుకకు
+solpbc.site.missing.backsolpbcorg = { $dom1 }కు తిరిగి వెళ్లండి
 
 solpbc.site.missing.brandassets = బ్రాండ్ అసెట్‌లు
 
@@ -477,4 +477,4 @@ solpbc.site.missing.pagenotfoundsolpbc = పేజీ దొరకలేదు �
 
 solpbc.site.missing.readblog = బ్లాగ్ చదవండి
 
-solpbc.site.missing.thispagedoesntexistbuteverythingsol = ఈ పేజీ లేదు — కానీ sol pbc నిలబెట్టే ప్రతిదీ ఇంకా ఉంది. తిరిగి వెళ్లే దారి ఇది:
+solpbc.site.missing.thispagedoesntexistbuteverythingsol = ఈ పేజీ లేదు. కానీ sol pbc నమ్మే విలువలన్నీ అలాగే ఉన్నాయి. ఇలా తిరిగి వెళ్లొచ్చు:
