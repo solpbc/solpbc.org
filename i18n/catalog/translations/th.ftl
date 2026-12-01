@@ -104,7 +104,7 @@ solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]ดาวน�
 
 solpbc.site.brands.downloadeverything = ดาวน์โหลดทั้งหมด
 
-solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]ดาวน์โหลดทั้งหมด[/1] รวมไฟล์แบรนด์ sol pbc และ vit ใน zip เดียว ส่วนไฟล์ของ solstone อยู่ที่ [2]solstone.app/brand[/2]
+solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]ดาวน์โหลดทั้งหมด[/1] รวมไฟล์อัตลักษณ์แบรนด์ sol pbc และ vit ใน zip เดียว ส่วนไฟล์ของ solstone อยู่ที่ [2]solstone.app/brand[/2]
 
 solpbc.site.brands.effected = ใส่เอฟเฟกต์
 
@@ -250,7 +250,7 @@ solpbc.site.brands.solstonemarkelement1 = solstone
 
 solpbc.site.brands.solstonemarkelement2 = เครื่องหมาย
 
-solpbc.site.brands.stickerlockup = ชุดเครื่องหมายสำหรับสติกเกอร์
+solpbc.site.brands.stickerlockup = ชุดจัดวางตราและชื่อสำหรับสติกเกอร์
 
 solpbc.site.brands.stretched = ยืด
 
@@ -276,7 +276,7 @@ solpbc.site.brands.use = การใช้
 
 solpbc.site.brands.using = การใช้
 
-solpbc.site.brands.usingthese = การใช้ไฟล์แบรนด์
+solpbc.site.brands.usingthese = การใช้ไฟล์อัตลักษณ์แบรนด์
 
 solpbc.site.brands.v = { $tok }
 
@@ -411,13 +411,13 @@ solpbc.site.home.anymergeracquisitionortransfercontroliscondit = การคว
 
 solpbc.site.home.continuitybeyondfounder = ดำเนินต่อหลังผู้ก่อตั้งพ้นหน้าที่
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = ระหว่างที่ jer ทำหน้าที่ดูแลในฐานะกรรมการ จะแก้ข้อผูกพันของบริษัทไม่ได้หากเขาไม่ได้ให้ความยินยอมเป็นลายลักษณ์อักษรด้วยตนเอง และเขามอบสิทธิ์นี้ให้คนอื่นไม่ได้
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = ระหว่างที่ jer ทำหน้าที่ดูแลรับผิดชอบในฐานะกรรมการ จะแก้ข้อผูกพันของบริษัทไม่ได้หากเขาไม่ได้ให้ความยินยอมเป็นลายลักษณ์อักษรด้วยตนเอง และเขามอบสิทธิ์นี้ให้คนอื่นไม่ได้
 
 solpbc.site.home.foundedjeremiemiller = ก่อตั้งโดย jeremie miller
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = ก่อตั้งและดำเนินงานโดย [1]jeremie miller[/1] เพียงคนเดียว
 
-solpbc.site.home.founderstewardship = การดูแลโดยผู้ก่อตั้ง
+solpbc.site.home.founderstewardship = การดูแลรับผิดชอบโดยผู้ก่อตั้ง
 
 solpbc.site.home.governancecommitments = ข้อผูกพันด้านการกำกับดูแล
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = โลโก้ sol pbc
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc คือ public benefit corporation ที่ส่งเสริมการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง ข้อผูกพันตามเอกสารจัดตั้งบริษัทซึ่งมีผลตามกฎหมายคุ้มครองข้อมูลของคุณ เครื่องมือ AI แบบโอเพนซอร์สที่ให้ความสำคัญกับความเป็นส่วนตัวเป็นอันดับแรก ก่อตั้งโดย jeremie miller ผู้สร้าง XMPP
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc จะไม่ขาย อนุญาตให้ใช้สิทธิ อนุญาตให้ใช้สิทธิต่อ หรือให้เช่าข้อมูลของผู้ใช้โดยรับค่าตอบแทนไม่ว่ารูปแบบใด รวมถึงข้อมูลที่ทำให้ไม่ระบุตัวบุคคล ข้อมูลที่นำมารวมกัน หรือข้อมูลที่นำส่วนที่ระบุตัวบุคคลออก
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc จะไม่ขาย อนุญาตให้ใช้สิทธิ อนุญาตให้ใช้สิทธิต่อ หรือให้เช่าข้อมูลผู้ใช้โดยรับค่าตอบแทนไม่ว่ารูปแบบใด รวมถึงข้อมูลที่ทำให้ไม่ระบุตัวบุคคล ข้อมูลที่นำมารวมกัน หรือข้อมูลที่นำส่วนที่ระบุตัวบุคคลออก
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] คือแพลตฟอร์ม journal ส่วนตัว แอป solstone รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
@@ -465,7 +465,7 @@ solpbc.site.home.yourdataisneversold = ข้อมูลของคุณจ�
 
 solpbc.site.missing.backsolpbcorg = กลับไปที่ { $dom1 }
 
-solpbc.site.missing.brandassets = ไฟล์แบรนด์
+solpbc.site.missing.brandassets = ไฟล์อัตลักษณ์แบรนด์
 
 solpbc.site.missing.contactus = ติดต่อเรา
 
