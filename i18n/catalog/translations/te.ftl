@@ -218,7 +218,7 @@ solpbc.site.brands.shadowed = నీడ వేసిన
 
 solpbc.site.brands.singlecolorblackprintlimitedcolor = ఒకే రంగు నలుపు — ప్రింట్ / పరిమిత రంగు
 
-solpbc.site.brands.skipcontent = కంటెంట్‌కు దాటండి
+solpbc.site.brands.skipcontent = కంటెంట్‌కు నేరుగా వెళ్లండి
 
 solpbc.site.brands.slate = స్లేట్
 
