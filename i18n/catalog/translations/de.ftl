@@ -134,11 +134,11 @@ solpbc.site.brands.joinbazaar = tritt dem Basar bei
 
 solpbc.site.brands.lightergreendarkbackgrounds = das hellere Grün — für dunkle Hintergründe
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = Logos, Farben und Wörter von sol pbc und vit und ein Link zur Markenseite von solstone. frei nutzbar, ohne Konto oder Erlaubnis per E-Mail. diese Seite lädt nichts von fremden Servern.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = Logos, Farben und Wörter von sol pbc und vit und ein Link zur Markenseite von solstone. frei nutzbar, ohne Anmeldung oder Erlaubnis per E-Mail. diese Seite lädt nichts von fremden Servern.
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = Logos, Farben und Wörter von sol pbc und vit. kein Konto, kein Tracking, keine Anfragen an Dritte. öffne die Entwicklerwerkzeuge und prüfe nach.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = Logos, Farben und Wörter von sol pbc und vit. keine Anmeldung, kein Tracking, keine Anfragen an Dritte. öffne die Entwicklerwerkzeuge und prüfe nach.
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = Logos, Farben und Wörter von sol pbc und vit. solstone hat eine eigene Markenseite unter [1]solstone.app/brand[/1]. nimm, was du brauchst: für die Presse, für Texte über uns oder um zu zeigen, dass dein Projekt mit unseren Werkzeugen funktioniert. ohne Konto, ohne Formular und ohne Erlaubnis per E-Mail.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = Logos, Farben und Wörter von sol pbc und vit. solstone hat eine eigene Markenseite unter [1]solstone.app/brand[/1]. nimm, was du brauchst: für die Presse, für Texte über uns oder um zu zeigen, dass dein Projekt mit unseren Werkzeugen funktioniert. ohne Anmeldung, ohne Formular und ohne Erlaubnis per E-Mail.
 
 solpbc.site.brands.logoswordmarks = Logos & Wortmarken
 
@@ -260,11 +260,11 @@ solpbc.site.brands.tagline = Slogan
 
 solpbc.site.brands.textwhiteusevitgreendeep059669brighter = für Text auf Weiß nutz vit-Grün tief ({ $hex1 }) — die leuchtenderen Grüns sind für Signets und Füllungen, nicht für Fließtext.
 
-solpbc.site.brands.thatswholestanceitssamestance = dieselbe Haltung gilt für das Produkt und für diese Markenseite. öffne die Entwicklerwerkzeuge und du wirst nichts davon finden. kein Konto, kein Tracking, keine Cookies, keine Analytik, nichts von Dritten. Vertrauen verdienen wir uns lieber, als es zu messen.
+solpbc.site.brands.thatswholestanceitssamestance = dieselbe Haltung gilt für das Produkt und für diese Markenseite. öffne die Entwicklerwerkzeuge und du wirst nichts davon finden. keine Anmeldung, kein Tracking, keine Cookies, keine Analytik, nichts von Dritten. Vertrauen verdienen wir uns lieber, als es zu messen.
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = die Wortmarke des Unternehmens hat dieselben Strahlen, denselben Ring und dieselbe Palette wie solstone (Gold [1]#FFCC33[/1], Orange [2]#E8913A[/2]), mit einem Unterschied: der Ring ist breiter, um die Glyphe aus drei Buchstaben zu halten. die volle Palette ist auf [3]der Markenseite von solstone[/3].
 
-solpbc.site.brands.theseassetsarefreeusepresswritingabout = diese Assets sind frei nutzbar: für die Presse, für Texte über uns, für Integrationen und um zu zeigen, dass ein Projekt mit solstone oder vit funktioniert. ohne Konto, ohne Formular und ohne Erlaubnis per E-Mail. nimm, was du brauchst.
+solpbc.site.brands.theseassetsarefreeusepresswritingabout = diese Assets sind frei nutzbar: für die Presse, für Texte über uns, für Integrationen und um zu zeigen, dass ein Projekt mit solstone oder vit funktioniert. ohne Anmeldung, ohne Formular und ohne Erlaubnis per E-Mail. nimm, was du brauchst.
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = das solstone-Signet, die Kompositionen, das App-Symbol, die Farben und die Downloads sind auf der eigenen Website von solstone: [1]solstone.app/brand[/1]. die Designgeschichte des Signets ist auch dort: [2]solstone.app/brand/logo[/2].
 
