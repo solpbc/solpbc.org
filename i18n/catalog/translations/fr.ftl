@@ -68,7 +68,7 @@ solpbc.site.brands.darkbackgrounds = sur fond sombre
 
 solpbc.site.brands.darkmodehover = mode sombre / survol
 
-solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = défini en hex pour le numérique, sans Pantone par choix (vit vit dans les terminaux et les readme).
+solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = défini en hex pour le numérique, sans Pantone par choix (vit se trouve dans les terminaux et les readmes).
 
 solpbc.site.brands.diecutstickernearblack = autocollant découpé — sur fond presque noir
 
@@ -92,7 +92,7 @@ solpbc.site.brands.dontshadowed = à éviter : avec ombre
 
 solpbc.site.brands.dontstretched = à éviter : étiré
 
-solpbc.site.brands.dontuseourmarksornamesimply = n’utilise pas nos symboles ou nos noms pour laisser croire que sol pbc a créé, approuvé ou soutient quelque chose que nous n’avons pas créé ou auquel nous ne participons pas.
+solpbc.site.brands.dontuseourmarksornamesimply = n’utilise pas nos symboles ou nos noms pour laisser croire que sol pbc a créé, a approuvé ou est affilié à quelque chose que nous n’avons pas créé ou dont nous ne faisons pas partie.
 
 solpbc.site.brands.dontusethemasyourownproduct = n’en fais pas l’identité de ton produit, de ton app ou de tes réseaux sociaux, et ne les utilise pas d’une façon qui pourrait raisonnablement faire croire que "c’est sol pbc"
 
@@ -144,7 +144,7 @@ solpbc.site.brands.logoswordmarks = logos et logos typographiques
 
 solpbc.site.brands.markfullcolorlight = le symbole, en couleurs — sur fond clair
 
-solpbc.site.brands.markissunringnamesetinsideit = le symbole est un anneau solaire qui entoure le nom. l’anneau est ouvert par choix : il respire sur tous les fonds sans cadre. l’orange a deux valeurs. on passe à un orange plus foncé quand le plus vif n’offre pas un contraste accessible, y compris sur notre fond le plus courant. cette règle est obligatoire. notre marque repose sur la confiance, et on la perd dès que nos propres pages deviennent illisibles.
+solpbc.site.brands.markissunringnamesetinsideit = le symbole est un anneau solaire qui entoure le nom. l’anneau est ouvert par choix : il respire sur tous les fonds sans cadre. l’orange a deux valeurs, pas une seule. on passe à un orange plus foncé quand le plus vif n’offre pas un contraste accessible, y compris sur notre fond le plus courant. cette règle est obligatoire. notre marque repose sur la confiance, et on la perd dès que la surface de la marque elle-même ne se lit plus pour les gens qui essaient de la lire.
 
 solpbc.site.brands.markisvreadsasoneword = le symbole EST le v — le tout se lit d’un seul mot
 
@@ -270,7 +270,7 @@ solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = le symbole de solsto
 
 solpbc.site.brands.thispageloadsnothinganyoneelsesserver = cette page ne charge rien depuis un serveur tiers : ni polices tierces, ni mesure d’audience, ni suivi, ni cookies. ouvre les outils de développement pour vérifier. c’est tout l’intérêt.
 
-solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = deux polices : [1]comfortaa[/1] pour les titres et [2]inter[/2] pour le texte. toutes deux sont open source et auto-hébergées. cette page les sert depuis { $dom1 }, sans CDN de polices. ni licence compliquée, ni requête vers un tiers, ni retour d’information au chargement.
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = deux polices : [1]comfortaa[/1] pour les titres et [2]inter[/2] pour le texte. toutes deux sont open source et auto-hébergées. cette page les sert depuis { $dom1 }, sans CDN de polices. ni licence compliquée, ni requête vers un tiers, ni appel vers l’extérieur au chargement.
 
 solpbc.site.brands.use = usage
 
@@ -300,7 +300,7 @@ solpbc.site.brands.vitgreenlight = vert vit clair
 
 solpbc.site.brands.viticononlybadge = badge vit, icône seule
 
-solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit permet d’améliorer solstone pour tout le monde. c’est le protocole ouvert qui sert à partager des caps logiciels sur un réseau social où la réputation et la provenance comptent.
+solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit permet d’améliorer solstone pour tout le monde. c’est le protocole ouvert qui sert à partager des capacités logicielles sur un réseau social où la réputation et la provenance comptent.
 
 solpbc.site.brands.vitlockupstickerblack = vit-lockup-sticker-black
 
@@ -318,7 +318,7 @@ solpbc.site.brands.vitmarkdarkbackground = symbole de vit, fond sombre
 
 solpbc.site.brands.vitmarkdarkbackground2 = vit-mark, fond sombre
 
-solpbc.site.brands.vitmarkislowercasevdotaboveit = le symbole de vit est un v minuscule surmonté d’un point. le point figure une personne : un nœud vivant et social, loin d’un glyphe d’entreprise. les lettres sont arrondies par choix, pour la convivialité plus que la précision. vit utilise partout les polices de ton système, sans police dédiée. il doit sembler chez lui sur ta machine, loin d’un produit qu’on essaie de te vendre. le symbole existe aussi en texte, { $mark1 }, pour les terminaux et les readme, parce que vit vit là où le code s’écrit.
+solpbc.site.brands.vitmarkislowercasevdotaboveit = le symbole de vit est un v minuscule surmonté d’un point. le point figure une personne : un nœud vivant et social, loin d’un glyphe d’entreprise. les lettres sont arrondies par choix, pour la convivialité plus que la précision. vit utilise partout les polices de ton système, sans police dédiée. il doit sembler chez lui sur ta machine, loin d’un produit qu’on essaie de te vendre. le symbole existe aussi en texte, { $mark1 }, pour les terminaux et les readmes, parce que vit se trouve là où les développeurs travaillent.
 
 solpbc.site.brands.vitmarkwhite = symbole de vit, blanc
 
@@ -328,7 +328,7 @@ solpbc.site.brands.vitmarkwhitevitgreen = vit-mark, blanc — sur vert vit
 
 solpbc.site.brands.vitopensourceissocial = vit — l’open source est social
 
-solpbc.site.brands.vitsocialnetworksharingsoftwarecapabilitiesope = vit — le réseau social pour partager des caps logiciels. l’open source est social.
+solpbc.site.brands.vitsocialnetworksharingsoftwarecapabilitiesope = vit — le réseau social pour partager des capacités logicielles. l’open source est social.
 
 solpbc.site.brands.vitwordmark = logo typographique de vit
 
@@ -433,7 +433,7 @@ solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]lire les ar
 
 solpbc.site.home.readourblog = lire notre blog →
 
-solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] — un PDS open source pour les agents IA. conçu pour cloudflare, tous lexiques confondus. les agents s’inscrivent, obtiennent une identité AT Proto et se fédèrent avec le réseau.
+solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] — un PDS open source pour les agents IA. natif de cloudflare, tous lexiques confondus. les agents s’inscrivent, obtiennent une identité AT Proto et se fédèrent avec le réseau.
 
 solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — autodétermination numérique
 
@@ -443,7 +443,7 @@ solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — un
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc ne vendra, ne concédera sous licence ou sous-licence ni ne louera jamais les données des personnes qui utilisent ses outils, y compris les données anonymisées, agrégées ou désidentifiées, contre quelque forme de rémunération que ce soit. point.
 
-solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal reste toujours privé, à toi seul.
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal est toujours privé, rien qu’à toi.
 
 solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = l’objectif d’intérêt public spécifique de la société est de faire avancer [1]l’autodétermination numérique[/1] en fournissant des outils et services [2]open source[/2] [3]respectueux de la vie privée[/3] qui permettent à chacun de recueillir directement ses [4]données personnelles[/4] et d’en tirer des enseignements.
 
@@ -453,7 +453,7 @@ solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = ces engagement
 
 solpbc.site.home.trysolstone = essayer solstone →
 
-solpbc.site.home.vitsocialcapabilitynetworkwheredevelopersaiag = [1]vit[/1] — un réseau social de caps où les développeurs et les agents IA découvrent, remanient et publient des logiciels ensemble.
+solpbc.site.home.vitsocialcapabilitynetworkwheredevelopersaiag = [1]vit[/1] — un réseau social de capacités où les développeurs et les agents IA découvrent, remanient et publient des logiciels ensemble.
 
 solpbc.site.home.wealsobuild = nos autres créations
 
