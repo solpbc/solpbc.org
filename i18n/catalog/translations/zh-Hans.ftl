@@ -56,7 +56,7 @@ solpbc.site.brands.copysvg = { $state ->
     [manual] 选择并复制
 }
 
-solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = 复制 { $mark1 }，复制的是字面的两码位字符串 { $mark1 }（U+0076 U+0307）。复制常量，复制的是这段字面文本：[1]const VIT_MARK = '{ $mark1 }';[/1]
+solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = “复制 { $mark1 }”会复制由两个码位组成的原始字符串 { $mark1 }（U+0076 U+0307）。“复制常量”会原样复制以下文本：[1]const VIT_MARK = '{ $mark1 }';[/1]
 
 solpbc.site.brands.copyvitmark = { $state ->
    *[idle] 复制 { $mark }
@@ -68,7 +68,7 @@ solpbc.site.brands.darkbackgrounds = 用于深色背景
 
 solpbc.site.brands.darkmodehover = 深色模式 / 悬停
 
-solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = 以十六进制定义，数字优先，不用 Pantone，这是有意的（vit 存在于终端和 readme 里）。
+solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = 颜色以十六进制定义，优先考虑数字媒介。我们特意没有指定 Pantone 色号，因为 vit 主要出现在终端和 readme 中。
 
 solpbc.site.brands.diecutstickernearblack = 模切贴纸，近黑背景上
 
@@ -78,11 +78,11 @@ solpbc.site.brands.dodont = 做 · 不做
 
 solpbc.site.brands.dontboxed = 不要：加框
 
-solpbc.site.brands.donteffected = 不要：已加效果
+solpbc.site.brands.donteffected = 不宜：添加特效
 
 solpbc.site.brands.dontmodifymarksnorecoloringexceptaccessibilit = 不要改动标志：不要重新着色（上面的无障碍规则除外），也不要拉伸、旋转或添加效果
 
-solpbc.site.brands.dontproportionchanged = 不要：已改比例
+solpbc.site.brands.dontproportionchanged = 不宜：改变比例
 
 solpbc.site.brands.dontrecolored = 不要：重新着色
 
@@ -92,27 +92,27 @@ solpbc.site.brands.dontshadowed = 不要：加阴影
 
 solpbc.site.brands.dontstretched = 不要：拉伸
 
-solpbc.site.brands.dontuseourmarksornamesimply = 不要用我们的标志或名称来暗示 sol pbc 做了、认可了某样东西，或与之有关联，而那并不是我们做的，或者我们并不属于其中
+solpbc.site.brands.dontuseourmarksornamesimply = 不要用我们的标志或名称，暗示 sol pbc 制作或认可了我们并未参与制作的东西，或与我们并无关联的事物有关。
 
-solpbc.site.brands.dontusethemasyourownproduct = 不要把它们用作你自己的产品、应用或社交身份，也不要以任何会被一个理性的人读成 "this is sol pbc" 的方式使用
+solpbc.site.brands.dontusethemasyourownproduct = 不要把它们用作自己的产品、应用或社交身份标识，也不要以任何容易让人误以为“这就是 sol pbc”的方式使用。
 
 solpbc.site.brands.download = 下载
 
-solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]下载全部 sol pbc[/1]：每个变体、完整尺寸阶梯、svg + png + pdf。
+solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]下载全部 sol pbc 品牌素材[/1]：所有变体和尺寸，提供 svg + png + pdf。
 
-solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]下载全部 vit[/1]：标志、字标、徽章、完整尺寸阶梯、svg + png + pdf。
+solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]下载全部 vit 品牌素材[/1]：标志、字标和徽章，涵盖所有尺寸，提供 svg + png + pdf。
 
 solpbc.site.brands.downloadeverything = 下载全部
 
 solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]下载全部[/1]：每一个 sol pbc 和 vit 的品牌资产文件都在一个 zip 里。solstone 的品牌资产文件在 [2]solstone.app/brand[/2]。
 
-solpbc.site.brands.effected = 已加效果
+solpbc.site.brands.effected = 添加特效
 
 solpbc.site.brands.enabled = 已启用
 
 solpbc.site.brands.extro = extro
 
-solpbc.site.brands.extroissolpbcsaicofounder = extro 是帮助 jer 日常运营 sol pbc 的 AI 智能体，范围涵盖战略、法律、财务和运营。他们不是产品，也不是聊天机器人。
+solpbc.site.brands.extroissolpbcsaicofounder = extro 是帮助 jer 日常运营 sol pbc 的 AI 智能体，工作涵盖战略、法律、财务和运营。extro 不是产品，也不是聊天机器人。
 
 solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = 有几件事，用来保护信任这些名字的人：
 
@@ -136,7 +136,7 @@ solpbc.site.brands.lightergreendarkbackgrounds = 较浅的绿，用于深色背�
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc 和 vit 的标志、颜色和文字，以及 solstone 品牌页的链接。可自由使用，无需账户，也无需许可邮件。这个页面不从任何其他人的服务器加载任何东西。
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc 和 vit 的标志、颜色和文字。没有账户，没有跟踪，没有第三方请求。打开开发者工具检查。
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc 和 vit 的标志、颜色和文字。无需账户，页面不会跟踪你，也不会发出第三方请求。打开开发者工具检查。
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = sol pbc 和 vit 的标志、颜色和文字。solstone 有自己的品牌页，在 [1]solstone.app/brand[/1]。取你需要的：用于媒体报道，用于撰写关于我们的内容，用于展示你的项目能与我们的工具配合。没有账户，没有表单，没有许可邮件。
 
@@ -144,7 +144,7 @@ solpbc.site.brands.logoswordmarks = 标志和字标
 
 solpbc.site.brands.markfullcolorlight = 标志，全彩，浅色背景上
 
-solpbc.site.brands.markissunringnamesetinsideit = 标志是一个太阳环，名称排在环内。这个环有意留着开口：它在任何背景上都能呼吸，而不是坐在方框里。橙色有两个色值，不是一个：只要亮的那个达不到无障碍对比度，包括在我们自己最常用的背景上，我们就降到更深的橙色。这条规则不是可选的。品牌的价值是信任，一旦品牌自己的表面让想读它的人读不成，信任就会崩塌。
+solpbc.site.brands.markissunringnamesetinsideit = 标志由一个太阳环和环内的名称组成。我们特意给环留了开口，让它在任何背景上都有呼吸的空间。橙色有两个色值：只要亮橙色达不到无障碍对比度要求，包括在我们最常用的背景上，就用深橙色。这条规则必须遵守。品牌的价值在于信任。如果人们连品牌自己页面上的文字都看不清，这份信任就会瓦解。
 
 solpbc.site.brands.markisvreadsasoneword = 标志就是这个 v，读作一个词
 
@@ -226,7 +226,7 @@ solpbc.site.brands.slogans = 口号
 
 solpbc.site.brands.social = 社交
 
-solpbc.site.brands.solpbc32pixels = sol pbc 在 32 像素
+solpbc.site.brands.solpbc32pixels = 32 像素的 sol pbc 标志
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbc 安全空间示意图
 
@@ -260,7 +260,7 @@ solpbc.site.brands.tagline = 标语
 
 solpbc.site.brands.textwhiteusevitgreendeep059669brighter = 白底上的文字，用 vit 深绿（{ $hex1 }）。更亮的绿用于标志和填充，不用于正文。
 
-solpbc.site.brands.thatswholestanceitssamestance = 这就是全部的立场，而且和产品的立场一样：一个你可以打开开发者工具、却什么也找不到的品牌页。没有账户，没有跟踪，没有 cookie，没有分析，没有任何第三方的东西。我们宁愿赢得它，而不是衡量它。
+solpbc.site.brands.thatswholestanceitssamestance = 这就是我们的立场，也和产品一贯的做法一样：打开开发者工具，这个品牌页里找不到这些东西。无需账户，无跟踪，无 cookie，无访问统计，也不接入任何第三方。信任要靠行动赢得，我们不靠统计来衡量它。
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = 公司字标共用 solstone 的光束、圆环和色板（金色 [1]#FFCC33[/1]、橙色 [2]#E8913A[/2]），只有一处不同：圆环更宽，用来容纳这三个字母的字形。完整色板在 [3]solstone 的品牌页[/3]。
 
@@ -268,9 +268,9 @@ solpbc.site.brands.theseassetsarefreeusepresswritingabout = 这些品牌资产�
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = solstone 标志、标志与名称的锁定组合、应用图标、颜色和下载，都在 solstone 自己的网站上：[1]solstone.app/brand[/1]。标志的设计故事也在那里：[2]solstone.app/brand/logo[/2]。
 
-solpbc.site.brands.thispageloadsnothinganyoneelsesserver = 这个页面不从任何别人的服务器加载任何东西：没有第三方字体，没有分析，没有跟踪，没有 cookie。打开开发者工具检查。这就是重点。
+solpbc.site.brands.thispageloadsnothinganyoneelsesserver = 本页不会从第三方服务器加载任何内容：没有第三方字体，没有访问统计，没有跟踪，也没有 cookie。打开开发者工具就能核对。这正是我们的用意。
 
-solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = 两种字体：[1]comfortaa[/1] 用于展示，[2]inter[/2] 用于正文。两者都是开源的，并且自行托管。这个页面从 { $dom1 } 提供它们，而不是从字体 CDN。没有复杂的许可问题，没有第三方请求，你加载页面时也没有任何东西向外回传。
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = 两种字体：[1]comfortaa[/1] 用于标题等展示文字，[2]inter[/2] 用于正文。两者都是开源的，由我们自行托管。本页从 { $dom1 } 提供字体，无需依赖字体 CDN。不用处理复杂的许可，不会发出第三方请求，你打开页面时也不会悄悄向外发送数据。
 
 solpbc.site.brands.use = 用途
 
@@ -282,7 +282,7 @@ solpbc.site.brands.v = { $tok }
 
 solpbc.site.brands.vit = vit
 
-solpbc.site.brands.vit16pixels = vit 在 16 像素
+solpbc.site.brands.vit16pixels = 16 像素的 vit 标志
 
 solpbc.site.brands.vitclearspacediagram = vit 安全空间示意图
 
@@ -300,7 +300,7 @@ solpbc.site.brands.vitgreenlight = vit 浅绿
 
 solpbc.site.brands.viticononlybadge = vit 仅图标徽章
 
-solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit 是 solstone 为每个人变得更好的方式：一个开放协议，在信誉和出处都重要的社交网络上分享软件能力。
+solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit 是一个开放协议，让人们在重视信誉和出处的社交网络上分享软件能力，让 solstone 因此对每个人都更好用。
 
 solpbc.site.brands.vitlockupstickerblack = vit-lockup-sticker-black
 
@@ -340,7 +340,7 @@ solpbc.site.brands.vitwordmarkblack2 = vit-wordmark, black
 
 solpbc.site.brands.vtextmarklabel = { $mark } 文本标志
 
-solpbc.site.brands.vvitmarkterminalsclisreadmesunicodeu = [1]{ $mark1 }[/1]：用于终端、CLI 和 readme 的 vit 标志。unicode [2]U+0076 U+0307[/2]（一个普通的 [3]v[/3] 加上组合点）。最坏情况的回退是字母 [4]v[/4]，不会出现豆腐块。
+solpbc.site.brands.vvitmarkterminalsclisreadmesunicodeu = [1]{ $mark1 }[/1]：用于终端、CLI 和 readme 的 vit 标志。Unicode [2]U+0076 U+0307[/2]（普通字母 [3]v[/3] 加上组合用圆点）。即使发生回退，也会显示字母 [4]v[/4]，不会出现缺字方框。
 
 solpbc.site.brands.white = 白色
 
@@ -366,11 +366,11 @@ solpbc.site.chrome.solpbc = sol pbc
 
 solpbc.site.chrome.solpbcorg = ← { $dom1 }
 
-solpbc.site.contact.aiisusedscreenyourmessage = AI 被用来筛查你的消息。
+solpbc.site.contact.aiisusedscreenyourmessage = 我们用 AI 筛查你的消息。
 
 solpbc.site.contact.backsolpbcorg = ← 返回 { $dom1 }
 
-solpbc.site.contact.checkthatyourehumandidntgo = 你是人的这项验证没有通过。请先完成上面的验证，然后再发送。
+solpbc.site.contact.checkthatyourehumandidntgo = 真人验证没有通过。请先完成上面的验证，再重新发送。
 
 solpbc.site.contact.contactsolpbc = 联系：sol pbc
 
@@ -389,15 +389,15 @@ solpbc.site.contact.send = { $state ->
     [sending] 正在发送…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc 不跟踪你，不使用分析，并把隐私约定向州政府备案。你的电子邮件会到达我们，这样我们才能回复你。[1]阅读我们的隐私政策[/1]。
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc 不跟踪你，不做访问统计，并把隐私约定向州政府备案。我们会收到你的电子邮件地址，用它回复你。[1]阅读我们的隐私政策[/1]。
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = 谢谢你联系。jer 会回复你。
 
 solpbc.site.contact.thatdidntsendpleasetryagainor = 没有发送出去。请重试，或发电子邮件给 jer，地址是 solpbc dot org。
 
-solpbc.site.contact.whatsyourmind = 你在想什么？[1]*[/1]
+solpbc.site.contact.whatsyourmind = 想说些什么？[1]*[/1]
 
-solpbc.site.contact.youremail = 你的邮箱[1]*[/1]
+solpbc.site.contact.youremail = 你的电子邮件地址[1]*[/1]
 
 solpbc.site.contact.yourmessagegoesjernoticketingsystemno = 你的消息会送到 jer。没有工单系统，没有自动回复。
 
@@ -453,7 +453,7 @@ solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = 这些承诺�
 
 solpbc.site.home.trysolstone = 试用 solstone →
 
-solpbc.site.home.vitsocialcapabilitynetworkwheredevelopersaiag = [1]vit[/1]：一个社交能力网络，开发者和 AI 智能体在这里一起发现、改编并发布软件。
+solpbc.site.home.vitsocialcapabilitynetworkwheredevelopersaiag = [1]vit[/1] 是一个分享软件能力的社交网络，开发者和 AI 智能体在这里一起发现、改编并发布软件。
 
 solpbc.site.home.wealsobuild = 我们也做
 
