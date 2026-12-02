@@ -22,7 +22,7 @@ solpbc.site.brands.callaction = ข้อความชวนให้ลงม
 
 solpbc.site.brands.clearspace8 = เว้นรอบ 8%
 
-solpbc.site.brands.clearspacedotwidth = ระยะเว้นรอบ = ความกว้างของจุด
+solpbc.site.brands.clearspacedotwidth = เว้นรอบ = ความกว้างจุด
 
 solpbc.site.brands.clearspaceminimumsize = ระยะเว้นรอบและขนาดขั้นต่ำ
 
@@ -260,7 +260,7 @@ solpbc.site.brands.tagline = คำโปรย
 
 solpbc.site.brands.textwhiteusevitgreendeep059669brighter = ใช้สีเขียวเข้ม vit ({ $hex1 }) กับข้อความบนพื้นขาว สีเขียวที่สว่างกว่าใช้กับเครื่องหมายและพื้นที่ลงสี ไม่ใช้กับข้อความเนื้อหา
 
-solpbc.site.brands.thatswholestanceitssamestance = นี่คือหลักเดียวกับที่เราใช้กับผลิตภัณฑ์ เปิดเครื่องมือสำหรับนักพัฒนาบนหน้าแบรนด์นี้แล้วจะไม่พบอะไร ไม่มีบัญชี ไม่มีการติดตาม ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีอะไรจากบุคคลที่สาม เราขอสร้างความไว้วางใจแทนการวัดมัน
+solpbc.site.brands.thatswholestanceitssamestance = นี่คือหลักเดียวกับที่เราใช้กับผลิตภัณฑ์ เปิดเครื่องมือสำหรับนักพัฒนาบนหน้าแบรนด์นี้แล้วจะไม่พบอะไร ไม่มีบัญชี ไม่มีการติดตาม ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีอะไรจากบุคคลที่สาม เราขอสร้างความไว้วางใจแทนการวัดผล
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = เวิร์ดมาร์กบริษัทใช้ลำแสง วงแหวน และชุดสีเดียวกับ solstone (ทอง [1]#FFCC33[/1] ส้ม [2]#E8913A[/2]) ต่างกันอย่างเดียวคือวงแหวนกว้างขึ้นเพื่อให้ใส่สัญลักษณ์สามตัวอักษรได้ ดูชุดสีทั้งหมดที่ [3]หน้าแบรนด์ของ solstone[/3]
 
@@ -378,7 +378,7 @@ solpbc.site.contact.gettouch = ติดต่อเรา
 
 solpbc.site.contact.gettouchsolpbcyourmessagegoesjer = ติดต่อ sol pbc ข้อความของคุณจะส่งถึง jer
 
-solpbc.site.contact.lotmessagescameherejustnowpleasewait = มีข้อความจากที่นี่เข้ามาจำนวนมากเมื่อครู่นี้ รอ 1 นาทีแล้วส่งอีกครั้ง
+solpbc.site.contact.lotmessagescameherejustnowpleasewait = มีข้อความจากที่นี่เข้ามาจำนวนมากเมื่อสักครู่ รอ 1 นาทีแล้วส่งอีกครั้ง
 
 solpbc.site.contact.messagesent = ส่งข้อความแล้ว
 
