@@ -218,7 +218,7 @@ solpbc.site.brands.shadowed = အရိပ်ထည့်ထား
 
 solpbc.site.brands.singlecolorblackprintlimitedcolor = အနက်တစ်ရောင်တည်း၊ ပုံနှိပ်ရန် သို့မဟုတ် အရောင်ကန့်သတ်သည့်နေရာအတွက်
 
-solpbc.site.brands.skipcontent = အကြောင်းအရာသို့ တန်းသွားရန်
+solpbc.site.brands.skipcontent = အကြောင်းအရာသို့ သွားရန်
 
 solpbc.site.brands.slate = ကျောက်ပြားရောင်
 
