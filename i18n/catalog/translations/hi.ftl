@@ -18,7 +18,7 @@ solpbc.site.brands.brands = ब्रांड
 
 solpbc.site.brands.brandsolpbc = sol pbc का ब्रांड
 
-solpbc.site.brands.callaction = कार्रवाई का बटन
+solpbc.site.brands.callaction = कार्रवाई का आह्वान
 
 solpbc.site.brands.clearspace8 = चारों ओर 8% खाली जगह
 
@@ -56,7 +56,7 @@ solpbc.site.brands.copysvg = { $state ->
     [manual] चुनें और कॉपी करें
 }
 
-solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = "{ $mark1 } कॉपी करें" से दो कोड पॉइंट वाली मूल स्ट्रिंग { $mark1 } (U+0076 U+0307) कॉपी होती है। "कॉन्स्टेंट कॉपी करें" से यह टेक्स्ट ज्यों का त्यों कॉपी होता है [1]const VIT_MARK = '{ $mark1 }';[/1]
+solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = "{ $mark1 } कॉपी करें" से दो कोड पॉइंट वाली मूल स्ट्रिंग { $mark1 } (U+0076 U+0307) कॉपी होती है। "कॉन्स्टेंट कॉपी करें" से यह टेक्स्ट ज्यों का त्यों कॉपी होता है: [1]const VIT_MARK = '{ $mark1 }';[/1]
 
 solpbc.site.brands.copyvitmark = { $state ->
    *[idle] { $mark } कॉपी करें
@@ -112,9 +112,9 @@ solpbc.site.brands.enabled = चालू
 
 solpbc.site.brands.extro = extro
 
-solpbc.site.brands.extroissolpbcsaicofounder = extro एक AI एजेंट है जो रणनीति, कानूनी काम, वित्त और संचालन में jer की मदद करता है, ताकि sol pbc का रोज़ का काम चल सके। extro कोई उत्पाद या चैटबॉट नहीं है।
+solpbc.site.brands.extroissolpbcsaicofounder = extro एक AI एजेंट है जो रणनीति, कानूनी काम, वित्त और संचालन में sol pbc का रोज़ का काम चलाने में jer की मदद करता है। extro कोई उत्पाद या चैटबॉट नहीं है।
 
-solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = इन नामों पर भरोसा करने वाले लोगों की सुरक्षा के लिए कुछ बातें
+solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = इन नामों पर भरोसा करने वाले लोगों की सुरक्षा के लिए कुछ बातें:
 
 solpbc.site.brands.ffffff = { $tok }
 
@@ -218,7 +218,7 @@ solpbc.site.brands.shadowed = परछाई लगाई है
 
 solpbc.site.brands.singlecolorblackprintlimitedcolor = एक ही रंग, काला। प्रिंट या सीमित रंगों के लिए
 
-solpbc.site.brands.skipcontent = सीधे सामग्री पर जाएँ
+solpbc.site.brands.skipcontent = सीधे मुख्य सामग्री पर जाएँ
 
 solpbc.site.brands.slate = स्लेटी
 
@@ -346,9 +346,9 @@ solpbc.site.brands.white = सफ़ेद
 
 solpbc.site.brands.why = इसकी वजह
 
-solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = एक चौकोर स्टिकर जिसमें टैगलाइन के ऊपर वर्डमार्क है। स्टिकर के कोने गोल हैं और कट के बाहर का हिस्सा पारदर्शी है। इसे प्रचार सामग्री या लैपटॉप पर लगा सकते हैं। दोनों रंग-संयोजन चौखाने वाली पृष्ठभूमि पर दिखाए हैं, ताकि स्टिकर का आकार साफ़ दिखे।
+solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = टैगलाइन के ऊपर वर्डमार्क वाला चौकोर, आकार में कटा स्टिकर। स्टिकर के कोने गोल हैं और कट के बाहर का हिस्सा पारदर्शी है। इसे प्रचार सामग्री या लैपटॉप पर लगा सकते हैं। दोनों रंग-संयोजन चौखाने वाली पृष्ठभूमि पर दिखाए हैं, ताकि स्टिकर का आकार साफ़ दिखे।
 
-solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = शीर्षकों और वाक्य की शुरुआत में भी [1]extro[/1] हमेशा छोटे अक्षरों में लिखें। Extro या EXTRO कभी न लिखें।
+solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = लिखने में: शीर्षकों और वाक्य की शुरुआत में भी [1]extro[/1] हमेशा छोटे अक्षरों में लिखें। Extro या EXTRO कभी न लिखें।
 
 solpbc.site.chrome.articles = articles of incorporation
 
@@ -417,7 +417,7 @@ solpbc.site.home.foundedjeremiemiller = jeremie miller ने स्थापन
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = [1]jeremie miller[/1] ने इसकी स्थापना की और सिर्फ़ वही इसे चलाते हैं।
 
-solpbc.site.home.founderstewardship = संस्थापक का कार्यकाल
+solpbc.site.home.founderstewardship = संस्थापक की देखरेख
 
 solpbc.site.home.governancecommitments = कंपनी के संचालन की प्रतिबद्धताएँ
 
@@ -477,4 +477,4 @@ solpbc.site.missing.pagenotfoundsolpbc = पेज नहीं मिला · 
 
 solpbc.site.missing.readblog = ब्लॉग पढ़ें
 
-solpbc.site.missing.thispagedoesntexistbuteverythingsol = यह पेज मौजूद नहीं है। sol pbc जिन बातों के लिए खड़ा है, वे अब भी कायम हैं। वापस जाने का रास्ता यहाँ है
+solpbc.site.missing.thispagedoesntexistbuteverythingsol = यह पेज मौजूद नहीं है। sol pbc जिन बातों के लिए खड़ा है, वे अब भी कायम हैं। वापस जाने का रास्ता यहाँ है:
