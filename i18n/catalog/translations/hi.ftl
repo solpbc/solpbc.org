@@ -465,7 +465,7 @@ solpbc.site.home.yourdataisneversold = आपका डेटा कभी ब�
 
 solpbc.site.missing.backsolpbcorg = { $dom1 } पर वापस जाएँ
 
-solpbc.site.missing.brandassets = ब्रैंड सामग्री
+solpbc.site.missing.brandassets = ब्रांड सामग्री
 
 solpbc.site.missing.contactus = हमसे संपर्क करें
 
