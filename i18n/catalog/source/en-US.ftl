@@ -480,3 +480,9 @@ solpbc.site.brands.solstonemarkelement2 = mark
 
 solpbc.site.brands.solstonemarkalt = solstone mark
 solpbc.site.chrome.english.notice = the privacy policy is in English. if you have questions, ask at support.solstone.app.
+
+solpbc.site.chrome.language = language
+
+solpbc.site.chrome.language.current = language: { $language }
+
+solpbc.site.chrome.language.browser = browser language

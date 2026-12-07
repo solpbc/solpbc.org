@@ -1,20 +1,19 @@
 #!/bin/sh
 # gen-sitemap.sh — regenerate public/sitemap.xml from the public/ tree.
 #
-# Why this exists: sitemap.xml was hand-maintained and drifted every time a
-# blog post or talk landed (req_xdm3wx4j). This rebuilds it deterministically
-# from what's actually served, so it can never drift again. `make deploy`
-# runs it first, so every deploy ships a current sitemap.
+# Rebuilds sitemap.xml deterministically from committed English pages plus
+# the non-English packaged locales declared in i18n/compiler.json for the
+# indexable localized routes (/, /brands/, /contact). Explicit /en/ escape-hatch
+# URLs canonicalize to the bare English URLs and stay out of the sitemap.
 #
 # Rules:
-#   - Every .html file under public/ becomes one <url>.
-#   - <loc> is the page's own <link rel="canonical"> when it declares one
-#     (single source of truth — the sitemap can never disagree with a page's
-#     declared canonical, e.g. /contact has no trailing slash). Pages without
-#     a canonical fall back to the clean URL the worker serves
-#     (no .html; index.html -> dir/).
-#   - Pages carrying a robots "noindex" meta are skipped (e.g. /contact/thanks).
-#   - <lastmod> is the file's last git commit date (today if untracked).
+#   - Every non-noindex .html file under public/ becomes one <url>.
+#   - <loc> is the page's own <link rel="canonical"> when it declares one,
+#     falling back to the clean URL the worker serves.
+#   - Pages carrying a robots "noindex" meta are skipped (e.g. /contact/thanks, 404).
+#   - For indexable catalog routes, emit one <url> per non-source packaged locale
+#     under /<slug><path> using the newer commit date of the HTML page and that
+#     locale's generated .ftl file.
 #   - Binaries (PDF/zip) are never in the sitemap — only .html is walked.
 set -eu
 
@@ -22,6 +21,30 @@ cd "$(dirname "$0")/.."
 ROOT=public
 BASE=https://solpbc.org
 OUT="$ROOT/sitemap.xml"
+
+non_source_locales=$(node --input-type=module -e '
+  import { readFileSync } from "node:fs";
+  const cfg = JSON.parse(readFileSync("i18n/compiler.json", "utf8"));
+  const items = [...new Set(cfg.locales)]
+    .filter((tag) => tag !== "en-US")
+    .map((tag) => `${tag} ${tag.toLowerCase()}`)
+    .sort((a, b) => a.localeCompare(b, "en"));
+  for (const line of items) console.log(line);
+')
+
+git_date() {
+  d=$(git log -1 --format=%cs -- "$1" 2>/dev/null || true)
+  [ -n "$d" ] || d=$(date +%F)
+  printf '%s' "$d"
+}
+
+max_date() {
+  if [ "$1" \> "$2" ]; then
+    printf '%s' "$1"
+  else
+    printf '%s' "$2"
+  fi
+}
 
 tmp=$(mktemp)
 {
@@ -47,11 +70,29 @@ tmp=$(mktemp)
       loc="$BASE$path"
     fi
 
-    lastmod=$(git log -1 --format=%cs -- "$f" 2>/dev/null || true)
-    [ -n "$lastmod" ] || lastmod=$(date +%F)
+    lastmod=$(git_date "$f")
 
     printf '  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n' \
       "$loc" "$lastmod"
+
+    if [ -n "$non_source_locales" ]; then
+      case "$f" in
+        public/index.html|public/brands/index.html|public/contact/index.html)
+          route_path=${loc#"$BASE"}
+          printf '%s\n' "$non_source_locales" | while IFS=' ' read -r tag slug; do
+            [ -n "$tag" ] || continue
+            ftl="i18n/generated/esm/solpbc-org/${tag}.ftl"
+            loc_mod="$lastmod"
+            if [ -f "$ftl" ]; then
+              ftl_date=$(git_date "$ftl")
+              loc_mod=$(max_date "$lastmod" "$ftl_date")
+            fi
+            printf '  <url>\n    <loc>%s/%s%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n' \
+              "$BASE" "$slug" "$route_path" "$loc_mod"
+          done
+          ;;
+      esac
+    fi
   done
 
   echo '</urlset>'

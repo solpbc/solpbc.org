@@ -1,0 +1,16 @@
+{
+  "description": "Accessible label for the footer language navigation list.",
+  "context": "Used as aria-label on the <nav> element inside the footer language picker disclosure across localized solpbc.org pages. Keep concise and lowercase in languages that distinguish case, matching the site's footer chrome.",
+  "surfaces": [
+    "solpbc.org"
+  ],
+  "bundles": [
+    "solpbc-org"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "a22707f5d7a090b1298317080a3b74f4259a3a6831f5d050ccbcce825da1e148",
+  "risk": "routine",
+  "auto_merge": true
+}

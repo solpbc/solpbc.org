@@ -8,18 +8,46 @@ routes = [
   { pattern = "www.solpbc.org", custom_domain = true },
 ]
 
+[build]
+command = "node bin/build-dist.mjs"
+watch_dir = ["public", "i18n/templates", "bin", "worker.js"]
+
 [assets]
-directory = "./public"
+directory = "./dist/public"
 binding = "ASSETS"
-# Force Worker invocation for these paths so applySecurityHeaders() sets their
-# specific (looser-than-base) CSP instead of the tight default _headers /* CSP:
-#   /contact*  → CONTACT_CSP  (Cloudflare Turnstile on the contact form)
-#   /demo/*    → DEMO_CSP     (stage-tool walkthroughs)
-#   /talks/*   → TALKS_CSP    (recorded talks with Cloudflare Stream embeds)
-#   /brands*   → BRANDS_CSP   (brand media portal same-origin clipboard JS — build spec §5.6)
+# Force Worker invocation for:
+#   - bare localized routes (/, /index.html, /404, /404.html, /brands*, /contact*)
+#     so the Worker negotiates Accept-Language in place with Vary: Accept-Language
+#   - internal /_auto/* staging paths so direct external requests receive 404
+#   - localized /<locale>/brands* and /<locale>/contact* so applySecurityHeaders()
+#     sets BRANDS_CSP / CONTACT_CSP and Content-Language without widening _headers
+#   - /demo/* and /talks/* for per-page CSP (English-only)
+# Explicit /<locale>/ home pages stay outside run_worker_first and serve directly
+# from static assets with Content-Language set in dist/public/_headers.
+# Blog, legal pages (/privacy, /articles, /bylaws), static assets, and
+# /transparency/tuf-root.txt stay outside run_worker_first.
 # The _headers /* CSP is the tight BASE and stays identical to SECURITY_HEADERS in
 # worker.js; per-page relaxations live ONLY here + the worker, never widen _headers.
-run_worker_first = ["/contact", "/contact/*", "/demo/*", "/talks/*", "/brands", "/brands.html", "/brands/*"]
+run_worker_first = [
+  "/",
+  "/index.html",
+  "/404",
+  "/404.html",
+  "/_auto",
+  "/_auto/*",
+  "/contact",
+  "/contact/*",
+  "/demo/*",
+  "/talks/*",
+  "/brands",
+  "/brands.html",
+  "/brands/*",
+  "/*/contact",
+  "/*/contact/*",
+  "/*/brands",
+  "/*/brands.html",
+  "/*/brands/*",
+]
 
 [[unsafe.bindings]]
 name = "CONTACT_LIMITER"

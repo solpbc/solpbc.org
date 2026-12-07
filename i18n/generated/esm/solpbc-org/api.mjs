@@ -1108,6 +1108,25 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "solpbc.site.chrome.language": {
+    resourceKey: "m736f6c7062632e736974652e6368726f6d652e6c616e6775616765",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "solpbc.site.chrome.language.browser": {
+    resourceKey: "m736f6c7062632e736974652e6368726f6d652e6c616e67756167652e62726f77736572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "solpbc.site.chrome.language.current": {
+    resourceKey: "m736f6c7062632e736974652e6368726f6d652e6c616e67756167652e63757272656e74",
+    formatIntent: "text",
+    arguments: [
+      { name: "language", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles": {
     resourceKey: "m736f6c7062632e736974652e6368726f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573",
     formatIntent: "text",

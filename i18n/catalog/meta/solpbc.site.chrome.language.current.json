@@ -1,0 +1,21 @@
+{
+  "description": "Accessible label for the footer language picker button, announcing the currently displayed language.",
+  "context": "Used as aria-label on the <summary> element of the footer language picker on localized solpbc.org pages. { $language } is the current language's own native name (for example Deutsch or ไทย) and must stay verbatim.",
+  "surfaces": [
+    "solpbc.org"
+  ],
+  "bundles": [
+    "solpbc-org"
+  ],
+  "arguments": [
+    {
+      "name": "language",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 80,
+  "source_revision": "1b105794ea079169a757d65b31160e71d1699cc12636e2b16e85941b67a7d18e",
+  "risk": "routine",
+  "auto_merge": true
+}

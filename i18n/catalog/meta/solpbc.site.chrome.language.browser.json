@@ -1,0 +1,16 @@
+{
+  "description": "Option in the footer language picker that returns to automatic browser-language selection.",
+  "context": "Shown as a link inside the footer language picker only when viewing an explicit /<locale>/ URL (such as /de/ or /en/) on solpbc.org. Clicking it navigates back to the unprefixed URL, which negotiates the visitor's Accept-Language header without cookies.",
+  "surfaces": [
+    "solpbc.org"
+  ],
+  "bundles": [
+    "solpbc-org"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 48,
+  "source_revision": "5822f03349ec9856d7ef8fd5d2348c5e003448d7d3dbcea36ac10bf18c048f26",
+  "risk": "routine",
+  "auto_merge": true
+}

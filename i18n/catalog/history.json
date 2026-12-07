@@ -2321,6 +2321,50 @@
       "selector": null
     },
     {
+      "id": "solpbc.site.chrome.language",
+      "resource": "m736f6c7062632e736974652e6368726f6d652e6c616e6775616765",
+      "namespace": "solpbc.site.chrome",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "solpbc.site.chrome.language.browser",
+      "resource": "m736f6c7062632e736974652e6368726f6d652e6c616e67756167652e62726f77736572",
+      "namespace": "solpbc.site.chrome.language",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "solpbc.site.chrome.language.current",
+      "resource": "m736f6c7062632e736974652e6368726f6d652e6c616e67756167652e63757272656e74",
+      "namespace": "solpbc.site.chrome.language",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "language",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles",
       "resource": "m736f6c7062632e736974652e6368726f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573",
       "namespace": "solpbc.site.chrome",

@@ -47,3 +47,83 @@ test('non-English pages with a privacy link include the escaped English-policy n
   }
   assert.ok(!nonEn.get('public/404.html').includes('english-notice'),'404.html should omit notice');
 });
+
+test('single-locale build hides language picker and hreflang tags', () => {
+  const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+  const pages = buildPages(root, render, 'en-US', { packagedLocales: ['en-US'] });
+  const home = pages.get('public/index.html');
+  assert.ok(!home.includes('class="lang-picker"'));
+  assert.ok(!home.includes('rel="alternate" hreflang='));
+  assert.ok(!pages.get('public/404.html').includes('rel="canonical"'));
+});
+
+test('multi-locale build emits canonical, hreflang, picker, and scoped link rewriting', () => {
+  const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+  const ten = ['de', 'en-US', 'es-419', 'fr', 'hi', 'it', 'my', 'te', 'th', 'zh-Hans'];
+  const stubRender = (_locale, id, args, options) => render('en-US', id, args, options);
+
+  // Bare English
+  const bareEn = buildPages(root, stubRender, 'en-US', { packagedLocales: ten, prefixed: false });
+  const bareHome = bareEn.get('public/index.html');
+  assert.ok(bareHome.includes('<html lang="en" dir="ltr">'));
+  assert.ok(bareHome.includes('<link rel="canonical" href="https://solpbc.org/">'));
+  assert.ok(bareHome.includes('<link rel="alternate" hreflang="en" href="https://solpbc.org/">'));
+  assert.ok(bareHome.includes('<link rel="alternate" hreflang="x-default" href="https://solpbc.org/">'));
+  assert.ok(bareHome.includes('<link rel="alternate" hreflang="es" href="https://solpbc.org/es-419/">'));
+  assert.ok(!bareHome.includes('hreflang="es-419"'));
+  assert.ok(bareHome.includes('<link rel="alternate" hreflang="zh-Hans" href="https://solpbc.org/zh-hans/">'));
+  assert.ok(!bareHome.includes('rel="alternate" hreflang="en" href="https://solpbc.org/en/"'));
+  assert.ok(bareHome.includes('class="lang-picker"'));
+  assert.ok(!bareHome.includes('class="lang-picker-auto"'));
+  assert.ok(bareHome.includes('href="/en/" lang="en" hreflang="en" aria-current="true"'));
+  assert.ok(bareHome.includes('<a href="/contact">'));
+  assert.equal((bareHome.match(/rel="alternate" hreflang=/g) || []).length, 11);
+
+  // Explicit /en/ escape hatch: canonical -> bare, NO hreflang, prefixed internal links, browser-language reset
+  const expEn = buildPages(root, stubRender, 'en-US', { packagedLocales: ten, prefixed: true });
+  const expEnHome = expEn.get('public/index.html');
+  assert.ok(expEnHome.includes('<link rel="canonical" href="https://solpbc.org/">'));
+  assert.ok(!expEnHome.includes('rel="alternate" hreflang='));
+  assert.ok(expEnHome.includes('class="lang-picker-auto"'));
+  assert.ok(expEnHome.includes('href="/en/" lang="en" hreflang="en" aria-current="page"'));
+  assert.ok(expEnHome.includes('<a href="/en/contact">'));
+  assert.ok(expEnHome.includes('<a href="/privacy">'));
+  assert.ok(expEnHome.includes('<a href="/blog/">'));
+  assert.ok(expEnHome.includes('href="/static/mark.svg"'));
+  assert.ok(expEnHome.includes('src="/static/pbc-wordmark.svg"'));
+  assert.ok(expEnHome.includes('href="/20261537456.pdf"'));
+  assert.ok(expEn.get('public/contact/index.html').includes('action="/api/contact?lang=en"'));
+  assert.ok(expEn.get('public/contact/index.html').includes('src="/contact/contact.js"'));
+
+  // Explicit /de/
+  const expDe = buildPages(root, stubRender, 'de', { packagedLocales: ten, prefixed: true });
+  const expDeHome = expDe.get('public/index.html');
+  assert.ok(expDeHome.includes('<html lang="de" dir="ltr">'));
+  assert.ok(expDeHome.includes('<link rel="canonical" href="https://solpbc.org/de/">'));
+  assert.ok(expDeHome.includes('<meta property="og:url" content="https://solpbc.org/de/">'));
+  assert.equal((expDeHome.match(/rel="alternate" hreflang=/g) || []).length, 11);
+  assert.ok(expDe.get('public/brands/index.html').includes('src="/de/brands/brand.js"'));
+  assert.ok(expDe.get('public/brands/index.html').includes('<a href="/de/contact">'));
+  assert.ok(expDe.get('public/brands/index.html').includes('href="/brands/assets/sol-pbc.zip"'));
+  assert.ok(expDe.get('public/contact/index.html').includes('src="/de/contact/contact.js"'));
+  assert.ok(expDe.get('public/contact/index.html').includes('action="/api/contact?lang=de"'));
+
+  // Bare auto-negotiated /de/ keeps internal links bare but uses localized JS and honest canonical
+  const autoDe = buildPages(root, stubRender, 'de', { packagedLocales: ten, prefixed: false });
+  assert.ok(autoDe.get('public/index.html').includes('<link rel="canonical" href="https://solpbc.org/de/">'));
+  assert.ok(autoDe.get('public/index.html').includes('<a href="/contact">'));
+  assert.ok(!autoDe.get('public/index.html').includes('class="lang-picker-auto"'));
+  assert.ok(autoDe.get('public/contact/index.html').includes('src="/de/contact/contact.js"'));
+  assert.ok(autoDe.get('public/contact/index.html').includes('action="/api/contact"'));
+  assert.ok(!autoDe.get('public/contact/index.html').includes('?lang=de'));
+
+  // noindex pages never emit hreflang; 404 picker targets locale home pages, not /<slug>/404
+  assert.ok(!expDe.get('public/contact/thanks/index.html').includes('rel="alternate" hreflang='));
+  assert.ok(!expDe.get('public/404.html').includes('rel="alternate" hreflang='));
+  assert.ok(!expDe.get('public/404.html').includes('rel="canonical"'));
+  assert.ok(!expDe.get('public/404.html').includes('href="/th/404"'));
+  assert.ok(expDe.get('public/404.html').includes('href="/th/" lang="th" hreflang="th"'));
+
+  // Worker template embeds exact ordered PACKAGED_LOCALES
+  assert.ok(bareEn.get('worker.js').includes('["en-US","de","es-419","fr","hi","it","my","te","th","zh-Hans"]'));
+});
