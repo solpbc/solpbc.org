@@ -479,3 +479,9 @@ solpbc.site.missing.readblog = ဘလော့ဂ်ကို ဖတ်ပါ
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = ဤစာမျက်နှာ မရှိပါ။ သို့သော် sol pbc ရပ်တည်သည့် တန်ဖိုးများသည် ရှိနေဆဲ ဖြစ်သည်။ ဤနေရာမှ ပြန်သွားနိုင်သည်။
 solpbc.site.chrome.english.notice = ကိုယ်ရေးကိုယ်တာ လုံခြုံမှု မူဝါဒသည် အင်္ဂလိပ်ဘာသာဖြင့် ဖြစ်သည်။ မေးခွန်းများ ရှိပါက support.solstone.app တွင် မေးမြန်းပါ။
+
+solpbc.site.chrome.language = ဘာသာစကား
+
+solpbc.site.chrome.language.current = ဘာသာစကား: { $language }
+
+solpbc.site.chrome.language.browser = ဘရောက်ဇာ ဘာသာစကား

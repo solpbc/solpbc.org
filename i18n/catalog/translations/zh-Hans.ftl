@@ -479,3 +479,9 @@ solpbc.site.missing.readblog = 阅读博客
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = 这个页面不存在，但 sol pbc 所代表的一切都还在。回去的路在这里：
 solpbc.site.chrome.english.notice = 隐私政策为英语。如果你有问题，在 support.solstone.app 提问。
+
+solpbc.site.chrome.language = 语言
+
+solpbc.site.chrome.language.current = 语言：{ $language }
+
+solpbc.site.chrome.language.browser = 浏览器语言

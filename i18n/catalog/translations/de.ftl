@@ -479,3 +479,9 @@ solpbc.site.missing.readblog = den Blog lesen
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = diese Seite gibt es nicht — aber alles, wofür sol pbc steht, gibt es noch. hier ist der Weg zurück:
 solpbc.site.chrome.english.notice = die Datenschutzerklärung ist auf Englisch. wenn du Fragen hast, frag unter support.solstone.app.
+
+solpbc.site.chrome.language = Sprache
+
+solpbc.site.chrome.language.current = Sprache: { $language }
+
+solpbc.site.chrome.language.browser = Browsersprache

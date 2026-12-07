@@ -479,3 +479,9 @@ solpbc.site.missing.readblog = ब्लॉग पढ़ें
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = यह पेज मौजूद नहीं है। sol pbc जिन बातों के लिए खड़ा है, वे अब भी कायम हैं। वापस जाने का रास्ता यहाँ है:
 solpbc.site.chrome.english.notice = निजता नीति अंग्रेज़ी में है। अगर आपका कोई सवाल हो, तो support.solstone.app पर पूछें।
+
+solpbc.site.chrome.language = भाषा
+
+solpbc.site.chrome.language.current = भाषा: { $language }
+
+solpbc.site.chrome.language.browser = ब्राउज़र की भाषा

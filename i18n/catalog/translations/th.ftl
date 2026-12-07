@@ -479,3 +479,9 @@ solpbc.site.missing.readblog = อ่านบล็อก
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = หน้านี้ไม่มีอยู่ แต่สิ่งที่ sol pbc ยึดมั่นยังอยู่ครบ กลับไปได้ทางนี้
 solpbc.site.chrome.english.notice = นโยบายความเป็นส่วนตัวเป็นภาษาอังกฤษ หากคุณมีคำถาม ถามได้ที่ support.solstone.app
+
+solpbc.site.chrome.language = ภาษา
+
+solpbc.site.chrome.language.current = ภาษา: { $language }
+
+solpbc.site.chrome.language.browser = ภาษาของเบราว์เซอร์
