@@ -407,7 +407,7 @@ solpbc.site.contact.yourname = आपका नाम
 
 solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = जब jer निदेशक नहीं रहेंगे, तब इन शर्तों में संशोधन सिर्फ़ सुरक्षा मज़बूत करने के लिए या अनिवार्य कानून का पालन करने के लिए उसकी सख़्त ज़रूरत की न्यूनतम सीमा तक हो सकेगा। इन्हें कमज़ोर करने वाले संशोधनों पर हमेशा के लिए रोक है।
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = हर विलय, अधिग्रहण या नियंत्रण के हस्तांतरण की शर्त है कि उत्तराधिकारी लगभग समकक्ष लोकहित उद्देश्य बनाए रखने के लिए कानूनी तौर पर बाध्य हो और ऐसी शर्तें अपनाए जो Article 8 की शर्तों से कम सुरक्षा न दें। जो संस्था इन सुरक्षाओं का पालन नहीं करेगी, उसे अधिग्रहण की अनुमति नहीं है।
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = any merger, acquisition, or transfer of control is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and must assume covenants no less protective than those in article 8. acquisition by an entity that wouldn't honor these protections is not permitted.
 
 solpbc.site.home.continuitybeyondfounder = संस्थापक के बाद भी निरंतरता
 
@@ -449,7 +449,7 @@ solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = कंपन�
 
 solpbc.site.home.strengtheningonly = सिर्फ़ मज़बूत किया जा सकता है
 
-solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = ये प्रतिबद्धताएँ कानूनी रूप से बाध्यकारी हैं और Colorado के सचिव के कार्यालय में दाखिल हैं।
+solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = these commitments are legally binding, filed with the colorado secretary of state.
 
 solpbc.site.home.trysolstone = solstone आज़माएँ →
 

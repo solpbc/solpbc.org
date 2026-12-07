@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = sol pbc 标志
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc：一家推进数字自决的 public benefit corporation。有约束力的 charter 约定保护你的数据。开源、隐私优先的 AI 工具。由 jeremie miller 创立，他创建了 XMPP。
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc 绝不会为任何形式的报酬而出售、许可、再许可或出租用户数据，包括匿名化、聚合或去标识化的数据。没有例外。
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] 是个人 journal 平台。solstone 应用收下你分享给它的内容，全部进入你的 journal，一份开源、本地优先的记忆，你所用的智能体可以据此工作。你的 journal 始终是私密的，而且只属于你。
 

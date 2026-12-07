@@ -405,7 +405,7 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = ton message a été envoyé �
 
 solpbc.site.contact.yourname = ton nom
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = quand jer cessera d’exercer ses fonctions d’administrateur, les engagements ne pourront être modifiés que pour renforcer ces protections ou pour se conformer à la loi impérative dans la stricte mesure requise. tout affaiblissement est définitivement exclu.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections or to comply with mandatory law to the minimum extent strictly required. weakening amendments are foreclosed forever.
 
 solpbc.site.home.anymergeracquisitionortransfercontroliscondit = toute fusion, acquisition ou prise de contrôle est conditionnelle : le successeur doit être juridiquement tenu de préserver un objectif d’intérêt public substantiellement équivalent et d’assumer des engagements au moins aussi protecteurs que ceux de l’article 8. aucune acquisition par une entité qui ne respecterait pas ces protections n’est autorisée.
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = logo de sol pbc
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — une public benefit corporation qui fait avancer l’autodétermination numérique. des engagements statutaires contraignants protègent tes données. des outils d’IA open source qui privilégient la confidentialité. fondée par jeremie miller, créateur de XMPP.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc ne vendra, ne concédera sous licence ou sous-licence ni ne louera jamais les données des personnes qui utilisent ses outils, y compris les données anonymisées, agrégées ou désidentifiées, contre quelque forme de rémunération que ce soit. point.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal est toujours privé, rien qu’à toi.
 

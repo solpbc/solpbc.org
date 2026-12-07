@@ -427,7 +427,7 @@ solpbc.site.home.missionalignedsuccessorsonly = solo successori allineati alla m
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privacy[/1] · [2]statuto[/2] · [3]atto costitutivo[/3] · [4]blog[/4] · [5]contatto[/5] · sol pbc, solstone e vit sono marchi di sol pbc.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = una società benefit con patti vincolanti dell'atto costitutivo: i tuoi dati non vengono mai venduti; qualsiasi acquisizione è condizionata al fatto che il successore preservi queste protezioni. strumenti di IA open source, privacy-first.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = a public benefit corporation with binding charter covenants: your data is never sold; any acquisition is conditional on the successor preserving these protections. open source, privacy-first AI tools.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]leggi l'atto costitutivo[/1] · [2]leggi lo statuto[/2] · [3]atto costitutivo modificato e riformulato (PDF, 2026-05-01)[/3] · [4]deposito di costituzione originale (PDF, 2026-01-01)[/4]
 
@@ -439,7 +439,7 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — autodeterminazione
 
 solpbc.site.home.solpbclogo = logo di sol pbc
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — una società benefit che promuove l'autodeterminazione digitale. i patti vincolanti dell'atto costitutivo proteggono i tuoi dati. strumenti di IA open source, privacy-first. fondata da jeremie miller, creatore di XMPP.
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — a public benefit corporation advancing digital self-determination. binding charter covenants protect your data. open source, privacy-first AI tools. founded by jeremie miller, creator of XMPP.
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc non venderà mai, né licenzierà, né sublicenzierà, né darà in locazione i dati utente — compresi i dati anonimizzati, aggregati o de-identificati — per alcuna forma di compenso. punto.
 

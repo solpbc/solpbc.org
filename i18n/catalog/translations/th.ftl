@@ -405,7 +405,7 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = ส่งข้อควา�
 
 solpbc.site.contact.yourname = ชื่อของคุณ
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = เมื่อ jer พ้นจากตำแหน่งกรรมการ จะแก้ข้อผูกพันได้เฉพาะเพื่อเพิ่มการคุ้มครองเหล่านี้ หรือเพื่อปฏิบัติตามกฎหมายที่มีผลบังคับเท่าที่จำเป็นอย่างเคร่งครัด ห้ามแก้ให้การคุ้มครองลดลงตลอดไป
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections or to comply with mandatory law to the minimum extent strictly required. weakening amendments are foreclosed forever.
 
 solpbc.site.home.anymergeracquisitionortransfercontroliscondit = การควบรวม การเข้าซื้อ หรือการโอนอำนาจควบคุมทุกกรณีมีเงื่อนไข ผู้สืบทอดต้องมีข้อผูกพันตามกฎหมายให้คงวัตถุประสงค์เพื่อประโยชน์สาธารณะที่เทียบเท่ากันในสาระสำคัญ และต้องรับข้อผูกพันที่คุ้มครองไม่น้อยกว่า Article 8 ห้ามให้องค์กรที่จะไม่รักษาการคุ้มครองเหล่านี้เข้าซื้อ
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = โลโก้ sol pbc
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc คือ public benefit corporation ที่ส่งเสริมการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง ข้อผูกพันตามเอกสารจัดตั้งบริษัทซึ่งมีผลตามกฎหมายคุ้มครองข้อมูลของคุณ เครื่องมือ AI แบบโอเพนซอร์สที่ให้ความสำคัญกับความเป็นส่วนตัวเป็นอันดับแรก ก่อตั้งโดย jeremie miller ผู้สร้าง XMPP
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc จะไม่ขาย อนุญาตให้ใช้สิทธิ อนุญาตให้ใช้สิทธิต่อ หรือให้เช่าข้อมูลผู้ใช้โดยรับค่าตอบแทนไม่ว่ารูปแบบใด รวมถึงข้อมูลที่ทำให้ไม่ระบุตัวบุคคล ข้อมูลที่นำมารวมกัน หรือข้อมูลที่นำส่วนที่ระบุตัวบุคคลออก
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] คือแพลตฟอร์ม journal ส่วนตัว แอป solstone รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 

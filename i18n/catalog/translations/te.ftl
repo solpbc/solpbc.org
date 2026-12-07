@@ -407,11 +407,11 @@ solpbc.site.contact.yourname = మీ పేరు
 
 solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = jer డైరెక్టర్‌గా ఉండడం ఆగిన తర్వాత, ఈ రక్షణలను బలపరచడానికి మాత్రమే, లేదా తప్పనిసరి చట్టానికి కచ్చితంగా అవసరమైన కనిష్ట పరిధిలో కట్టుబడడానికి మాత్రమే, ఒప్పందాలను సవరించవచ్చు. బలహీనపరిచే సవరణలు శాశ్వతంగా మూసివేయబడ్డాయి.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = ఏ విలీనమైనా, కొనుగోలైనా, లేదా నియంత్రణ బదిలీ అయినా షరతుతో కూడుకున్నది: సక్సెసర్ సమానమైన ప్రయోజన లక్ష్యాన్ని కాపాడేలా చట్టబద్ధంగా బద్ధంగా ఉండాలి, మరియు ఆర్టికల్ 8లోని ఒప్పందాలకంటే తక్కువ రక్షణ లేని ఒప్పందాలను స్వీకరించాలి. ఈ రక్షణలను గౌరవించని సంస్థ కొనుగోలు అనుమతించబడదు.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = any merger, acquisition, or transfer of control is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and must assume covenants no less protective than those in article 8. acquisition by an entity that wouldn't honor these protections is not permitted.
 
 solpbc.site.home.continuitybeyondfounder = వ్యవస్థాపకుడి తర్వాత కొనసాగింపు
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = jer డైరెక్టర్‌గా ఉన్న స్టీవార్డ్‌షిప్‌లో, కంపెనీ ఒప్పందాలను ఆయన వ్యక్తిగత, వ్రాతపూర్వక అనుమతి లేకుండా సవరించలేం. ఆ హక్కును అప్పగించలేం.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = during jer's stewardship as a director, the company's covenants can't be amended without his personal, written consent — a right that cannot be delegated.
 
 solpbc.site.home.foundedjeremiemiller = jeremie miller స్థాపించారు
 
