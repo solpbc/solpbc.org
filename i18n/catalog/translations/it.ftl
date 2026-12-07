@@ -232,7 +232,7 @@ solpbc.site.brands.solpbcclearspacediagram = diagramma dell'area di rispetto di 
 
 solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc è una società benefit del colorado che costruisce strumenti open-source, rispettosi della privacy, per l'autodeterminazione digitale, e lascia che le persone raccolgano direttamente i propri dati personali e ne ricavino comprensione. il prodotto di punta dell'azienda è solstone, una piattaforma di diario personale open-source e local-first. l'app di solstone prende ciò che condividi con lei, e tutto va nel tuo diario: una memoria da cui possono lavorare gli agenti che usi, sempre privata, solo tua. patti vincolanti nell'atto costitutivo fissano gli impegni di privacy su customer data al livello della carta costitutiva: ogni successore deve essere vincolato dagli stessi patti, customer data non si vende né si condivide mai, e i patti non si possono modificare senza la firma personale del fondatore e, dopo di lui, il linguaggio può solo rafforzarsi, mai indebolirsi. fondata da jer (creatore di XMPP/Jabber) nel 2026.
 
-solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — la società benefit dietro solstone e vit.
+solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — la public benefit corporation dietro solstone e vit.
 
 solpbc.site.brands.solpbcsolstonevitaretrademarkssolpbc = sol pbc, solstone e vit sono marchi di sol pbc.
 
@@ -350,15 +350,15 @@ solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = il logotipo sopra 
 
 solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = nella scrittura: [1]extro[/1] è sempre in minuscolo, anche nei titoli e all'inizio di una frase; mai Extro o EXTRO.
 
-solpbc.site.chrome.articles = atto costitutivo
+solpbc.site.chrome.articles = articles
 
 solpbc.site.chrome.blog = blog
 
-solpbc.site.chrome.bylaws = statuto
+solpbc.site.chrome.bylaws = bylaws
 
 solpbc.site.chrome.contact = contatto
 
-solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]privacy[/2] · [3]statuto[/3] · [4]atto costitutivo[/4] · [5]blog[/5] · [6]contatto[/6]
+solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]privacy[/2] · [3]bylaws[/3] · [4]articles[/4] · [5]blog[/5] · [6]contatto[/6]
 
 solpbc.site.chrome.privacy = privacy
 
@@ -425,11 +425,11 @@ solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer cessa di rico
 
 solpbc.site.home.missionalignedsuccessorsonly = solo successori allineati alla missione
 
-solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privacy[/1] · [2]statuto[/2] · [3]atto costitutivo[/3] · [4]blog[/4] · [5]contatto[/5] · sol pbc, solstone e vit sono marchi di sol pbc.
+solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privacy[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]contatto[/5] · sol pbc, solstone e vit sono marchi di sol pbc.
 
 solpbc.site.home.publicbenefitcorporationbindingchartercovenants = a public benefit corporation with binding charter covenants: your data is never sold; any acquisition is conditional on the successor preserving these protections. open source, privacy-first AI tools.
 
-solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]leggi l'atto costitutivo[/1] · [2]leggi lo statuto[/2] · [3]atto costitutivo modificato e riformulato (PDF, 2026-05-01)[/3] · [4]deposito di costituzione originale (PDF, 2026-01-01)[/4]
+solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]leggi gli articles of incorporation[/1] · [2]leggi i bylaws[/2] · [3]articles modificati e riformulati (PDF, 2026-05-01)[/3] · [4]deposito di costituzione originale (PDF, 2026-01-01)[/4]
 
 solpbc.site.home.readourblog = leggi il nostro blog →
 
@@ -478,4 +478,5 @@ solpbc.site.missing.pagenotfoundsolpbc = pagina non trovata — sol pbc
 solpbc.site.missing.readblog = leggi il blog
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = questa pagina non esiste — ma tutto ciò che sol pbc rappresenta c'è ancora. ecco la via per tornare:
+
 solpbc.site.chrome.english.notice = l'informativa sulla privacy è in inglese. se hai domande, chiedi su support.solstone.app.
