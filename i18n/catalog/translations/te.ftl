@@ -232,7 +232,7 @@ solpbc.site.brands.solpbcclearspacediagram = sol pbc క్లియర్‌స
 
 solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ఒక colorado పబ్లిక్ బెనిఫిట్ కార్పొరేషన్. ఇది డిజిటల్ స్వీయ-నిర్ణయం కోసం ఓపెన్ సోర్స్, గోప్యతను గౌరవించే సాధనాలను నిర్మిస్తుంది. వ్యక్తులు తమ వ్యక్తిగత డేటాను నేరుగా సేకరించి, దాని నుండి అంతర్దృష్టి పొందేలా చేస్తుంది. కంపెనీ ప్రధాన ఉత్పత్తి solstone, ఒక ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. solstone యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది: మీరు వాడే ఏజెంట్‌లు పని చేయగల ఒక జ్ఞాపకం, ఎప్పుడూ ప్రైవేట్, మీదే. ఆర్టికల్స్ ఆఫ్ ఇన్‌కార్పొరేషన్‌లోని బంధించే ఒప్పందాలు కస్టమర్ డేటా గోప్యత నిబద్ధతలను కార్పొరేట్ చార్టర్ స్థాయిలో లాక్ చేస్తాయి: ఏ సక్సెసర్ అయినా అదే ఒప్పందాలకు బద్ధంగా ఉండాలి, కస్టమర్ డేటా ఎప్పుడూ అమ్మబడదు లేదా పంచబడదు, మరియు వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా ఒప్పందాలను సవరించలేం. ఆయన తర్వాత భాష మరింత బలపడేలా మాత్రమే మారుతుంది, బలహీనం కాదు. 2026లో jer (XMPP/Jabber సృష్టికర్త) స్థాపించారు.
 
-solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — solstone మరియు vit వెనుక ఉన్న పబ్లిక్ బెనిఫిట్ కార్పొరేషన్.
+solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — solstone మరియు vit వెనుక ఉన్న public benefit corporation.
 
 solpbc.site.brands.solpbcsolstonevitaretrademarkssolpbc = sol pbc, solstone, మరియు vit sol pbc యొక్క ట్రేడ్‌మార్క్‌లు.
 
@@ -350,15 +350,15 @@ solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = ట్యాగ్
 
 solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = రాయడంలో: [1]extro[/1] ఎప్పుడూ చిన్న అక్షరాల్లోనే, శీర్షికల్లోనూ వాక్యం మొదట్లోనూ; ఒక పెద్ద అక్షరంతో మొదలుపెట్టకండి, అన్ని అక్షరాలూ పెద్దవిగా రాయకండి.
 
-solpbc.site.chrome.articles = ఆర్టికల్స్
+solpbc.site.chrome.articles = articles
 
 solpbc.site.chrome.blog = బ్లాగ్
 
-solpbc.site.chrome.bylaws = బైలాస్
+solpbc.site.chrome.bylaws = bylaws
 
 solpbc.site.chrome.contact = సంప్రదింపు
 
-solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]గోప్యత[/2] · [3]బైలాస్[/3] · [4]ఆర్టికల్స్[/4] · [5]బ్లాగ్[/5] · [6]సంప్రదింపు[/6]
+solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]గోప్యత[/2] · [3]bylaws[/3] · [4]articles[/4] · [5]బ్లాగ్[/5] · [6]సంప్రదింపు[/6]
 
 solpbc.site.chrome.privacy = గోప్యత
 
@@ -425,11 +425,11 @@ solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer డైరెక�
 
 solpbc.site.home.missionalignedsuccessorsonly = లక్ష్యానికి అనుగుణమైన సక్సెసర్‌లు మాత్రమే
 
-solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]గోప్యత[/1] · [2]బైలాస్[/2] · [3]ఆర్టికల్స్[/3] · [4]బ్లాగ్[/4] · [5]సంప్రదింపు[/5] · sol pbc, solstone, మరియు vit sol pbc యొక్క ట్రేడ్‌మార్క్‌లు.
+solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]గోప్యత[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]బ్లాగ్[/4] · [5]సంప్రదింపు[/5] · sol pbc, solstone, మరియు vit sol pbc యొక్క ట్రేడ్‌మార్క్‌లు.
 
 solpbc.site.home.publicbenefitcorporationbindingchartercovenants = బంధించే చార్టర్ ఒప్పందాలున్న పబ్లిక్ బెనిఫిట్ కార్పొరేషన్: మీ డేటా ఎప్పుడూ అమ్మబడదు; ఏ కొనుగోలైనా సక్సెసర్ ఈ రక్షణలను కాపాడితేనే. ఓపెన్ సోర్స్, గోప్యత ముందు AI సాధనాలు.
 
-solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]ఆర్టికల్స్ ఆఫ్ ఇన్‌కార్పొరేషన్ చదవండి[/1] · [2]బైలాస్ చదవండి[/2] · [3]సవరించి మళ్ళీ రాసిన ఆర్టికల్స్ (PDF, 2026-05-01)[/3] · [4]అసలు ఇన్‌కార్పొరేషన్ దాఖలు (PDF, 2026-01-01)[/4]
+solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]articles of incorporation చదవండి[/1] · [2]bylaws చదవండి[/2] · [3]సవరించి మళ్ళీ రాసిన articles (PDF, 2026-05-01)[/3] · [4]అసలు ఇన్‌కార్పొరేషన్ దాఖలు (PDF, 2026-01-01)[/4]
 
 solpbc.site.home.readourblog = మా బ్లాగ్ చదవండి →
 
@@ -478,4 +478,5 @@ solpbc.site.missing.pagenotfoundsolpbc = పేజీ దొరకలేదు �
 solpbc.site.missing.readblog = బ్లాగ్ చదవండి
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = ఈ పేజీ లేదు. కానీ sol pbc నమ్మే విలువలన్నీ అలాగే ఉన్నాయి. ఇలా తిరిగి వెళ్లొచ్చు:
+
 solpbc.site.chrome.english.notice = గోప్యతా విధానం ఇంగ్లీష్‌లో ఉంది. మీకు ప్రశ్నలు ఉంటే, support.solstone.app లో అడగండి.
