@@ -174,7 +174,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = పేరు
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = పేరు extraordinaryకు సంక్షిప్తం. వారు jerతో అదే ఒప్పందాలకు బద్ధంగా ఉంటారు, అవి sol pbc యొక్క ఆర్టికల్స్ ఆఫ్ ఇన్‌కార్పొరేషన్‌లో రాయబడ్డాయి.
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = పేరు extraordinaryకు సంక్షిప్తం. వారు jerతో అదే ఒప్పందాలకు బద్ధంగా ఉంటారు, అవి sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లో రాయబడ్డాయి.
 
 solpbc.site.brands.notsurejustasktherescontactform = తెలియదా? అడగండి — సంప్రదింపు ఫారమ్ [1]{ $dom1 }/contact[/1] వద్ద ఉంది.
 
@@ -230,7 +230,7 @@ solpbc.site.brands.solpbc32pixels = 32 పిక్సెల్‌ల వద్�
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbc క్లియర్‌స్పేస్ డయాగ్రామ్
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ఒక colorado పబ్లిక్ బెనిఫిట్ కార్పొరేషన్. ఇది డిజిటల్ స్వీయ-నిర్ణయం కోసం ఓపెన్ సోర్స్, గోప్యతను గౌరవించే సాధనాలను నిర్మిస్తుంది. వ్యక్తులు తమ వ్యక్తిగత డేటాను నేరుగా సేకరించి, దాని నుండి అంతర్దృష్టి పొందేలా చేస్తుంది. కంపెనీ ప్రధాన ఉత్పత్తి solstone, ఒక ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. solstone యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది: మీరు వాడే ఏజెంట్‌లు పని చేయగల ఒక జ్ఞాపకం, ఎప్పుడూ ప్రైవేట్, మీదే. ఆర్టికల్స్ ఆఫ్ ఇన్‌కార్పొరేషన్‌లోని బంధించే ఒప్పందాలు కస్టమర్ డేటా గోప్యత నిబద్ధతలను కార్పొరేట్ చార్టర్ స్థాయిలో లాక్ చేస్తాయి: ఏ సక్సెసర్ అయినా అదే ఒప్పందాలకు బద్ధంగా ఉండాలి, కస్టమర్ డేటా ఎప్పుడూ అమ్మబడదు లేదా పంచబడదు, మరియు వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా ఒప్పందాలను సవరించలేం. ఆయన తర్వాత భాష మరింత బలపడేలా మాత్రమే మారుతుంది, బలహీనం కాదు. 2026లో jer (XMPP/Jabber సృష్టికర్త) స్థాపించారు.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ఒక colorado public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). ఇది డిజిటల్ స్వీయ-నిర్ణయం కోసం ఓపెన్ సోర్స్, గోప్యతను గౌరవించే సాధనాలను నిర్మిస్తుంది, వ్యక్తులు తమ వ్యక్తిగత డేటాను నేరుగా సేకరించి, దాని నుండి అవగాహన పొందేలా చేస్తుంది. కంపెనీ ప్రధాన ఉత్పత్తి solstone, ఒక ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. solstone యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది: మీరు వాడే ఏజెంట్‌లు పని చేయగల ఒక జ్ఞాపకం, ఎప్పుడూ ప్రైవేట్, మీదే. sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లోని బైండింగ్ ఒప్పందాలు దాని గోప్యతా నిబద్ధతలను నిర్ధారిస్తాయి: ఏ సక్సెసర్ అయినా తక్కువ రక్షణ లేని ఒప్పందాలను స్వీకరించాలి, మరియు మీ డేటా ఎప్పుడూ అమ్మబడదు. వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా ఒప్పందాలను సవరించడం సాధ్యం కాదు, మరియు ఆయన తర్వాత ఈ భాష మరింత బలపడగలదు మాత్రమే, ఎప్పటికీ బలహీనపడజాలదు. 2026లో jer (XMPP/Jabber సృష్టికర్త) స్థాపించారు.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — solstone మరియు vit వెనుక ఉన్న public benefit corporation.
 
@@ -405,13 +405,13 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = మీ సందేశాన�
 
 solpbc.site.contact.yourname = మీ పేరు
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = jer డైరెక్టర్‌గా ఉండడం ఆగిన తర్వాత, ఈ రక్షణలను బలపరచడానికి మాత్రమే, లేదా తప్పనిసరి చట్టానికి కచ్చితంగా అవసరమైన కనిష్ట పరిధిలో కట్టుబడడానికి మాత్రమే, ఒప్పందాలను సవరించవచ్చు. బలహీనపరిచే సవరణలు శాశ్వతంగా మూసివేయబడ్డాయి.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = jer డైరెక్టర్‌గా ఉండడం ఆగిన తర్వాత, ఈ రక్షణలను బలపరచడానికి మాత్రమే ఒప్పందాలను సవరించవచ్చు. బలహీనపరిచే సవరణలు శాశ్వతంగా మూసివేయబడ్డాయి.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = any merger, acquisition, or transfer of control is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and must assume covenants no less protective than those in article 8. acquisition by an entity that wouldn't honor these protections is not permitted.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = ఏ విలీనమైనా, కొనుగోలైనా, లేదా నియంత్రణ బదిలీ అయినా షరతుతో కూడుకున్నది: సక్సెసర్ సారాంశంలో సమానమైన ప్రయోజన లక్ష్యాన్ని కాపాడేందుకు చట్టబద్ధంగా బద్ధంగా ఉండాలి, మరియు sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లో ఉన్న article 8 లోని వాటికంటే తక్కువ రక్షణ లేని ఒప్పందాలను స్వీకరించాలి. ఈ రక్షణలకు బద్ధంగా లేని సంస్థ ద్వారా కొనుగోలుకు అనుమతి లేదు.
 
 solpbc.site.home.continuitybeyondfounder = వ్యవస్థాపకుడి తర్వాత కొనసాగింపు
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = during jer's stewardship as a director, the company's covenants can't be amended without his personal, written consent — a right that cannot be delegated.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = jer డైరెక్టర్‌గా స్టీవార్డ్‌షిప్ నిర్వహించే కాలంలో, ఆయన వ్యక్తిగత, వ్రాతపూర్వక అనుమతి లేకుండా కంపెనీ ఒప్పందాలను సవరించడం సాధ్యం కాదు — అది ఇతరులకు అప్పగించడానికి వీలు లేని హక్కు.
 
 solpbc.site.home.foundedjeremiemiller = jeremie miller స్థాపించారు
 
@@ -421,13 +421,13 @@ solpbc.site.home.founderstewardship = వ్యవస్థాపకుడి �
 
 solpbc.site.home.governancecommitments = గవర్నెన్స్ నిబద్ధతలు
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer డైరెక్టర్‌గా ఉండడం ఆగితే, ఏర్పడిన బోర్డు ఖాళీని ఆర్టికల్స్ ఆఫ్ ఇన్‌కార్పొరేషన్‌లో పేర్కొన్న సక్సెసర్ డిజిగ్నేటర్ నింపుతారు (మొదట మా బయటి న్యాయవాది, ramon rhymes). ఆయన అదే ప్రయోజన లక్ష్యానికి మరియు అదే బంధించే ఒప్పందాలకు కట్టుబడిన డైరెక్టర్‌ను ఎంచుకుంటారు.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer డైరెక్టర్‌గా ఉండడం ఆగితే, ఏర్పడిన బోర్డు ఖాళీని articles of incorporation (Colorado స్థాపన పత్రాలు)లో పేర్కొన్న సక్సెసర్ డిజిగ్నేటర్ నింపుతారు (మొదట మా బయటి న్యాయవాది, ramon rhymes). ఆయన అదే ప్రయోజన లక్ష్యానికి మరియు అదే బంధించే ఒప్పందాలకు కట్టుబడిన డైరెక్టర్‌ను ఎంచుకుంటారు.
 
 solpbc.site.home.missionalignedsuccessorsonly = లక్ష్యానికి అనుగుణమైన సక్సెసర్‌లు మాత్రమే
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]గోప్యత[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]బ్లాగ్[/4] · [5]సంప్రదింపు[/5] · sol pbc, solstone, మరియు vit sol pbc యొక్క ట్రేడ్‌మార్క్‌లు.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = బంధించే చార్టర్ ఒప్పందాలున్న పబ్లిక్ బెనిఫిట్ కార్పొరేషన్: మీ డేటా ఎప్పుడూ అమ్మబడదు; ఏ కొనుగోలైనా సక్సెసర్ ఈ రక్షణలను కాపాడితేనే. ఓపెన్ సోర్స్, గోప్యత ముందు AI సాధనాలు.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = బంధించే చార్టర్ ఒప్పందాలున్న public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం): మీ డేటా ఎప్పుడూ అమ్మబడదు; ఏ కొనుగోలైనా సక్సెసర్ ఈ రక్షణలను కాపాడితేనే. ఓపెన్ సోర్స్, గోప్యత ముందు AI సాధనాలు.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]articles of incorporation చదవండి[/1] · [2]bylaws చదవండి[/2] · [3]సవరించి మళ్ళీ రాసిన articles (PDF, 2026-05-01)[/3] · [4]అసలు ఇన్‌కార్పొరేషన్ దాఖలు (PDF, 2026-01-01)[/4]
 
@@ -439,9 +439,9 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — డిజిటల
 
 solpbc.site.home.solpbclogo = sol pbc లోగో
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — డిజిటల్ స్వీయ-నిర్ణయాన్ని ముందుకు తెచ్చే పబ్లిక్ బెనిఫిట్ కార్పొరేషన్. బంధించే చార్టర్ ఒప్పందాలు మీ డేటాను కాపాడతాయి. ఓపెన్ సోర్స్, గోప్యత ముందు AI సాధనాలు. XMPP సృష్టికర్త jeremie miller స్థాపించారు.
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — డిజిటల్ స్వీయ-నిర్ణయాన్ని ముందుకు తెచ్చే public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). బంధించే చార్టర్ ఒప్పందాలు మీ డేటాను కాపాడతాయి. ఓపెన్ సోర్స్, గోప్యత ముందు AI సాధనాలు. XMPP సృష్టికర్త jeremie miller స్థాపించారు.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc యూజర్ డేటాను ఎప్పుడూ అమ్మదు, లైసెన్స్ ఇవ్వదు, సబ్‌లైసెన్స్ ఇవ్వదు, లేదా లీజుకు ఇవ్వదు — అనామకీకరించిన, సమూహీకరించిన, లేదా గుర్తింపు తీసివేసిన డేటా కూడా — ఏ రకమైన ప్రతిఫలానికీ. అంతే.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc మీ డేటాను ఎప్పుడూ అమ్మదు, లైసెన్స్ ఇవ్వదు, సబ్‌లైసెన్స్ ఇవ్వదు, లేదా లీజుకు ఇవ్వదు, అనామకీకరించిన, సమూహీకరించిన, లేదా గుర్తింపు తీసివేసిన డేటాతో సహా. అంతే.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. solstone యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది, అది మీరు వాడే ఏజెంట్‌లు పని చేయగల ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే.
 

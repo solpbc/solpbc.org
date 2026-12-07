@@ -230,7 +230,7 @@ solpbc.site.brands.solpbc32pixels = sol pbc bei 32 Pixeln
 
 solpbc.site.brands.solpbcclearspacediagram = Freiraum am sol pbc-Signet
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ist eine public benefit corporation in Colorado, die quelloffene, den Datenschutz achtende Werkzeuge für digitale Selbstbestimmung baut und Einzelpersonen ihre persönlichen Daten direkt sammeln und daraus Einsicht gewinnen lässt. das Flaggschiffprodukt des Unternehmens ist solstone, eine quelloffene persönliche Journal-Plattform, lokal zuerst. die solstone-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal: ein Gedächtnis, von dem aus die Agenten, die du nutzt, arbeiten können, immer privat, nur deins. bindende Verpflichtungen in den articles of incorporation schreiben die Datenschutzverpflichtungen für Customer Data auf der Ebene der Unternehmensverfassung fest: jeder Rechtsnachfolger muss an dieselben Verpflichtungen gebunden sein, Customer Data wird nie verkauft oder geteilt, und die Verpflichtungen können nicht ohne die persönliche Unterschrift des Gründers geändert werden, und nach ihm kann der Wortlaut nur stärker werden, nie schwächer. gegründet von jer (Urheber von XMPP/Jabber) im Jahr 2026.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ist eine public benefit corporation (US-Rechtsform) in Colorado, die quelloffene, den Datenschutz achtende Werkzeuge für digitale Selbstbestimmung baut und Einzelpersonen ihre persönlichen Daten direkt sammeln und daraus Einsicht gewinnen lässt. das Flaggschiffprodukt des Unternehmens ist solstone, eine quelloffene persönliche Journal-Plattform, lokal zuerst. die solstone-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal: ein Gedächtnis, von dem aus die Agenten, die du nutzt, arbeiten können, immer privat, nur deins. bindende Verpflichtungen in den articles of incorporation (Gründungsurkunde) von sol pbc legen seine Datenschutzverpflichtungen verbindlich fest: jeder Rechtsnachfolger muss Verpflichtungen übernehmen, die nicht weniger schützen, und deine Daten werden nie verkauft. die Verpflichtungen können nicht ohne die persönliche Unterschrift des Gründers geändert werden, und nach ihm kann der Wortlaut nur stärker werden, nie schwächer. gegründet von jer (Urheber von XMPP/Jabber) im Jahr 2026.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — die public benefit corporation hinter solstone und vit.
 
@@ -405,9 +405,9 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = deine Nachricht wurde an sol 
 
 solpbc.site.contact.yourname = dein Name
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = nachdem jer nicht mehr als Direktor amtiert, können die Verpflichtungen nur dazu geändert werden, diese Schutzbestimmungen zu stärken oder zwingendes Recht im strikt erforderlichen Mindestmaß einzuhalten. schwächende Änderungen sind für immer ausgeschlossen.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = nachdem jer nicht mehr als Direktor amtiert, können die Verpflichtungen nur dazu geändert werden, diese Schutzbestimmungen zu stärken. schwächende Änderungen sind für immer ausgeschlossen.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = jede Fusion, Übernahme oder Übertragung der Kontrolle ist bedingt: der Rechtsnachfolger muss rechtlich gebunden sein, einen im Wesentlichen gleichwertigen Nutzenzweck zu bewahren, und muss Verpflichtungen übernehmen, die nicht weniger schützen als die in Article 8. eine Übernahme durch ein Unternehmen, das diese Schutzbestimmungen nicht einhalten würde, ist nicht erlaubt.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = jede Fusion, Übernahme oder Übertragung der Kontrolle ist bedingt: der Rechtsnachfolger muss rechtlich gebunden sein, einen im Wesentlichen gleichwertigen Nutzenzweck zu bewahren, und muss Verpflichtungen übernehmen, die nicht weniger schützen als die in article 8 der articles of incorporation (Gründungsurkunde) von sol pbc. eine Übernahme durch ein Unternehmen, das nicht an diese Schutzbestimmungen gebunden ist, ist nicht erlaubt.
 
 solpbc.site.home.continuitybeyondfounder = Kontinuität über den Gründer hinaus
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = sol pbc-Logo
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — eine public benefit corporation, die digitale Selbstbestimmung voranbringt. bindende Verpflichtungen der Unternehmensverfassung schützen deine Daten. quelloffene KI-Werkzeuge, Datenschutz zuerst. gegründet von jeremie miller, Urheber von XMPP.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc wird nie Daten von Personen verkaufen, lizenzieren, unterlizenzieren oder vermieten — einschließlich anonymisierter, zusammengefasster oder de-identifizierter Daten — für irgendeine Form von Gegenleistung. Punkt.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc wird deine Daten nie verkaufen, lizenzieren, unterlizenzieren oder vermieten, einschließlich anonymisierter, zusammengefasster oder de-identifizierter Daten. Punkt.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] ist eine persönliche Journal-Plattform. die solstone-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal, ein quelloffenes Gedächtnis, lokal zuerst, von dem aus die Agenten, die du nutzt, arbeiten können. dein Journal ist immer privat, nur deins.
 

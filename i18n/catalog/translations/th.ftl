@@ -230,7 +230,7 @@ solpbc.site.brands.solpbc32pixels = sol pbc ที่ขนาด 32 พิก�
 
 solpbc.site.brands.solpbcclearspacediagram = แผนภาพระยะเว้นรอบ sol pbc
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc เป็น public benefit corporation ในรัฐ colorado ที่สร้างเครื่องมือโอเพนซอร์สที่เคารพความเป็นส่วนตัว เพื่อการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง ให้แต่ละคนเก็บข้อมูลส่วนบุคคลและทำความเข้าใจข้อมูลนั้นได้โดยตรง ผลิตภัณฑ์หลักคือ solstone แพลตฟอร์ม journal ส่วนตัวแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก แอป solstone รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำที่เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ เป็นส่วนตัวเสมอและเป็นของคุณคนเดียว ข้อผูกพันใน articles of incorporation รับรองการคุ้มครองความเป็นส่วนตัวของข้อมูลลูกค้าไว้ในเอกสารจัดตั้งบริษัท ผู้สืบทอดทุกรายต้องอยู่ภายใต้ข้อผูกพันเดียวกัน ข้อมูลลูกค้าจะไม่ถูกขายหรือแชร์เด็ดขาด และจะแก้ไขข้อผูกพันไม่ได้หากไม่มีลายเซ็นของผู้ก่อตั้งเอง หลังจากเขาพ้นหน้าที่ ถ้อยคำแก้ได้เฉพาะให้คุ้มครองมากขึ้น ไม่มีทางลดลง ก่อตั้งในปี 2026 โดย jer (ผู้สร้าง XMPP/Jabber)
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc เป็น public benefit corporation (รูปแบบบริษัทในสหรัฐฯ) ในรัฐ colorado ที่สร้างเครื่องมือโอเพนซอร์สที่เคารพความเป็นส่วนตัวเพื่อการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง ให้แต่ละคนเก็บข้อมูลส่วนบุคคลและทำความเข้าใจข้อมูลนั้นได้โดยตรง ผลิตภัณฑ์หลักคือ solstone แพลตฟอร์ม journal ส่วนตัวแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก แอป solstone รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำที่เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ เป็นส่วนตัวเสมอและเป็นของคุณคนเดียว ข้อผูกพันที่มีผลตามกฎหมายใน articles of incorporation (เอกสารจัดตั้งบริษัทใน Colorado) ของ sol pbc ตรึงคำมั่นด้านความเป็นส่วนตัวไว้: ผู้สืบทอดทุกรายต้องรับข้อผูกพันที่คุ้มครองไม่น้อยกว่าเดิม และข้อมูลของคุณจะไม่มีวันถูกขาย ข้อผูกพันนี้แก้ไขไม่ได้หากไม่มีลายเซ็นของผู้ก่อตั้งเอง และหลังจากเขาพ้นหน้าที่ ถ้อยคำจะแก้ได้เฉพาะให้คุ้มครองมากขึ้น ไม่มีวันอ่อนแอลง ก่อตั้งในปี 2026 โดย jer (ผู้สร้าง XMPP/Jabber)
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc คือ public benefit corporation ที่อยู่เบื้องหลัง solstone และ vit
 
@@ -405,9 +405,9 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = ส่งข้อควา�
 
 solpbc.site.contact.yourname = ชื่อของคุณ
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections or to comply with mandatory law to the minimum extent strictly required. weakening amendments are foreclosed forever.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = หลังจาก jer พ้นจากตำแหน่งกรรมการ ข้อผูกพันเหล่านี้แก้ไขได้เฉพาะเพื่อเพิ่มการคุ้มครองให้เข้มแข็งขึ้นเท่านั้น การแก้ไขใด ๆ ที่ลดทอนการคุ้มครองลงถือเป็นอันถูกปิดกั้นตลอดไป
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = การควบรวม การเข้าซื้อ หรือการโอนอำนาจควบคุมทุกกรณีมีเงื่อนไข ผู้สืบทอดต้องมีข้อผูกพันตามกฎหมายให้คงวัตถุประสงค์เพื่อประโยชน์สาธารณะที่เทียบเท่ากันในสาระสำคัญ และต้องรับข้อผูกพันที่คุ้มครองไม่น้อยกว่า Article 8 ห้ามให้องค์กรที่จะไม่รักษาการคุ้มครองเหล่านี้เข้าซื้อ
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = การควบรวม การเข้าซื้อ หรือการโอนอำนาจควบคุมทุกกรณีมีเงื่อนไข ผู้สืบทอดต้องมีข้อผูกพันตามกฎหมายให้คงวัตถุประสงค์เพื่อประโยชน์สาธารณะที่เทียบเท่ากันในสาระสำคัญ และต้องรับข้อผูกพันที่คุ้มครองไม่น้อยกว่าข้อผูกพันใน article 8 ของ articles of incorporation (เอกสารจัดตั้งบริษัทใน Colorado) ของ sol pbc ห้ามให้องค์กรที่ไม่ได้ผูกพันตามการคุ้มครองเหล่านี้เข้าซื้อ
 
 solpbc.site.home.continuitybeyondfounder = ดำเนินต่อหลังผู้ก่อตั้งพ้นหน้าที่
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = โลโก้ sol pbc
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc คือ public benefit corporation ที่ส่งเสริมการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง ข้อผูกพันตามเอกสารจัดตั้งบริษัทซึ่งมีผลตามกฎหมายคุ้มครองข้อมูลของคุณ เครื่องมือ AI แบบโอเพนซอร์สที่ให้ความสำคัญกับความเป็นส่วนตัวเป็นอันดับแรก ก่อตั้งโดย jeremie miller ผู้สร้าง XMPP
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc จะไม่มีวันขาย อนุญาตให้ใช้สิทธิ อนุญาตให้ใช้สิทธิช่วง หรือให้เช่าข้อมูลของคุณ รวมถึงข้อมูลที่ทำให้ไม่ระบุตัวบุคคล ข้อมูลที่นำมารวมกัน หรือข้อมูลที่ลบส่วนระบุตัวตนออก โดยเด็ดขาด
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] คือแพลตฟอร์ม journal ส่วนตัว แอป solstone รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 

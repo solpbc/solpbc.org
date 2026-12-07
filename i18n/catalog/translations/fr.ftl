@@ -230,7 +230,7 @@ solpbc.site.brands.solpbc32pixels = sol pbc à 32 pixels
 
 solpbc.site.brands.solpbcclearspacediagram = schéma de la marge de sol pbc
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc est une public benefit corporation du colorado qui crée des outils open source respectueux de la vie privée pour favoriser l’autodétermination numérique. ces outils permettent à chacun de recueillir directement ses données personnelles et d’en tirer des enseignements. son produit phare, solstone, est une plateforme de journal personnel open source, en local d’abord. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal : une mémoire sur laquelle les agents que tu utilises peuvent s’appuyer, toujours privée, à toi seul. des engagements contraignants inscrits dans les articles of incorporation protègent la confidentialité des données des clients au niveau de l’acte constitutif de la société. tout successeur est tenu par ces mêmes engagements. les données des clients ne sont jamais vendues ni partagées. ces engagements ne peuvent pas être modifiés sans la signature personnelle du fondateur. après lui, le texte ne peut qu’être renforcé et jamais affaibli. société fondée par jer (créateur de XMPP/Jabber) en 2026.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc est une public benefit corporation du colorado (forme de société américaine) qui conçoit des outils open source respectueux de la vie privée pour l’autodétermination numérique, permettant à chacun de recueillir directement ses données personnelles et d’en tirer des enseignements. son produit phare, solstone, est une plateforme de journal personnel open source et locale d’abord. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal : une mémoire sur laquelle les agents que tu utilises peuvent s’appuyer, toujours privée, à toi seul. des engagements contraignants inscrits dans les articles of incorporation (acte constitutif de sol pbc au Colorado) de sol pbc verrouillent ses engagements de confidentialité : tout successeur doit assumer des engagements au moins aussi protecteurs, et tes données ne sont jamais vendues. ces engagements ne peuvent pas être modifiés sans la signature personnelle du fondateur, et après lui, le texte ne peut qu’être renforcé et jamais affaibli. société fondée par jer (créateur de XMPP/Jabber) en 2026.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — la public benefit corporation à l’origine de solstone et de vit.
 
@@ -405,9 +405,9 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = ton message a été envoyé �
 
 solpbc.site.contact.yourname = ton nom
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections or to comply with mandatory law to the minimum extent strictly required. weakening amendments are foreclosed forever.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = après que jer cesse d’exercer ses fonctions d’administrateur, les engagements ne peuvent être modifiés que pour renforcer ces protections. toute modification affaiblissante est définitivement exclue.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = toute fusion, acquisition ou prise de contrôle est conditionnelle : le successeur doit être juridiquement tenu de préserver un objectif d’intérêt public substantiellement équivalent et d’assumer des engagements au moins aussi protecteurs que ceux de l’article 8. aucune acquisition par une entité qui ne respecterait pas ces protections n’est autorisée.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = toute fusion, acquisition ou prise de contrôle est conditionnelle : le successeur doit être juridiquement tenu de préserver un objectif d’intérêt public substantiellement équivalent et d’assumer des engagements au moins aussi protecteurs que ceux de l’article 8 des articles of incorporation (acte constitutif au Colorado) de sol pbc. aucune acquisition par une entité qui n’est pas liée par ces protections n’est autorisée.
 
 solpbc.site.home.continuitybeyondfounder = la continuité après le fondateur
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = logo de sol pbc
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — une public benefit corporation qui fait avancer l’autodétermination numérique. des engagements statutaires contraignants protègent tes données. des outils d’IA open source qui privilégient la confidentialité. fondée par jeremie miller, créateur de XMPP.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc ne vendra, ne concédera sous licence ou sous-licence ni ne louera jamais tes données, y compris les données anonymisées, agrégées ou désidentifiées. point.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal est toujours privé, rien qu’à toi.
 

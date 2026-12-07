@@ -230,7 +230,7 @@ solpbc.site.brands.solpbc32pixels = 32 像素的 sol pbc 标志
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbc 安全空间示意图
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc 是一家 colorado public benefit corporation，在做开源、尊重隐私的工具，以推进数字自决，让个人能够直接收集自己的个人数据并从中获得认识。公司的主要产品是 solstone，一个开源、本地优先的个人 journal 平台。solstone 应用收下你分享给它的内容，全部进入你的 journal：一份你所用的智能体可以据此工作的记忆，始终私密，而且只属于你。articles of incorporation 中有约束力的约定，把客户数据的隐私承诺锁在 corporate charter 这一层：任何继任者都必须受同样的约定约束，客户数据从不出售或对外提供，而且这些约定没有创始人的亲笔签名就不能修改，在他之后，这些文字只能变得更强，绝不会更弱。由 jer（XMPP/Jabber 的创建者）在 2026 年创立。
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc 是一家 colorado public benefit corporation（美国公司形式），致力于打造开源、尊重隐私的数字自决工具，使个人能够直接收集自己的个人数据并从中获得洞察。公司的主力产品是 solstone，一个开源、本地优先的个人 journal 平台。solstone 应用接收你分享给它的内容，全部存入你的 journal：一份你使用的智能体可以据此工作的记忆，始终私密，只属于你。sol pbc 的 articles of incorporation（Colorado 公司设立章程）中具有约束力的约定锁定了其隐私承诺：任何继任者都必须承担保护力度不低于此的约定，而且你的数据绝不出售。没有创始人的亲笔签名，这些约定不得修改；在他之后，这些文字只能变得更强，绝不能更弱。由 jer（XMPP/Jabber 的创建者）创立于 2026 年。
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc：solstone 和 vit 背后的 public benefit corporation。
 
@@ -405,9 +405,9 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = 你的消息已发送给 sol 
 
 solpbc.site.contact.yourname = 你的名字
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = 在 jer 不再担任董事之后，这些约定只能为加强这些保护而修改，或仅为遵守强制性法律所严格要求的最小范围而修改。削弱性的修改被永久排除。
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = 在 jer 不再担任董事之后，这些约定只能为加强这些保护而修改。削弱性的修改被永久排除。
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 任何合并、收购或控制权转移都是有条件的：继任者必须在法律上有义务保留实质相当的 benefit purpose，并且必须承担保护不低于 Article 8 的约定。不愿遵守这些保护的实体不得收购。
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 任何合并、收购或控制权转移都是有条件的：继任者必须在法律上有义务保留实质相当的 benefit purpose，并且必须承担保护不低于 sol pbc 的 articles of incorporation（Colorado 公司设立章程）中 article 8 的约定。不受这些保护约束的实体不得收购。
 
 solpbc.site.home.continuitybeyondfounder = 创始人之后的延续
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = sol pbc 标志
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc：一家推进数字自决的 public benefit corporation。有约束力的 charter 约定保护你的数据。开源、隐私优先的 AI 工具。由 jeremie miller 创立，他创建了 XMPP。
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc 绝不会出售、许可、再许可或出租你的数据，包括匿名化、聚合或去标识化的数据。就是这样。
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] 是个人 journal 平台。solstone 应用收下你分享给它的内容，全部进入你的 journal，一份开源、本地优先的记忆，你所用的智能体可以据此工作。你的 journal 始终是私密的，而且只属于你。
 
