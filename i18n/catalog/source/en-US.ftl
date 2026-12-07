@@ -400,9 +400,9 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = your message has been sent to
 
 solpbc.site.contact.yourname = your name
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections or to comply with mandatory law to the minimum extent strictly required. weakening amendments are foreclosed forever.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections. weakening amendments are foreclosed forever.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = any merger, acquisition, or transfer of control is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and must assume covenants no less protective than those in article 8. acquisition by an entity that wouldn't honor these protections is not permitted.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = any merger, acquisition, or transfer of control is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and must assume covenants no less protective than those in article 8 of sol pbc's articles of incorporation. acquisition by an entity that isn't bound by these protections is not permitted.
 
 solpbc.site.home.continuitybeyondfounder = continuity beyond the founder
 
@@ -436,7 +436,7 @@ solpbc.site.home.solpbclogo = sol pbc logo
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — a public benefit corporation advancing digital self-determination. binding charter covenants protect your data. open source, privacy-first AI tools. founded by jeremie miller, creator of XMPP.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc will never sell, license, sublicense, or lease your data, including anonymized, aggregated, or de-identified data. period.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] is a personal journal platform. the solstone app takes in what you share with it, and all of it goes into your journal, an open source, local-first memory the agents you use can work from. your journal is always private, only yours.
 

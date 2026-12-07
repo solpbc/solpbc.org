@@ -406,9 +406,9 @@ m736f6c7062632e736974652e636f6e746163742e796f75726d6573736167656861736265656e736
 
 m736f6c7062632e736974652e636f6e746163742e796f75726e616d65 = your name
 
-m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections or to comply with mandatory law to the minimum extent strictly required. weakening amendments are foreclosed forever.
+m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections. weakening amendments are foreclosed forever.
 
-m736f6c7062632e736974652e686f6d652e616e796d65726765726163717569736974696f6e6f727472616e73666572636f6e74726f6c6973636f6e646974 = any merger, acquisition, or transfer of control is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and must assume covenants no less protective than those in article 8. acquisition by an entity that wouldn't honor these protections is not permitted.
+m736f6c7062632e736974652e686f6d652e616e796d65726765726163717569736974696f6e6f727472616e73666572636f6e74726f6c6973636f6e646974 = any merger, acquisition, or transfer of control is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and must assume covenants no less protective than those in article 8 of sol pbc's articles of incorporation. acquisition by an entity that isn't bound by these protections is not permitted.
 
 m736f6c7062632e736974652e686f6d652e636f6e74696e756974796265796f6e64666f756e646572 = continuity beyond the founder
 
@@ -442,7 +442,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = sol pbc logo
 
 m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc — a public benefit corporation advancing digital self-determination. binding charter covenants protect your data. open source, privacy-first AI tools. founded by jeremie miller, creator of XMPP.
 
-m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. period.
+m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc will never sell, license, sublicense, or lease your data, including anonymized, aggregated, or de-identified data. period.
 
 m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] is a personal journal platform. the solstone app takes in what you share with it, and all of it goes into your journal, an open source, local-first memory the agents you use can work from. your journal is always private, only yours.
 

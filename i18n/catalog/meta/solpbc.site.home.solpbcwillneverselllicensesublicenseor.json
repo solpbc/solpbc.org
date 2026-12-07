@@ -1,6 +1,6 @@
 {
-  "description": "sol pbc will never sell, license, sublicense, or lease user data — including anonymized, aggregated, or de-identified data — for any form of compensation. pe...",
-  "context": "covenant, charter, or trademark wording. not rewritten. found as p.",
+  "description": "sol pbc will never sell, license, sublicense, or lease your data, including anonymized, aggregated, or de-identified data. period.",
+  "context": "covenant, charter, or trademark wording. not rewritten. found as p. \"period.\" is an emphatic (no exceptions), not the punctuation mark.",
   "surfaces": [
     "solpbc.org"
   ],
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 162,
-  "source_revision": "9049c39833294e3cc3ea3c2abec4a9b3e247a07e9994b4a4bf88c5a94f6edd6d",
+  "source_revision": "b4534b7c88619ab2f84265f9a48bd5ccc9af17cbea61c9c6d549d58814fb61ed",
   "risk": "consent",
   "auto_merge": false
 }

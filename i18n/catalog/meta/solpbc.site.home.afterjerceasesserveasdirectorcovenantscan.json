@@ -1,5 +1,5 @@
 {
-  "description": "after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections or to comply with mandatory law to the minimum ext...",
+  "description": "after jer ceases to serve as a director, the covenants can be amended only to strengthen these protections. weakening amendments are foreclosed forever.",
   "context": "covenant, charter, or trademark wording. not rewritten. found as p.",
   "surfaces": [
     "solpbc.org"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 224,
-  "source_revision": "d631a1fd3e9e888156c326e2eec88e356bf5dd53583ec3d13642be38d4c60215",
+  "source_revision": "2f77317d51bde9adc80a004f33b4e8f27908ce9eb2f980a25c188e48bb4e613d",
   "risk": "consent",
   "auto_merge": false
 }
