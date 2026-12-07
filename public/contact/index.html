@@ -228,40 +228,51 @@ footer .copyright {
 .lang-picker {
   display: block;
   margin: 1rem 0 0;
-  max-width: min(600px, 90vw);
+  max-width: min(860px, 92vw);
   text-align: left;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 .lang-picker summary {
   display: inline-flex;
   align-items: center;
-  gap: 0.45em;
+  gap: 7px;
   min-height: 44px;
-  padding: 0.45rem 0.9rem;
+  padding: 0 12px;
   border: 1px solid var(--hairline-2);
   border-radius: 9px;
   background: var(--paper);
-  color: var(--ink-faint-paper);
+  color: var(--ink);
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 0.85rem;
-  line-height: 1.3;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
   text-transform: none;
   cursor: pointer;
   list-style: none;
 }
 .lang-picker summary::-webkit-details-marker { display: none; }
+.lang-picker-globe {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  color: var(--ink-soft-paper);
+}
 .lang-picker summary::after {
   content: '';
-  width: 0.42em;
-  height: 0.42em;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
-  transform: translateY(-0.12em) rotate(45deg);
+  width: 6px;
+  height: 6px;
+  flex: none;
+  margin-inline-start: 1px;
+  border-right: 1.5px solid var(--ink-soft-paper);
+  border-bottom: 1.5px solid var(--ink-soft-paper);
+  transform: translateY(-1.5px) rotate(45deg);
+  transition: transform 120ms ease;
 }
 .lang-picker[open] summary::after {
-  transform: translateY(0.14em) rotate(225deg);
+  transform: translateY(1.5px) rotate(-135deg);
 }
 .lang-picker summary:hover {
-  color: var(--ink);
   border-color: var(--ink-faint-paper);
 }
 .lang-picker summary:focus-visible {
@@ -270,14 +281,17 @@ footer .copyright {
 }
 .lang-picker nav {
   display: block;
-  margin: 0.6rem 0 0;
-  padding: 0.4rem 0.5rem;
-  border: 1px solid var(--hairline);
+  width: fit-content;
+  max-width: 100%;
+  margin: 8px 0 0;
+  padding: 6px;
+  border: 1px solid var(--hairline-2);
   border-radius: 9px;
-  background: var(--paper);
+  background: var(--cream-bright);
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 0.85rem;
   line-height: 1.3;
+  text-align: start;
   text-transform: none;
 }
 .lang-picker ul {
@@ -287,38 +301,60 @@ footer .copyright {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
-  gap: 0.1rem 0.35rem;
+  gap: 2px 4px;
 }
 .lang-picker li { margin: 0; padding: 0; }
+.lang-picker li.lang-picker-auto {
+  flex: 1 0 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding-bottom: 4px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--hairline);
+}
 .lang-picker nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0.25rem 0.6rem;
+  padding: 0 11px;
   margin: 0;
   border-radius: 6px;
-  color: var(--orange-text-aa);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
   text-transform: none;
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 0.85rem;
 }
 .lang-picker nav a:hover {
-  color: var(--orange-text-aa);
-  text-decoration-thickness: 2px;
+  background: rgb(26 26 26 / 0.06);
+  color: var(--ink);
+  text-decoration: none;
+}
+.lang-picker nav a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
 }
 .lang-picker nav a[aria-current] {
+  background: var(--orange-wash, #FBEFDD);
   color: var(--ink);
   font-weight: 600;
   text-decoration: none;
 }
 .lang-picker .lang-picker-auto a {
-  color: var(--ink-faint-paper);
+  color: var(--ink-soft-paper);
 }
 .lang-picker .lang-picker-auto a:hover {
-  color: var(--orange-text-aa);
+  color: var(--ink);
+}
+@media (max-width: 420px) {
+  .lang-picker nav a { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lang-picker summary::after { transition: none; }
+}
+@media print {
+  .lang-picker { display: none; }
 }
     </style>
 </head>
@@ -375,7 +411,7 @@ footer .copyright {
         <footer>
             <a href="/">← solpbc.org</a>
             <p class="copyright">© 2026 sol pbc · <a href="/">solpbc.org</a> · <a href="/privacy">privacy</a> · <a href="/bylaws">bylaws</a> · <a href="/articles">articles</a> · <a href="/blog/">blog</a> · <a href="/contact">contact</a></p>
-        <details class="lang-picker"><summary aria-label="language: English"><span lang="en">English</span></summary><nav aria-label="language"><ul><li><a href="/en/contact" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/de/contact" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es-419/contact" lang="es-419" hreflang="es">español (Latinoamérica)</a></li><li><a href="/fr/contact" lang="fr" hreflang="fr">français</a></li><li><a href="/hi/contact" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/it/contact" lang="it" hreflang="it">italiano</a></li><li><a href="/my/contact" lang="my" hreflang="my">မြန်မာ</a></li><li><a href="/te/contact" lang="te" hreflang="te">తెలుగు</a></li><li><a href="/th/contact" lang="th" hreflang="th">ไทย</a></li><li><a href="/zh-hans/contact" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li></ul></nav></details>
+        <details class="lang-picker"><summary aria-label="language: English"><svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg><span lang="en">English</span></summary><nav aria-label="language"><ul><li><a href="/en/contact" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/de/contact" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es-419/contact" lang="es-419" hreflang="es">español (Latinoamérica)</a></li><li><a href="/fr/contact" lang="fr" hreflang="fr">français</a></li><li><a href="/it/contact" lang="it" hreflang="it">italiano</a></li><li><a href="/hi/contact" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/te/contact" lang="te" hreflang="te">తెలుగు</a></li><li><a href="/th/contact" lang="th" hreflang="th">ไทย</a></li><li><a href="/my/contact" lang="my" hreflang="my">မြန်မာ</a></li><li><a href="/zh-hans/contact" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li></ul></nav></details>
         </footer>
     </div>
 

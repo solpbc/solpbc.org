@@ -135,58 +135,104 @@ function rewriteAnchorHrefs(html, slug) {
   });
 }
 
+const PICKER_LOCALE_ORDER = [
+  'en-US',
+  'de',
+  'es-419',
+  'fr',
+  'it',
+  'hi',
+  'te',
+  'th',
+  'my',
+  'zh-Hans',
+];
+
+const PICKER_GLOBE_SVG =
+  '<svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
+
+function pickerDisplayOrder(packaged) {
+  const rank = new Map(PICKER_LOCALE_ORDER.map((loc, idx) => [loc, idx]));
+  return [...new Set(packaged)].sort((a, b) => {
+    const ra = rank.has(a) ? rank.get(a) : PICKER_LOCALE_ORDER.length;
+    const rb = rank.has(b) ? rank.get(b) : PICKER_LOCALE_ORDER.length;
+    return ra !== rb ? ra - rb : a.localeCompare(b, 'en');
+  });
+}
+
 function pickerStyles(route) {
   const isBrands = route.theme === 'brands';
   const isCentered = route.align === 'center';
-  const surface = isBrands ? 'var(--surface)' : 'var(--paper)';
+  const triggerBg = isBrands ? 'var(--bg)' : 'var(--paper)';
+  const trayBg = isBrands ? 'var(--surface)' : 'var(--cream-bright)';
   const border = isBrands ? 'var(--line)' : 'var(--hairline)';
   const borderStrong = isBrands ? 'var(--line)' : 'var(--hairline-2)';
-  const muted = isBrands ? 'var(--muted)' : 'var(--ink-faint-paper)';
-  const link = isBrands ? 'var(--accent)' : 'var(--orange-text-aa)';
+  const softInk = isBrands ? 'var(--muted)' : 'var(--ink-soft-paper)';
+  const hoverBorder = isBrands ? 'var(--muted)' : 'var(--ink-faint-paper)';
   const bodyFont = isBrands ? "'Inter', system-ui, -apple-system, sans-serif" : 'system-ui, -apple-system, sans-serif';
   const marginBlock = isCentered ? '1rem auto 0' : '1rem 0 0';
-  const navMargin = isCentered ? '0.6rem auto 0' : '0.6rem 0 0';
+  const navMargin = isCentered ? '8px auto 0' : '8px 0 0';
   const justify = isCentered ? 'center' : 'flex-start';
+  const darkBlock = isBrands
+    ? `
+@media (prefers-color-scheme: dark) {
+  .lang-picker summary { background: var(--surface); }
+  .lang-picker nav { background: #28231E; border-color: #443C34; }
+  .lang-picker nav a:hover { background: rgb(241 236 228 / 0.08); }
+  .lang-picker nav a[aria-current] { background: #493524; color: var(--ink); }
+}`
+    : '';
 
   return `
 .lang-picker {
   display: block;
   margin: ${marginBlock};
-  max-width: min(600px, 90vw);
+  max-width: min(860px, 92vw);
   text-align: ${route.align};
+  font-family: ${bodyFont};
 }
 .lang-picker summary {
   display: inline-flex;
   align-items: center;
-  gap: 0.45em;
+  gap: 7px;
   min-height: 44px;
-  padding: 0.45rem 0.9rem;
+  padding: 0 12px;
   border: 1px solid ${borderStrong};
   border-radius: 9px;
-  background: ${surface};
-  color: ${muted};
+  background: ${triggerBg};
+  color: var(--ink);
   font-family: ${bodyFont};
   font-size: 0.85rem;
-  line-height: 1.3;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
   text-transform: none;
   cursor: pointer;
   list-style: none;
 }
 .lang-picker summary::-webkit-details-marker { display: none; }
+.lang-picker-globe {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  color: ${softInk};
+}
 .lang-picker summary::after {
   content: '';
-  width: 0.42em;
-  height: 0.42em;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
-  transform: translateY(-0.12em) rotate(45deg);
+  width: 6px;
+  height: 6px;
+  flex: none;
+  margin-inline-start: 1px;
+  border-right: 1.5px solid ${softInk};
+  border-bottom: 1.5px solid ${softInk};
+  transform: translateY(-1.5px) rotate(45deg);
+  transition: transform 120ms ease;
 }
 .lang-picker[open] summary::after {
-  transform: translateY(0.14em) rotate(225deg);
+  transform: translateY(1.5px) rotate(-135deg);
 }
 .lang-picker summary:hover {
-  color: var(--ink);
-  border-color: ${muted};
+  border-color: ${hoverBorder};
 }
 .lang-picker summary:focus-visible {
   outline: 2px solid var(--focus);
@@ -194,14 +240,17 @@ function pickerStyles(route) {
 }
 .lang-picker nav {
   display: block;
+  width: fit-content;
+  max-width: 100%;
   margin: ${navMargin};
-  padding: 0.4rem 0.5rem;
-  border: 1px solid ${border};
+  padding: 6px;
+  border: 1px solid ${borderStrong};
   border-radius: 9px;
-  background: ${surface};
+  background: ${trayBg};
   font-family: ${bodyFont};
   font-size: 0.85rem;
   line-height: 1.3;
+  text-align: start;
   text-transform: none;
 }
 .lang-picker ul {
@@ -211,38 +260,60 @@ function pickerStyles(route) {
   display: flex;
   flex-wrap: wrap;
   justify-content: ${justify};
-  gap: 0.1rem 0.35rem;
+  gap: 2px 4px;
 }
 .lang-picker li { margin: 0; padding: 0; }
+.lang-picker li.lang-picker-auto {
+  flex: 1 0 100%;
+  display: flex;
+  justify-content: ${justify};
+  padding-bottom: 4px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid ${border};
+}
 .lang-picker nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0.25rem 0.6rem;
+  padding: 0 11px;
   margin: 0;
   border-radius: 6px;
-  color: ${link};
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
   text-transform: none;
   font-family: ${bodyFont};
   font-size: 0.85rem;
 }
 .lang-picker nav a:hover {
-  color: ${link};
-  text-decoration-thickness: 2px;
+  background: rgb(26 26 26 / 0.06);
+  color: var(--ink);
+  text-decoration: none;
+}
+.lang-picker nav a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
 }
 .lang-picker nav a[aria-current] {
+  background: var(--orange-wash, #FBEFDD);
   color: var(--ink);
   font-weight: 600;
   text-decoration: none;
 }
 .lang-picker .lang-picker-auto a {
-  color: ${muted};
+  color: ${softInk};
 }
 .lang-picker .lang-picker-auto a:hover {
-  color: ${link};
+  color: var(--ink);
+}${darkBlock}
+@media (max-width: 420px) {
+  .lang-picker nav a { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lang-picker summary::after { transition: none; }
+}
+@media print {
+  .lang-picker { display: none; }
 }
 `;
 }
@@ -263,7 +334,7 @@ function buildPickerHTML(render, locale, packaged, route, prefixed) {
       `<li class="lang-picker-auto"><a href="${escapeHTML(route.pickerTarget)}" hreflang="x-default">${browserLabel}</a></li>`
     );
   }
-  for (const tag of orderedLocales(packaged)) {
+  for (const tag of pickerDisplayOrder(packaged)) {
     const slug = localeSlug(tag);
     const href = localizedHref(slug, route.pickerTarget);
     const isCurrent = tag === locale;
@@ -274,7 +345,7 @@ function buildPickerHTML(render, locale, packaged, route, prefixed) {
   }
   return (
     `<details class="lang-picker">` +
-    `<summary aria-label="${summaryLabel}"><span lang="${escapeHTML(currentLang)}">${escapeHTML(currentName)}</span></summary>` +
+    `<summary aria-label="${summaryLabel}">${PICKER_GLOBE_SVG}<span lang="${escapeHTML(currentLang)}">${escapeHTML(currentName)}</span></summary>` +
     `<nav aria-label="${navLabel}"><ul>${items.join('')}</ul></nav>` +
     `</details>`
   );
