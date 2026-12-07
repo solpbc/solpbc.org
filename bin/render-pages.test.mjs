@@ -33,3 +33,17 @@ test('script strings serialize quotes, newlines and closing script tags', () => 
   const pages=buildPages(root,(locale,id,args,options)=>id==='solpbc.site.brands.copyfailed'?injected:render(locale,id,args,options));
   assert.ok(pages.get('public/brands/brand.js').includes(JSON.stringify(injected).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028')));
 });
+
+test('non-English pages with a privacy link include the escaped English-policy notice; en-US omits it', () => {
+  const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+  const enPages=buildPages(root,render,'en-US');
+  for(const [name,html] of enPages){
+    if(name.endsWith('.html')) assert.ok(!html.includes('english-notice'),`${name} should omit notice in en-US`);
+  }
+  const sentinel='notice <tag> & support.solstone.app';
+  const nonEn=buildPages(root,(_locale,id,args,options)=>id==='solpbc.site.chrome.english.notice'?sentinel:render('en-US',id,args,options),'de');
+  for(const name of ['public/index.html','public/brands/index.html','public/contact/index.html','public/contact/thanks/index.html']){
+    assert.ok(nonEn.get(name).includes('notice &lt;tag&gt; &amp; support.solstone.app'),`${name} missing notice`);
+  }
+  assert.ok(!nonEn.get('public/404.html').includes('english-notice'),'404.html should omit notice');
+});

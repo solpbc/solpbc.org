@@ -1089,6 +1089,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "solpbc.site.chrome.english.notice": {
+    resourceKey: "m736f6c7062632e736974652e6368726f6d652e656e676c6973682e6e6f74696365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles": {
     resourceKey: "m736f6c7062632e736974652e6368726f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573",
     formatIntent: "text",

@@ -478,3 +478,4 @@ solpbc.site.missing.pagenotfoundsolpbc = పేజీ దొరకలేదు �
 solpbc.site.missing.readblog = బ్లాగ్ చదవండి
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = ఈ పేజీ లేదు. కానీ sol pbc నమ్మే విలువలన్నీ అలాగే ఉన్నాయి. ఇలా తిరిగి వెళ్లొచ్చు:
+solpbc.site.chrome.english.notice = గోప్యతా విధానం ఇంగ్లీష్‌లో ఉంది. మీకు ప్రశ్నలు ఉంటే, support.solstone.app లో అడగండి.

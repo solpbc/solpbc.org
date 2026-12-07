@@ -1,0 +1,16 @@
+{
+  "description": "One-line notice shown only in non-English locales beside footer links to the English privacy policy.",
+  "context": "Footer of solpbc.org pages that link to /privacy, rendered only when locale is not en-US. Do not summarize any term of the policy; keep support.solstone.app verbatim.",
+  "surfaces": [
+    "solpbc.org"
+  ],
+  "bundles": [
+    "solpbc-org"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 140,
+  "source_revision": "bd298c87f20a8800c4a8d57489c150730f3799b42acc58924e9c27633a3eaedd",
+  "risk": "consent",
+  "auto_merge": false
+}

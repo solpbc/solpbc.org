@@ -479,3 +479,4 @@ solpbc.site.brands.solstonemarkelement1 = solstone
 solpbc.site.brands.solstonemarkelement2 = mark
 
 solpbc.site.brands.solstonemarkalt = solstone mark
+solpbc.site.chrome.english.notice = the privacy policy is in English. if you have questions, ask at support.solstone.app.

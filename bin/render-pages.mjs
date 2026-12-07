@@ -62,6 +62,10 @@ export function buildPages(root, render, locale = 'en-US') {
       if (source.includes('%%')) throw new Error(`${name}: unresolved token`);
       if (locale !== 'en-US' && name.endsWith('.html')) {
         source = source.replace(/<html lang="en"/, `<html lang="${escapeHTML(locale)}"`);
+        if (source.includes('href="/privacy"') && source.includes('</footer>')) {
+          const notice = escapeHTML(render(locale, 'solpbc.site.chrome.english.notice', [], { useIsolating: false }));
+          source = source.replace('</footer>', `<p class="english-notice" style="margin:8px 0 0">${notice}</p></footer>`);
+        }
       }
       pages.set(name, source);
     }

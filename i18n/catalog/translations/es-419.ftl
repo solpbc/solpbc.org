@@ -478,3 +478,4 @@ solpbc.site.missing.pagenotfoundsolpbc = página no encontrada — sol pbc
 solpbc.site.missing.readblog = leer el blog
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = esta página no existe — pero todo lo que sol pbc representa sigue en pie. aquí está el camino de regreso:
+solpbc.site.chrome.english.notice = la política de privacidad está en inglés. si tienes preguntas, consulta en support.solstone.app.
