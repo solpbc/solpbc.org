@@ -232,7 +232,7 @@ solpbc.site.brands.solpbcclearspacediagram = diagrama de espacio libre de sol pb
 
 solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc es una corporación de beneficio público de colorado que crea herramientas de código abierto que respetan la privacidad para la autodeterminación digital, de modo que las personas puedan recoger directamente sus datos personales y obtener información de ellos. el producto principal de la empresa es solstone, una plataforma de diario personal de código abierto y local primero. la app de solstone recibe lo que compartes con ella, y todo va a tu diario: un recuerdo con el que pueden trabajar los agentes que usas, siempre privado, solo tuyo. unos convenios vinculantes en los artículos de incorporación fijan los compromisos de privacidad de los datos de clientes al nivel de la carta constitutiva: cualquier sucesor tiene que quedar sujeto a los mismos convenios, los datos de clientes nunca se venden ni se comparten, y los convenios no se pueden enmendar sin la firma personal del fundador y, después de él, el lenguaje solo puede volverse más fuerte, nunca más débil. la fundó jer (creador de XMPP/Jabber) en 2026.
 
-solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — la corporación de beneficio público detrás de solstone y vit.
+solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — la public benefit corporation detrás de solstone y vit.
 
 solpbc.site.brands.solpbcsolstonevitaretrademarkssolpbc = sol pbc, solstone y vit son marcas comerciales de sol pbc.
 
@@ -350,15 +350,15 @@ solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = la marca denominat
 
 solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = por escrito: [1]extro[/1] va siempre en minúsculas, también en títulos y al inicio de una oración; nunca con mayúscula inicial ni todo en mayúsculas.
 
-solpbc.site.chrome.articles = artículos
+solpbc.site.chrome.articles = articles
 
 solpbc.site.chrome.blog = blog
 
-solpbc.site.chrome.bylaws = estatutos
+solpbc.site.chrome.bylaws = bylaws
 
 solpbc.site.chrome.contact = contacto
 
-solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]privacidad[/2] · [3]estatutos[/3] · [4]artículos[/4] · [5]blog[/5] · [6]contacto[/6]
+solpbc.site.chrome.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · [1]{ $dom1 }[/1] · [2]privacidad[/2] · [3]bylaws[/3] · [4]articles[/4] · [5]blog[/5] · [6]contacto[/6]
 
 solpbc.site.chrome.privacy = privacidad
 
@@ -425,11 +425,11 @@ solpbc.site.home.ifjerceasesserveasdirectorresultingboard = si jer deja de ser d
 
 solpbc.site.home.missionalignedsuccessorsonly = solo sucesores alineados con la misión
 
-solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privacidad[/1] · [2]estatutos[/2] · [3]artículos[/3] · [4]blog[/4] · [5]contacto[/5] · sol pbc, solstone y vit son marcas comerciales de sol pbc.
+solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privacidad[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]contacto[/5] · sol pbc, solstone y vit son marcas comerciales de sol pbc.
 
 solpbc.site.home.publicbenefitcorporationbindingchartercovenants = una corporación de beneficio público con convenios vinculantes de la carta constitutiva: tus datos nunca se venden; cualquier adquisición es condicional a que el sucesor preserve estas protecciones. herramientas de IA de código abierto, con la privacidad primero.
 
-solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]leer los artículos de incorporación[/1] · [2]leer los estatutos[/2] · [3]artículos modificados y refundidos (PDF, 2026-05-01)[/3] · [4]presentación original de incorporación (PDF, 2026-01-01)[/4]
+solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]leer los articles of incorporation[/1] · [2]leer los bylaws[/2] · [3]articles modificados y refundidos (PDF, 2026-05-01)[/3] · [4]presentación original de incorporación (PDF, 2026-01-01)[/4]
 
 solpbc.site.home.readourblog = leer nuestro blog →
 
@@ -478,4 +478,5 @@ solpbc.site.missing.pagenotfoundsolpbc = página no encontrada — sol pbc
 solpbc.site.missing.readblog = leer el blog
 
 solpbc.site.missing.thispagedoesntexistbuteverythingsol = esta página no existe — pero todo lo que sol pbc representa sigue en pie. aquí está el camino de regreso:
+
 solpbc.site.chrome.english.notice = la política de privacidad está en inglés. si tienes preguntas, consulta en support.solstone.app.
