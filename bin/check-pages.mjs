@@ -56,7 +56,7 @@ if (compiler) {
   const temp = mkdtempSync(join(tmpdir(), 'solpbc-i18n-'));
   try {
     const out = join(temp,'targets');
-    const result = spawnSync(compiler, ['targets',join(root,'i18n/catalog'),'--channel','production','--locale','en-US','--target','esm','--out',out], {encoding:'utf8'});
+    const result = spawnSync(compiler, ['targets',join(root,'i18n/catalog'),'--channel','production','--target','esm','--out',out], {encoding:'utf8'});
     if (result.status !== 0) throw new Error(`Catalog compiler failed: ${result.error || result.stderr || result.stdout}`);
     if (write) {
       rmSync(join(generated,'esm'), {recursive:true,force:true});
@@ -71,6 +71,9 @@ if (compiler) {
 }
 const recorded = JSON.parse(readFileSync(join(generated,'inputs.json'),'utf8'));
 if (JSON.stringify(inputs()) !== JSON.stringify(recorded)) throw new Error('Catalog inputs changed; regenerate with the pinned compiler and --write');
+const pinned = JSON.parse(readFileSync(join(root,'i18n/compiler.json'),'utf8')).locales;
+const emitted = readdirSync(join(generated,'esm/solpbc-org')).filter(n=>n.endsWith('.ftl')).map(n=>n.slice(0,-4)).sort();
+if (JSON.stringify(emitted) !== JSON.stringify([...pinned].sort())) throw new Error(`Emitted locales ${JSON.stringify(emitted)} differ from compiler.json ${JSON.stringify(pinned)}`);
 const {render} = await import(pathToFileURL(join(generated,'esm/solpbc-org/api.mjs')).href);
 const pages = buildPages(root,render);
 for (const [name,built] of pages) {

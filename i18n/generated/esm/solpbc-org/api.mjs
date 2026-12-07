@@ -9,10 +9,23 @@ export function integer(val) { return { type: "integer", value: val }; }
 
 const LOCALES = {
   "en-US": { bundleLocale: "en-US", cardinal: "en" },
+  "es-419": { bundleLocale: "es-419", cardinal: "one-many" },
+  "de": { bundleLocale: "de", cardinal: "en" },
+  "it": { bundleLocale: "it", cardinal: "one-many" },
+  "te": { bundleLocale: "te", cardinal: "en" },
+  "th": { bundleLocale: "th", cardinal: "other" },
+  "my": { bundleLocale: "my", cardinal: "other" },
+  "hi": { bundleLocale: "hi", cardinal: "one-zero" },
+  "zh-Hans": { bundleLocale: "zh", cardinal: "other" },
+  "fr": { bundleLocale: "fr", cardinal: "one-zero-many" },
 };
 
 const CATEGORIES = {
   "en": (n) => (n == 1) ? "one" : "other",
+  "one-many": (n) => (n == 1) ? "one" : (n != 0 && n % 1000000 == 0) ? "many" : "other",
+  "other": (n) => "other",
+  "one-zero": (n) => (n == 0 || n == 1) ? "one" : "other",
+  "one-zero-many": (n) => (n == 0 || n == 1) ? "one" : (n != 0 && n % 1000000 == 0) ? "many" : "other",
 };
 
 const MESSAGES = {

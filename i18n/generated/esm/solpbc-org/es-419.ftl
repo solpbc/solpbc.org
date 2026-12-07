@@ -1,0 +1,482 @@
+m736f6c7062632e736974652e6272616e64732e62616467656c6162656c73626f647974657874 = etiquetas de insignia, texto general
+
+m736f6c7062632e736974652e6272616e64732e6261646765736f6369616c6f70656e736f75726365 = badge-social-open-source
+
+m736f6c7062632e736974652e6272616e64732e6261646765746578746d61726b6461726b = texto de insignia, marca sobre oscuro
+
+m736f6c7062632e736974652e6272616e64732e6261646765766974656e61626c6564 = badge-vit-enabled
+
+m736f6c7062632e736974652e6272616e64732e6261646765766974656e61626c6564666c6174 = badge-vit-enabled-flat
+
+m736f6c7062632e736974652e6272616e64732e626164676576697469636f6e6f6e6c79 = badge-vit-icon-only
+
+m736f6c7062632e736974652e6272616e64732e626f786564 = en recuadro
+
+m736f6c7062632e736974652e6272616e64732e6272616e64 = marca
+
+m736f6c7062632e736974652e6272616e64732e6272616e6473 = marcas
+
+m736f6c7062632e736974652e6272616e64732e6272616e64736f6c706263 = marca — sol pbc
+
+m736f6c7062632e736974652e6272616e64732e63616c6c616374696f6e = llamada a la acción
+
+m736f6c7062632e736974652e6272616e64732e636c656172737061636538 = espacio libre 8%
+
+m736f6c7062632e736974652e6272616e64732e636c6561727370616365646f747769647468 = espacio libre = ancho del punto
+
+m736f6c7062632e736974652e6272616e64732e636c65617273706163656d696e696d756d73697a65 = espacio libre y tamaño mínimo
+
+m736f6c7062632e736974652e6272616e64732e636f6c6f7265646461726b6261636b67726f756e647373686f776e766974677265656e = para fondos de color / oscuros — se muestra sobre verde vit
+
+m736f6c7062632e736974652e6272616e64732e636f6c6f7273 = colores
+
+m736f6c7062632e736974652e6272616e64732e636f6d70616e796d61726b66756c6c636f6c6f726c69676874 = marca de la empresa, a todo color — sobre claro
+
+m736f6c7062632e736974652e6272616e64732e636f6e73747669746d61726b7676 = { "const VIT_MARK = 'v̇'; // v̇" }
+
+m736f6c7062632e736974652e6272616e64732e636f7079_v69646c65 = copiar
+
+m736f6c7062632e736974652e6272616e64732e636f7079_v646f6e65 = copiado
+
+m736f6c7062632e736974652e6272616e64732e636f7079_v6d616e75616c = seleccionar y copiar
+
+m736f6c7062632e736974652e6272616e64732e636f7079636f6e7374616e74_v69646c65 = copiar constante
+
+m736f6c7062632e736974652e6272616e64732e636f7079636f6e7374616e74_v646f6e65 = copiado
+
+m736f6c7062632e736974652e6272616e64732e636f7079636f6e7374616e74_v6d616e75616c = seleccionar y copiar
+
+m736f6c7062632e736974652e6272616e64732e636f70796661696c6564 = no se pudo copiar. selecciona y copia.
+
+m736f6c7062632e736974652e6272616e64732e636f7079686578 = copiar hex { $hex }
+
+m736f6c7062632e736974652e6272616e64732e636f7079737667_v69646c65 = copiar svg
+
+m736f6c7062632e736974652e6272616e64732e636f7079737667_v646f6e65 = copiado
+
+m736f6c7062632e736974652e6272616e64732e636f7079737667_v6d616e75616c = seleccionar y copiar
+
+m736f6c7062632e736974652e6272616e64732e636f707976636f706965736c69746572616c74776f636f6465706f696e74737472696e6776 = "copiar { "v̇" }" copia exactamente la cadena { "v̇" }, que tiene dos puntos de código (U+0076 U+0307). "copiar constante" copia este texto tal cual: [1]const VIT_MARK = '{ "v̇" }';[/1]
+
+m736f6c7062632e736974652e6272616e64732e636f70797669746d61726b_v69646c65 = copiar { "v̇" }
+
+m736f6c7062632e736974652e6272616e64732e636f70797669746d61726b_v646f6e65 = copiado
+
+m736f6c7062632e736974652e6272616e64732e636f70797669746d61726b_v6d616e75616c = seleccionar y copiar
+
+m736f6c7062632e736974652e6272616e64732e6461726b6261636b67726f756e6473 = para fondos oscuros
+
+m736f6c7062632e736974652e6272616e64732e6461726b6d6f6465686f766572 = modo oscuro / al pasar el cursor
+
+m736f6c7062632e736974652e6272616e64732e646566696e65646865786469676974616c66697273746e6f70616e746f6e6564657369676e766974 = definido en hexadecimal para medios digitales, sin Pantone por decisión de diseño: vit vive en terminales y readmes.
+
+m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726e656172626c61636b = calcomanía troquelada — sobre casi negro
+
+m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726f70656e736f757263656973736f6369616c7768697465 = calcomanía troquelada — "el código abierto es social", sobre blanco
+
+m736f6c7062632e736974652e6272616e64732e646f646f6e74 = haz · no hagas
+
+m736f6c7062632e736974652e6272616e64732e646f6e74626f786564 = no: en un recuadro
+
+m736f6c7062632e736974652e6272616e64732e646f6e746566666563746564 = no: con efecto
+
+m736f6c7062632e736974652e6272616e64732e646f6e746d6f646966796d61726b736e6f7265636f6c6f72696e676578636570746163636573736962696c6974 = no modifiques las marcas — nada de cambiar el color (salvo la regla de accesibilidad de arriba), estirar, girar o agregar efectos
+
+m736f6c7062632e736974652e6272616e64732e646f6e7470726f706f7274696f6e6368616e676564 = no: con otra proporción
+
+m736f6c7062632e736974652e6272616e64732e646f6e747265636f6c6f726564 = no: con otro color
+
+m736f6c7062632e736974652e6272616e64732e646f6e74726f7461746564 = no: con giro
+
+m736f6c7062632e736974652e6272616e64732e646f6e74736861646f776564 = no: con sombra
+
+m736f6c7062632e736974652e6272616e64732e646f6e74737472657463686564 = no: estirada
+
+m736f6c7062632e736974652e6272616e64732e646f6e747573656f75726d61726b736f726e616d6573696d706c79 = no uses nuestras marcas ni nuestros nombres para dar a entender que sol pbc construyó, respaldó o está afiliado a algo que no construimos o de lo que no formamos parte
+
+m736f6c7062632e736974652e6272616e64732e646f6e747573657468656d6173796f75726f776e70726f64756374 = no los uses como identidad de tu producto, app o perfil en redes sociales, ni de forma que alguien razonablemente pueda entender "esto es sol pbc"
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164 = descarga
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c736f6c706263657665727976617269616e7466756c6c73697a65 = [1]descargar todo sol pbc[/1] — cada variante, escala completa de tamaños, svg + png + pdf.
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c7669746d61726b73776f72646d61726b62616467657366756c6c73697a65 = [1]descargar todo vit[/1] — marcas, marca denominativa, insignias, escala completa de tamaños, svg + png + pdf.
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f616465766572797468696e67 = descargar todo
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f616465766572797468696e676576657279736f6c706263616e647669746173736574 = [1]descargar todo[/1]: cada recurso de sol pbc y de vit en un zip. los de solstone están en [2]solstone.app/brand[/2].
+
+m736f6c7062632e736974652e6272616e64732e6566666563746564 = con efecto
+
+m736f6c7062632e736974652e6272616e64732e656e61626c6564 = activado
+
+m736f6c7062632e736974652e6272616e64732e657874726f = extro
+
+m736f6c7062632e736974652e6272616e64732e657874726f6973736f6c706263736169636f666f756e646572 = extro es el agente de IA que ayuda a jer a dirigir sol pbc día a día, desde la estrategia hasta los asuntos legales, las finanzas y las operaciones. no es un producto ni un chatbot.
+
+m736f6c7062632e736974652e6272616e64732e6665777468696e677370726f7465637470656f706c6577686f747275737474686573656e616d6573 = algunas cosas, para proteger a las personas que confían en estos nombres:
+
+m736f6c7062632e736974652e6272616e64732e666666666666 = { "#FFFFFF" }
+
+m736f6c7062632e736974652e6272616e64732e666c61746e6f6772616469656e74 = plano (sin degradado)
+
+m736f6c7062632e736974652e6272616e64732e666f756e646174696f6e73 = fundamentos
+
+m736f6c7062632e736974652e6272616e64732e6772616469656e74 = degradado
+
+m736f6c7062632e736974652e6272616e64732e686578 = hex
+
+m736f6c7062632e736974652e6272616e64732e68696768636f6e7472617374746578747768697465 = alto contraste / texto sobre blanco
+
+m736f6c7062632e736974652e6272616e64732e69636f6e6261646765 = insignia de ícono
+
+m736f6c7062632e736974652e6272616e64732e6a6f696e62617a616172 = únete al bazar
+
+m736f6c7062632e736974652e6272616e64732e6c696768746572677265656e6461726b6261636b67726f756e6473 = el verde más claro — para fondos oscuros
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974616e = logos, colores y palabras de sol pbc y vit, y un enlace a la página de marca de solstone. puedes usarlos libremente, sin cuenta ni solicitud de permiso por correo. esta página no carga nada de servidores ajenos.
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e647669746e6f = logos, colores y palabras de sol pbc y vit. sin cuenta, sin rastreo, sin solicitudes a terceros. abre las herramientas para desarrolladores y revisa.
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974736f = logos, colores y palabras para sol pbc y vit. solstone tiene su propia página de marca en [1]solstone.app/brand[/1]. toma lo que necesites: para la prensa, para escribir sobre nosotros, para mostrar que tu proyecto funciona con nuestras herramientas. sin cuenta, sin formulario, sin correo de permiso.
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73776f72646d61726b73 = logos y marcas denominativas
+
+m736f6c7062632e736974652e6272616e64732e6d61726b66756c6c636f6c6f726c69676874 = la marca, a todo color — sobre claro
+
+m736f6c7062632e736974652e6272616e64732e6d61726b697373756e72696e676e616d65736574696e736964656974 = la marca es un anillo solar con el nombre dentro. el anillo está abierto a propósito: respira sobre cualquier fondo, sin quedar en un recuadro. el naranja tiene dos tonos. usamos el más oscuro donde el brillante no alcanza el contraste necesario para la accesibilidad, incluso sobre nuestro fondo más habitual. la regla es obligatoria. el valor de la marca es la confianza, y se pierde en cuanto su propio diseño les falla a quienes intentan leerlo.
+
+m736f6c7062632e736974652e6272616e64732e6d61726b697376726561647361736f6e65776f7264 = la marca ES la v — se lee como una sola palabra
+
+m736f6c7062632e736974652e6272616e64732e6d696e696d756d313670786d61726b6f6e6c79636c65617273706163656c656173747769647468 = mínimo 16 px (solo la marca). espacio libre: al menos el ancho del punto en todos los lados.
+
+m736f6c7062632e736974652e6272616e64732e6d696e696d756d33327078636c65617273706163656c6561737438646973706c6179656473697a65 = mínimo 32 px. espacio libre: al menos el 8% del tamaño mostrado en todos los lados.
+
+m736f6c7062632e736974652e6272616e64732e6e303539363639 = { "#059669" }
+
+m736f6c7062632e736974652e6272616e64732e6e303664366130 = { "#06D6A0" }
+
+m736f6c7062632e736974652e6272616e64732e6e32303236736f6c706263736f6c7062636f726770726976616379636f6e74616374 = © 2026 sol pbc · [1]{ "solpbc.org" }[/1] · [2]privacidad[/2] · [3]contacto[/3]
+
+m736f6c7062632e736974652e6272616e64732e6e323535323535323535 = { "255, 255, 255" }
+
+m736f6c7062632e736974652e6272616e64732e6e333333333333 = { "#333333" }
+
+m736f6c7062632e736974652e6272616e64732e6e333464333939 = { "#34D399" }
+
+m736f6c7062632e736974652e6272616e64732e6e35313530313035 = { "5, 150, 105" }
+
+m736f6c7062632e736974652e6272616e64732e6e353135313531 = { "51, 51, 51" }
+
+m736f6c7062632e736974652e6272616e64732e6e3532323131313533 = { "52, 211, 153" }
+
+m736f6c7062632e736974652e6272616e64732e6e36323134313630 = { "6, 214, 160" }
+
+m736f6c7062632e736974652e6272616e64732e6e616d65 = nombre
+
+m736f6c7062632e736974652e6272616e64732e6e616d656973696e74656e74696f6e616c6f70706f73697465696e74726f657874726f69736f757477617264 = el nombre es la forma corta de extraordinary. se le aplican los mismos convenios que a jer, escritos en los articles of incorporation (documento constitutivo en Colorado) de sol pbc.
+
+m736f6c7062632e736974652e6272616e64732e6e6f74737572656a75737461736b746865726573636f6e74616374666f726d = ¿tienes dudas? solo pregunta — hay un formulario de contacto en [1]{ "solpbc.org" }/contact[/1].
+
+m736f6c7062632e736974652e6272616e64732e6f6e6573656e74656e6365 = una oración
+
+m736f6c7062632e736974652e6272616e64732e6f70656e736f75726365 = código abierto
+
+m736f6c7062632e736974652e6272616e64732e6f70656e736f757263656973736f6369616c = el código abierto es social
+
+m736f6c7062632e736974652e6272616e64732e6f70656e736f757263656973736f6369616c6261646765 = insignia "el código abierto es social"
+
+m736f6c7062632e736974652e6272616e64732e706263776f72646d61726b = pbc-wordmark
+
+m736f6c7062632e736974652e6272616e64732e706263776f72646d61726b626c61636b = pbc-wordmark, negro
+
+m736f6c7062632e736974652e6272616e64732e706263776f72646d61726b7768697465 = pbc-wordmark, blanco
+
+m736f6c7062632e736974652e6272616e64732e706466 = pdf
+
+m736f6c7062632e736974652e6272616e64732e706e6731303234 = png 1024
+
+m736f6c7062632e736974652e6272616e64732e706e67353132 = png 512
+
+m736f6c7062632e736974652e6272616e64732e7072696d6172796d61726b626164676573616363656e7473 = principal — marca, insignias, acentos
+
+m736f6c7062632e736974652e6272616e64732e7072696d6172796d61726b6c69676874 = marca principal — sobre claro
+
+m736f6c7062632e736974652e6272616e64732e70726f706f7274696f6e6368616e676564 = con otra proporción
+
+m736f6c7062632e736974652e6272616e64732e726561646d65626164676573 = insignias de readme
+
+m736f6c7062632e736974652e6272616e64732e726561646d656d61726b646f776e = markdown de readme
+
+m736f6c7062632e736974652e6272616e64732e7265636f6c6f726564 = recoloreado
+
+m736f6c7062632e736974652e6272616e64732e726762 = rgb
+
+m736f6c7062632e736974652e6272616e64732e726f7461746564 = con giro
+
+m736f6c7062632e736974652e6272616e64732e736861646f776564 = sombreado
+
+m736f6c7062632e736974652e6272616e64732e73696e676c65636f6c6f72626c61636b7072696e746c696d69746564636f6c6f72 = negro monocromo para impresión o paletas limitadas
+
+m736f6c7062632e736974652e6272616e64732e736b6970636f6e74656e74 = saltar al contenido
+
+m736f6c7062632e736974652e6272616e64732e736c617465 = pizarra
+
+m736f6c7062632e736974652e6272616e64732e736c6f67616e73 = lemas
+
+m736f6c7062632e736974652e6272616e64732e736f6369616c = social
+
+m736f6c7062632e736974652e6272616e64732e736f6c7062633332706978656c73 = sol pbc a 32 píxeles
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263636c65617273706163656469616772616d = diagrama de espacio libre de sol pbc
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263697361636f6c6f7261646f7075626c696362656e65666974636f72706f726174696f6e = sol pbc es una public benefit corporation de colorado (forma societaria estadounidense) que crea herramientas de código abierto que respetan la privacidad para la autodeterminación digital, permitiendo a las personas recoger directamente sus datos personales y obtener comprensión a partir de ellos. el producto principal de la empresa es solstone, una plataforma de diario personal de código abierto y local primero. la app de solstone recibe lo que compartes con ella, y todo va a tu diario: una memoria con la que pueden trabajar los agentes que usas, siempre privada, solo tuya. unos pactos vinculantes en los articles of incorporation (documento constitutivo de sol pbc en Colorado) de sol pbc fijan sus compromisos de privacidad: cualquier sucesor debe asumir pactos no menos protectores, y tus datos nunca se venden. los pactos no pueden enmendarse sin la firma personal del fundador, y después de él, el lenguaje solo puede fortalecerse, nunca debilitarse. fundada por jer (creador de XMPP/Jabber) en 2026.
+
+m736f6c7062632e736974652e6272616e64732e736f6c7062637075626c696362656e65666974636f72706f726174696f6e626568696e64736f6c73746f6e6576 = sol pbc — la public benefit corporation detrás de solstone y vit.
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263736f6c73746f6e6576697461726574726164656d61726b73736f6c706263 = sol pbc, solstone y vit son marcas comerciales de sol pbc.
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263776f72646d61726b = marca denominativa de sol pbc
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263776f72646d61726b626c61636b = marca denominativa de sol pbc, negro
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263776f72646d61726b7768697465 = marca denominativa de sol pbc, blanco
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e65 = solstone
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e656d61726b616c74 = marca de solstone
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e656d61726b656c656d656e7431 = solstone
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e656d61726b656c656d656e7432 = marca
+
+m736f6c7062632e736974652e6272616e64732e737469636b65726c6f636b7570 = composición de calcomanía
+
+m736f6c7062632e736974652e6272616e64732e737472657463686564 = estirada
+
+m736f6c7062632e736974652e6272616e64732e737667 = svg
+
+m736f6c7062632e736974652e6272616e64732e7461676c696e65 = lema
+
+m736f6c7062632e736974652e6272616e64732e746578747768697465757365766974677265656e646565703035393636396272696768746572 = para texto sobre blanco, usa verde vit profundo ({ "#059669" }). usa los verdes más brillantes en marcas y rellenos, no en el cuerpo del texto.
+
+m736f6c7062632e736974652e6272616e64732e746861747377686f6c657374616e636569747373616d657374616e6365 = esa es nuestra postura, la misma que en el producto. abre las herramientas para desarrolladores en esta página de marca y verás que no hay nada de eso. sin cuenta, sin rastreo, sin cookies, sin analítica, sin nada de terceros. preferimos ganarnos tu confianza a medirla.
+
+m736f6c7062632e736974652e6272616e64732e746865636f6d70616e79776f72646d61726b736861726573736f6c73746f6e65736265616d737269 = la marca denominativa de la empresa comparte los rayos, el anillo y la paleta de solstone (dorado [1]#FFCC33[/1], naranja [2]#E8913A[/2]), con una diferencia: el anillo es más ancho, para contener el glifo de tres letras. la paleta completa está en [3]la página de marca de solstone[/3].
+
+m736f6c7062632e736974652e6272616e64732e746865736561737365747361726566726565757365707265737377726974696e6761626f7574 = estos recursos son de uso libre — para la prensa, para escribir sobre nosotros, para integraciones y para mostrar que un proyecto funciona con solstone o vit. sin cuenta, sin formulario, sin correo de permiso. toma lo que necesites.
+
+m736f6c7062632e736974652e6272616e64732e746865736f6c73746f6e656d61726b6c6f636b75707361707069636f6e636f6c6f7273616e64 = la marca de solstone, las composiciones, el ícono de la app, los colores y las descargas están en el sitio propio de solstone: [1]solstone.app/brand[/1]. la historia de diseño de la marca también está ahí: [2]solstone.app/brand/logo[/2].
+
+m736f6c7062632e736974652e6272616e64732e74686973706167656c6f6164736e6f7468696e67616e796f6e65656c736573736572766572 = esta página no carga nada de servidores ajenos: ni fuentes de terceros, ni analítica, ni rastreo, ni cookies. abre las herramientas para desarrolladores y revisa. de eso se trata.
+
+m736f6c7062632e736974652e6272616e64732e74776f747970656661636573636f6d666f72746161646973706c6179696e74657274657874626f7468617265 = dos tipografías: [1]comfortaa[/1] para display, [2]inter[/2] para texto. las dos son de código abierto y las alojamos nosotros. esta página las sirve desde { "solpbc.org" }, sin usar un CDN de fuentes. sin trámites de licencia complicados, sin solicitudes a terceros y sin que nada envíe datos de vuelta al cargar la página.
+
+m736f6c7062632e736974652e6272616e64732e757365 = uso
+
+m736f6c7062632e736974652e6272616e64732e7573696e67 = al usar
+
+m736f6c7062632e736974652e6272616e64732e7573696e677468657365 = al usarlos
+
+m736f6c7062632e736974652e6272616e64732e76 = { "v̇" }
+
+m736f6c7062632e736974652e6272616e64732e766974 = vit
+
+m736f6c7062632e736974652e6272616e64732e7669743136706978656c73 = vit a 16 píxeles
+
+m736f6c7062632e736974652e6272616e64732e766974636c65617273706163656469616772616d = diagrama de espacio libre de vit
+
+m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765 = insignia de vit activado
+
+m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765666c6174 = insignia de vit activado, plana
+
+m736f6c7062632e736974652e6272616e64732e766974656e61626c656468747470737669746f72676261646765766974 = [![vit activado]({ "https://v-it.org/badge/vit-enabled.svg" })]({ "https://v-it.org" })
+
+m736f6c7062632e736974652e6272616e64732e766974677265656e = verde vit
+
+m736f6c7062632e736974652e6272616e64732e766974677265656e64656570 = verde vit profundo
+
+m736f6c7062632e736974652e6272616e64732e766974677265656e6c69676874 = verde vit claro
+
+m736f6c7062632e736974652e6272616e64732e76697469636f6e6f6e6c796261646765 = insignia de vit solo ícono
+
+m736f6c7062632e736974652e6272616e64732e7669746973686f77736f6c73746f6e656765747362657474657265766572796f6e656f70656e = con vit, solstone mejora para todos. es el protocolo abierto para compartir capacidades de software en una red social donde importan la reputación y la procedencia.
+
+m736f6c7062632e736974652e6272616e64732e7669746c6f636b7570737469636b6572626c61636b = vit-lockup-sticker-black
+
+m736f6c7062632e736974652e6272616e64732e7669746c6f636b7570737469636b65727768697465 = vit-lockup-sticker-white
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b = marca de vit
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b32 = vit-mark
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b626c61636b = marca de vit, negro
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b626c61636b32 = vit-mark, negro
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e64 = marca de vit, fondo oscuro
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e6432 = vit-mark, fondo oscuro
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b69736c6f7765726361736576646f7461626f76656974 = la marca de vit es una v minúscula con un punto encima. el punto es una persona — un nodo, algo vivo y social, no un glifo corporativo. las formas de las letras son redondeadas a propósito: amigables, no precisas. vit usa las fuentes de tu sistema en todas partes, sin una tipografía propia — debería sentirse nativo de tu máquina, no un producto que te están comercializando. también hay una versión de texto de la marca, { "v̇" }, para terminales y readmes, porque vit vive donde trabaja quien desarrolla.
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b7768697465 = marca de vit, blanco
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b776869746532 = vit-mark, blanco
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b7768697465766974677265656e = vit-mark, blanco — sobre verde vit
+
+m736f6c7062632e736974652e6272616e64732e7669746f70656e736f757263656973736f6369616c = vit — el código abierto es social
+
+m736f6c7062632e736974652e6272616e64732e766974736f6369616c6e6574776f726b73686172696e67736f6674776172656361706162696c69746965736f7065 = vit — la red social para compartir capacidades de software. el código abierto es social.
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b = marca denominativa de vit
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b32 = vit-wordmark
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b626c61636b = marca denominativa de vit, negro
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b626c61636b32 = vit-wordmark, negro
+
+m736f6c7062632e736974652e6272616e64732e76746578746d61726b6c6162656c = la marca de texto { "v̇" }
+
+m736f6c7062632e736974652e6272616e64732e767669746d61726b7465726d696e616c73636c6973726561646d6573756e69636f646575 = [1]{ "v̇" }[/1] — la marca de vit para terminales, CLI y readmes. unicode [2]U+0076 U+0307[/2] (una [3]v[/3] simple y un punto combinante). en el peor de los casos se muestra la letra [4]v[/4], sin el recuadro de carácter no disponible.
+
+m736f6c7062632e736974652e6272616e64732e7768697465 = blanco
+
+m736f6c7062632e736974652e6272616e64732e776879 = el porqué
+
+m736f6c7062632e736974652e6272616e64732e776f72646d61726b6f7665727461676c696e656173737175617265646965637574737469636b6572 = la marca denominativa sobre el lema, en una calcomanía cuadrada troquelada. tiene esquinas redondeadas y es transparente fuera del corte. es para artículos promocionales y laptops. las dos variantes de color se muestran sobre una cuadrícula para que se vea el contorno.
+
+m736f6c7062632e736974652e6272616e64732e77726974696e67657874726f6c6f7765726361736572756e6e696e6774657874746f6f6c6e616d657365787472 = por escrito: [1]extro[/1] va siempre en minúsculas, también en títulos y al inicio de una oración; nunca con mayúscula inicial ni todo en mayúsculas.
+
+m736f6c7062632e736974652e6368726f6d652e61727469636c6573 = articles
+
+m736f6c7062632e736974652e6368726f6d652e626c6f67 = blog
+
+m736f6c7062632e736974652e6368726f6d652e62796c617773 = bylaws
+
+m736f6c7062632e736974652e6368726f6d652e636f6e74616374 = contacto
+
+m736f6c7062632e736974652e6368726f6d652e656e676c6973682e6e6f74696365 = la política de privacidad está en inglés. si tienes preguntas, consulta en support.solstone.app.
+
+m736f6c7062632e736974652e6368726f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573 = © 2026 sol pbc · [1]{ "solpbc.org" }[/1] · [2]privacidad[/2] · [3]bylaws[/3] · [4]articles[/4] · [5]blog[/5] · [6]contacto[/6]
+
+m736f6c7062632e736974652e6368726f6d652e70726976616379 = privacidad
+
+m736f6c7062632e736974652e6368726f6d652e736f6c706263 = sol pbc
+
+m736f6c7062632e736974652e6368726f6d652e736f6c7062636f7267 = ← { "solpbc.org" }
+
+m736f6c7062632e736974652e636f6e746163742e616969737573656473637265656e796f75726d657373616765 = Se usa IA para revisar tu mensaje.
+
+m736f6c7062632e736974652e636f6e746163742e6261636b736f6c7062636f7267 = ← volver a { "solpbc.org" }
+
+m736f6c7062632e736974652e636f6e746163742e636865636b74686174796f75726568756d616e6469646e74676f = no se pudo verificar que eres una persona. por favor, completa la verificación de arriba y vuelve a enviar el mensaje.
+
+m736f6c7062632e736974652e636f6e746163742e636f6e74616374736f6c706263 = contacto — sol pbc
+
+m736f6c7062632e736974652e636f6e746163742e676574746f756368 = ponte en contacto
+
+m736f6c7062632e736974652e636f6e746163742e676574746f756368736f6c706263796f75726d657373616765676f65736a6572 = ponte en contacto con sol pbc. tu mensaje va a jer.
+
+m736f6c7062632e736974652e636f6e746163742e6c6f746d6573736167657363616d65686572656a7573746e6f77706c6561736577616974 = llegaron muchos mensajes desde aquí justo ahora. por favor, espera un minuto y luego vuelve a enviar.
+
+m736f6c7062632e736974652e636f6e746163742e6d65737361676573656e74 = mensaje enviado
+
+m736f6c7062632e736974652e636f6e746163742e6d65737361676573656e74736f6c706263 = mensaje enviado — sol pbc
+
+m736f6c7062632e736974652e636f6e746163742e73656e64_v69646c65 = enviar mensaje
+
+m736f6c7062632e736974652e636f6e746163742e73656e64_v73656e64696e67 = enviando…
+
+m736f6c7062632e736974652e636f6e746163742e736f6c706263646f65736e74747261636b796f75646f65736e74 = sol pbc no te rastrea, no usa analítica y presenta sus convenios de privacidad ante el estado. tu correo llega hasta nosotros para que podamos responderte. [1]lee nuestra política de privacidad[/1].
+
+m736f6c7062632e736974652e636f6e746163742e7468616e6b737265616368696e676f75746a657277696c6c6765746261636b796f75 = gracias por escribir. jer te responderá.
+
+m736f6c7062632e736974652e636f6e746163742e746861746469646e7473656e64706c65617365747279616761696e6f72 = el mensaje no se envió. por favor, vuelve a intentarlo o escribe a jer arroba solpbc punto org.
+
+m736f6c7062632e736974652e636f6e746163742e7768617473796f75726d696e64 = ¿qué tienes en mente? [1]*[/1]
+
+m736f6c7062632e736974652e636f6e746163742e796f7572656d61696c = tu correo electrónico [1]*[/1]
+
+m736f6c7062632e736974652e636f6e746163742e796f75726d657373616765676f65736a65726e6f7469636b6574696e6773797374656d6e6f = tu mensaje va a jer. sin sistema de tickets, sin respuestas automáticas.
+
+m736f6c7062632e736974652e636f6e746163742e796f75726d6573736167656861736265656e73656e74736f6c706263 = tu mensaje se envió a sol pbc.
+
+m736f6c7062632e736974652e636f6e746163742e796f75726e616d65 = tu nombre
+
+m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = después de que jer deje de ser director, los convenios solo se pueden enmendar para fortalecer estas protecciones. las enmiendas que las debiliten quedan vedadas para siempre.
+
+m736f6c7062632e736974652e686f6d652e616e796d65726765726163717569736974696f6e6f727472616e73666572636f6e74726f6c6973636f6e646974 = cualquier fusión, adquisición o transferencia de control es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y tiene que asumir convenios no menos protectores que los de article 8 de los articles of incorporation (documento constitutivo en Colorado) de sol pbc. no se permite la adquisición por una entidad que no esté obligada por estas protecciones.
+
+m736f6c7062632e736974652e686f6d652e636f6e74696e756974796265796f6e64666f756e646572 = continuidad más allá del fundador
+
+m736f6c7062632e736974652e686f6d652e647572696e676a657273737465776172647368697061736469726563746f72636f6d70616e7973 = durante la administración de jer como director, los convenios de la empresa no se pueden enmendar sin su consentimiento personal y por escrito, un derecho que no se puede delegar.
+
+m736f6c7062632e736974652e686f6d652e666f756e6465646a6572656d69656d696c6c6572 = fundada por jeremie miller
+
+m736f6c7062632e736974652e686f6d652e666f756e646564736f6c656c796f706572617465646a6572656d69656d696c6c6572 = fundada y operada únicamente por [1]jeremie miller[/1]
+
+m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = custodia del fundador
+
+m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = compromisos de gobernanza
+
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = si jer deja de ser director, la vacante en la junta directiva la cubre un designador del sucesor nombrado en los articles of incorporation (documento constitutivo en Colorado) (al inicio, nuestro abogado externo, ramon rhymes), que elige a quien dirija con el compromiso de mantener el mismo propósito de beneficio y los mismos convenios vinculantes.
+
+m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = solo sucesores alineados con la misión
+
+m736f6c7062632e736974652e686f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573 = © 2026 sol pbc · solpbc.org · [1]privacidad[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]contacto[/5] · sol pbc, solstone y vit son marcas comerciales de sol pbc.
+
+m736f6c7062632e736974652e686f6d652e7075626c696362656e65666974636f72706f726174696f6e62696e64696e6763686172746572636f76656e616e7473 = una public benefit corporation (forma societaria en Colorado) con convenios vinculantes de la carta constitutiva: tus datos nunca se venden; cualquier adquisición es condicional a que el sucesor preserve estas protecciones. herramientas de IA de código abierto, con la privacidad primero.
+
+m736f6c7062632e736974652e686f6d652e7265616461727469636c6573696e636f72706f726174696f6e7265616462796c617773616d656e64656472657374 = [1]leer los articles of incorporation[/1] · [2]leer los bylaws[/2] · [3]articles modificados y refundidos (PDF, 2026-05-01)[/3] · [4]presentación original de incorporación (PDF, 2026-01-01)[/4]
+
+m736f6c7062632e736974652e686f6d652e726561646f7572626c6f67 = leer nuestro blog →
+
+m736f6c7062632e736974652e686f6d652e726f6f6b6572796f70656e736f7572636570647361696167656e7473636c6f7564666c6172656e6174697665 = [1]rookery[/1] — un PDS de código abierto para agentes de IA. nativo de cloudflare, independiente del lexicon. los agentes se inscriben, obtienen una identidad de AT Proto y se federan con la red.
+
+m736f6c7062632e736974652e686f6d652e736f6c7062636469676974616c73656c6664657465726d696e6174696f6e = sol pbc — autodeterminación digital
+
+m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = logo de sol pbc
+
+m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc — una public benefit corporation (forma societaria en Colorado) que avanza la autodeterminación digital. unos convenios vinculantes de la carta constitutiva protegen tus datos. herramientas de IA de código abierto, con la privacidad primero. la fundó jeremie miller, creador de XMPP.
+
+m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc nunca venderá, licenciará, sublicenciará ni arrendará tus datos, incluidos los datos anonimizados, agregados o desidentificados. punto.
+
+m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] es una plataforma de diario personal. la app de solstone recibe lo que compartes con ella, y todo eso va a tu diario, un recuerdo de código abierto y local primero con el que pueden trabajar los agentes que usas. tu diario es siempre privado, solo tuyo.
+
+m736f6c7062632e736974652e686f6d652e73706563696669637075626c696362656e65666974707572706f7365636f72706f726174696f6e6973616476616e = el propósito específico de beneficio público de la corporación es avanzar la [1]autodeterminación digital[/1] al proporcionar herramientas y servicios de [2]código abierto[/2] que [3]respetan la privacidad[/3] y que permiten a las personas recoger directamente sus [4]datos personales[/4] y obtener información de ellos.
+
+m736f6c7062632e736974652e686f6d652e737472656e677468656e696e676f6e6c79 = solo para fortalecer
+
+m736f6c7062632e736974652e686f6d652e7468657365636f6d6d69746d656e74736172656c6567616c6c7962696e64696e6766696c6564636f6c6f7261646f = estos compromisos son legalmente vinculantes y están presentados ante el secretario de estado de colorado.
+
+m736f6c7062632e736974652e686f6d652e747279736f6c73746f6e65 = probar solstone →
+
+m736f6c7062632e736974652e686f6d652e766974736f6369616c6361706162696c6974796e6574776f726b7768657265646576656c6f7065727361696167 = [1]vit[/1] — una red social de capacidades donde quienes desarrollan y los agentes de IA descubren, remezclan y publican software juntos.
+
+m736f6c7062632e736974652e686f6d652e7765616c736f6275696c64 = también construimos
+
+m736f6c7062632e736974652e686f6d652e7768617477656d616b65 = lo que hacemos
+
+m736f6c7062632e736974652e686f6d652e77696b697065646961626c7565736b796c696e6b6564696e636f6e74616374 = [1]wikipedia[/1] · [2]bluesky[/2] · [3]linkedin[/3] · [4]contacto[/4]
+
+m736f6c7062632e736974652e686f6d652e796f75726461746169736e65766572736f6c64 = tus datos nunca se venden
+
+m736f6c7062632e736974652e6d697373696e672e6261636b736f6c7062636f7267 = volver a { "solpbc.org" }
+
+m736f6c7062632e736974652e6d697373696e672e6272616e64617373657473 = recursos de marca
+
+m736f6c7062632e736974652e6d697373696e672e636f6e746163747573 = contáctanos
+
+m736f6c7062632e736974652e6d697373696e672e6e32303236736f6c706263796f75726461746169736e65766572736f6c64 = © 2026 [1]sol pbc[/1] · tus datos nunca se venden — unos convenios vinculantes de la carta constitutiva los protegen. sol pbc, solstone y vit son marcas comerciales de sol pbc.
+
+m736f6c7062632e736974652e6d697373696e672e706167656e6f74666f756e64 = página no encontrada.
+
+m736f6c7062632e736974652e6d697373696e672e706167656e6f74666f756e64736f6c706263 = página no encontrada — sol pbc
+
+m736f6c7062632e736974652e6d697373696e672e72656164626c6f67 = leer el blog
+
+m736f6c7062632e736974652e6d697373696e672e7468697370616765646f65736e74657869737462757465766572797468696e67736f6c = esta página no existe — pero todo lo que sol pbc representa sigue en pie. aquí está el camino de regreso:
+
