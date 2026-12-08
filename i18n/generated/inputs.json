@@ -1,5 +1,5 @@
 {
-  "i18n/compiler.json": "683b8e922ba536d412f5513b13326d37de66df64ac2eba61f55c736c12cc68ed",
+  "i18n/compiler.json": "ba1394bab4514790509c9e30089db4b69e7cfebbf82100bcc7c6669c6004c3b5",
   "i18n/catalog/catalog.json": "3c1d9f1528cd2fb1b9cf87f15eab5adddd7e9b31dd212e2d1fb87cb7e2600408",
   "i18n/catalog/history.json": "ad3fe7e77f9ad76096ac1e3c41d79790205f5d8d349f3539a20102a6740bcf4a",
   "i18n/catalog/meta/solpbc.site.brands.badgelabelsbodytext.json": "384c0fdcfb632ce6fa85c4b73ef5004747227c7a87ef065ebadcdef815742cc2",
@@ -248,7 +248,7 @@
   "i18n/catalog/translations/te.ftl": "da11f3a9737fdb4f8c411150b3bfd29a4ed628f95dea69fe255f2048b3fc323f",
   "i18n/catalog/translations/th.ftl": "4e346d2721bb2bbef9d9bdf3ee754102ed4b806838603f52e221a59b058ba06d",
   "i18n/catalog/translations/zh-Hans.ftl": "f9871f26d5af3eff0270c0d9d275e0d60313bb3fc6a9dc5d96f8488af31d4fb6",
-  "i18n/generated/esm/solpbc-org/api.mjs": "02913a991556d8ea444fbfe6e698c01547a9c809fed66e59ef487b1cbb6af8c2",
+  "i18n/generated/esm/solpbc-org/api.mjs": "1e173fddbc806e6c0b5dbfb82ec17e8eccdf8782d0b67736fe0ef7cc3a45d5f7",
   "i18n/generated/esm/solpbc-org/catalogs.mjs": "c79495c6eac27f44fe61157f9028494b8b7b1e922ca7a91e9544e98fa6e5d871",
   "i18n/generated/esm/solpbc-org/de.ftl": "ea202be7d79f0b848198641e4ca45edca61ac949f7dad6533c43e286ab33381e",
   "i18n/generated/esm/solpbc-org/en-US.ftl": "392b010c1a017aefe19057c3d94a01782c1a5da7ed8acc5b5f93f28823b700ae",

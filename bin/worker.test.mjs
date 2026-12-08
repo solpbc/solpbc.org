@@ -15,15 +15,14 @@ import {
   localeSlug,
   orderedLocales,
   parseLocalePrefix,
-  resolveLocale,
 } from './locale.mjs';
 import { buildPages } from './render-pages.mjs';
-import { render } from '../i18n/generated/esm/solpbc-org/api.mjs';
+import { negotiateAcceptLanguage, render } from '../i18n/generated/esm/solpbc-org/api.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const TEN_LOCALES = ['de', 'en-US', 'es-419', 'fr', 'hi', 'it', 'my', 'te', 'th', 'zh-Hans'];
 
-test('resolveLocale matches all canonical Accept-Language vectors', () => {
+test('shared negotiator handles site Accept-Language cases', () => {
   const cases = [
     [null, 'en-US'],
     [undefined, 'en-US'],
@@ -47,6 +46,8 @@ test('resolveLocale matches all canonical Accept-Language vectors', () => {
     ['es-419', 'es-419'],
     ['es-BR', 'es-419'],
     ['es-GQ', 'en-US'],
+    ['es-JP', 'es-419'],
+    ['es-ES-1996', 'en-US'],
     ['es-Cyrl-MX', 'en-US'],
     ['es-Cyrl-419', 'en-US'],
     ['es-Cyrl-ES', 'en-US'],
@@ -85,6 +86,11 @@ test('resolveLocale matches all canonical Accept-Language vectors', () => {
     ['it-CH', 'it'],
     ['de;q=0,fr;q=0.5', 'fr'],
     ['de;q=1.5,fr;q=0.5', 'fr'],
+    ['de;q=1.,fr;q=0.9', 'de'],
+    ['de;q = 0.9,fr;q=0.5', 'fr'],
+    ['de;,fr;q=0.5', 'fr'],
+    ['de;ext=1,fr;q=0.5', 'fr'],
+    ['und,de;q=0.8', 'de'],
     ['de;q=abc,fr;q=0.5', 'fr'],
     ['de;q=0.9;q=0.1,fr;q=0.5', 'fr'],
     ['de;q=0.5,fr;q=0.5', 'de'],
@@ -93,19 +99,19 @@ test('resolveLocale matches all canonical Accept-Language vectors', () => {
   ];
 
   for (const [header, expected] of cases) {
-    assert.equal(resolveLocale(header, TEN_LOCALES), expected, `Accept-Language: ${String(header)}`);
+    assert.equal(negotiateAcceptLanguage(header, TEN_LOCALES), expected, `Accept-Language: ${String(header)}`);
   }
 
   // No unapproved sibling fallback for future region-qualified catalogs.
-  assert.equal(resolveLocale('pt-PT', ['en-US', 'pt-BR']), 'en-US');
-  assert.equal(resolveLocale('pt', ['en-US', 'pt-BR']), 'en-US');
-  assert.equal(resolveLocale('pt-BR', ['en-US', 'pt-BR']), 'pt-BR');
+  assert.equal(negotiateAcceptLanguage('pt-PT', ['en-US', 'pt-BR']), 'en-US');
+  assert.equal(negotiateAcceptLanguage('pt', ['en-US', 'pt-BR']), 'en-US');
+  assert.equal(negotiateAcceptLanguage('pt-BR', ['en-US', 'pt-BR']), 'pt-BR');
 
   // Even if literal 'zh' were packaged, Traditional Chinese blocks trailing bare 'zh'.
-  assert.equal(resolveLocale('zh-TW,zh;q=0.9', ['en-US', 'zh']), 'en-US');
+  assert.equal(negotiateAcceptLanguage('zh-TW,zh;q=0.9', ['en-US', 'zh']), 'en-US');
 
   // Single-locale builds always return en-US.
-  assert.equal(resolveLocale('de-DE,de;q=0.9', ['en-US']), 'en-US');
+  assert.equal(negotiateAcceptLanguage('de-DE,de;q=0.9', ['en-US']), 'en-US');
 });
 
 test('locale metadata mappings follow URL, HTML and hreflang rules', () => {
@@ -168,8 +174,12 @@ async function loadMultiLocaleWorker() {
     'en-US',
     { packagedLocales: TEN_LOCALES, prefixed: false }
   );
-  const localeUrl = pathToFileURL(join(ROOT, 'bin/locale.mjs')).href;
-  const workerCode = pages.get('worker.js').replace("'./bin/locale.mjs'", JSON.stringify(localeUrl));
+  const workerCode = pages.get('worker.js')
+    .replace("'./bin/locale.mjs'", JSON.stringify(new URL('./locale.mjs', import.meta.url).href))
+    .replace(
+      "'./i18n/generated/esm/solpbc-org/api.mjs'",
+      JSON.stringify(new URL('../i18n/generated/esm/solpbc-org/api.mjs', import.meta.url).href),
+    );
   const workerPath = join(tmp, 'worker.mjs');
   writeFileSync(workerPath, workerCode);
   const mod = await import(pathToFileURL(workerPath).href);
@@ -237,6 +247,9 @@ test('worker negotiates bare routes, serves explicit prefixes, guards _auto, and
     for (const [accept, lang, needle] of [
       ['de', 'de', 'home-de'],
       ['es-ES', 'es-419', 'home-es'],
+      ['es-JP', 'es-419', 'home-es'],
+      ['und,de;q=0.8', 'de', 'home-de'],
+      ['de;q = 0.9,th;q=0.5', 'th', 'home-th'],
       ['zh-TW,zh;q=0.9', 'en', 'home-en'],
       ['th', 'th', 'home-th'],
       [null, 'en', 'home-en'],

@@ -11,8 +11,8 @@ import {
   htmlLang,
   localeSlug,
   parseLocalePrefix,
-  resolveLocale,
 } from './bin/locale.mjs';
+import { negotiateAcceptLanguage } from './i18n/generated/esm/solpbc-org/api.mjs';
 
 const PACKAGED_LOCALES = /*__PACKAGED_LOCALES__*/['en-US'];
 const MULTI_LOCALE = PACKAGED_LOCALES.length > 1;
@@ -207,7 +207,7 @@ function applySecurityHeaders(response, pathname) {
 }
 
 async function serveNegotiated(request, env, bareAssetPath, cspPathname, statusOverride = null) {
-  const locale = resolveLocale(request.headers.get('Accept-Language'), PACKAGED_LOCALES);
+  const locale = negotiateAcceptLanguage(request.headers.get('Accept-Language'), PACKAGED_LOCALES);
   const slug = localeSlug(locale);
   const targetUrl = new URL(request.url);
   targetUrl.pathname = locale === SOURCE_LOCALE ? bareAssetPath : `/_auto/${slug}${bareAssetPath}`;
