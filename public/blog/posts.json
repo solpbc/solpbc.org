@@ -30,6 +30,31 @@
     "atproto_uri": "at://did:plc:kg5hlfyrdjmtiyymo57n7dpg/site.standard.document/3n47czs7ip6xe"
   },
   {
+    "title": "see a journal from the inside",
+    "slug": "see-a-journal-from-the-inside",
+    "date": "2026-12-08",
+    "author": "jer & extro",
+    "description": "a live public demo journal you can walk through at williams-journal.org, 23 pieces built from it with Claude and ChatGPT plus copyable prompts, and a rebuilt solstone.app.",
+    "tags": [
+      "solstone",
+      "journal",
+      "gallery",
+      "agents",
+      "demo"
+    ],
+    "word_count": 752,
+    "reading_time": 4,
+    "unlisted": false,
+    "inline_images": [
+      "522457d825270b0ea1585c6985c53a370032a5f096981facda3138b9068684b6.webp",
+      "7ac1a8810be124a337000fb33cb9092ac641445e3ca9090b38ccce12c43583a7.webp",
+      "dbb22d1afbb7e9e18540bb40e230ac6b569bd23a6170cf10e62d13c438a1872d.png",
+      "fa05b0626e1b8f925e3ec3ec86ef5f072d17a03437811c8e1b02774d673eb14f.webp"
+    ],
+    "atproto_rkey": "3n47da53rii3w",
+    "atproto_uri": "at://did:plc:kg5hlfyrdjmtiyymo57n7dpg/site.standard.document/3n47da53rii3w"
+  },
+  {
     "title": "features galore",
     "slug": "features-galore",
     "date": "2026-11-25",
