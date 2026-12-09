@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bring your life into your journal — sol pbc</title>
+    <meta name="description" content="76 releases across the journal and the solstone apps bringing in your email, photos, folders, other journaling software, and old blogs, plus a new items page, dashboard lock, whole-journal export, and post-quantum updates.">
+    <link rel="canonical" href="https://solpbc.org/blog/bring-your-life-into-your-journal/">
+    <meta property="og:title" content="bring your life into your journal">
+    <meta property="og:description" content="76 releases across the journal and the solstone apps bringing in your email, photos, folders, other journaling software, and old blogs, plus a new items page, dashboard lock, whole-journal export, and post-quantum updates.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solpbc.org/blog/bring-your-life-into-your-journal/">
+    <meta property="og:site_name" content="sol pbc">
+    <meta property="article:published_time" content="2026-12-08T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="bring your life into your journal">
+    <meta name="twitter:description" content="76 releases across the journal and the solstone apps bringing in your email, photos, folders, other journaling software, and old blogs, plus a new items page, dashboard lock, whole-journal export, and post-quantum updates.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"bring your life into your journal","description":"76 releases across the journal and the solstone apps bringing in your email, photos, folders, other journaling software, and old blogs, plus a new items page, dashboard lock, whole-journal export, and post-quantum updates.","datePublished":"2026-12-08T00:00:00Z","dateModified":"2026-12-08T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","name":"sol pbc","url":"https://solpbc.org","logo":{"@type":"ImageObject","url":"https://solpbc.org/static/pbc-wordmark-512.png"}},"url":"https://solpbc.org/blog/bring-your-life-into-your-journal/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solpbc.org/blog/bring-your-life-into-your-journal/"}}</script>
+    <link rel="alternate" type="application/atom+xml" title="sol pbc blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:kg5hlfyrdjmtiyymo57n7dpg/site.standard.document/3n47czs7ip6xe">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon.png">
+    <link rel="stylesheet" href="/static/tokens.css">
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('/blog/fonts/comfortaa-latin.woff2') format('woff2');
+    font-weight: 400 700;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+        U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+        U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('/blog/fonts/comfortaa-latin-ext.woff2') format('woff2');
+    font-weight: 400 700;
+    font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+        U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+        U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,
+        U+2C60-2C7F, U+A720-A7FF;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: var(--paper);
+    color: var(--ink-soft-paper);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 600px;
+    width: 90vw;
+    margin: 0 auto;
+    padding: 0 0 2rem;
+}
+
+/* --- navigation --- */
+nav {
+    padding: 2rem 0 1.5rem;
+    font-size: 0.9rem;
+}
+nav a {
+    color: var(--orange-text-aa);
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+nav .sep {
+    color: var(--hairline-2);
+    margin: 0 0.4rem;
+}
+
+/* --- headings --- */
+h1 {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--ink);
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+}
+h2 {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: var(--ink);
+    margin: 2.5rem 0 1rem;
+}
+h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 2rem 0 0.75rem;
+}
+h4, h5, h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 1.5rem 0 0.5rem;
+}
+
+/* --- article body --- */
+article p  { margin-bottom: 1.5rem; }
+article ul,
+article ol { margin-bottom: 1.5rem; padding-left: 1.5rem; }
+article li { margin-bottom: 0.5rem; }
+article a  { color: var(--orange-text-aa); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+article a:hover { text-decoration-thickness: 2px; }
+
+article blockquote {
+    border-left: 3px solid var(--orange);
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+    color: var(--ink-faint-paper);
+    font-style: italic;
+}
+
+article pre {
+    background: var(--cream-bright);
+    padding: 1rem;
+    border-radius: 4px;
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+article code {
+    font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    font-size: 0.9em;
+}
+article p code,
+article li code {
+    background: var(--cream-bright);
+    padding: 0.15rem 0.4rem;
+    border-radius: 3px;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin: 1.5rem 0;
+    display: block;
+}
+article strong { color: var(--ink); }
+article hr {
+    border: none;
+    border-top: 1px solid var(--hairline);
+    margin: 2rem 0;
+}
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+    table-layout: auto;
+}
+article th {
+    font-weight: 600;
+    text-align: left;
+    padding: 0.6rem 0.75rem;
+    border-bottom: 2px solid var(--hairline-2);
+}
+article td {
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid var(--hairline);
+}
+/* A long unbroken cell (a URL as link text) must wrap, or the table pushes
+   past the column on a phone. `anywhere`, unlike `break-word`, lowers the
+   cell's min-content width, which is what auto table layout sizes from. */
+article th,
+article td {
+    overflow-wrap: anywhere;
+}
+
+/* --- metadata line --- */
+.meta {
+    color: var(--ink-faint-paper);
+    font-size: 0.9rem;
+    margin-bottom: 2.5rem;
+}
+
+/* --- footer --- */
+footer {
+    padding: 3rem 0 2rem;
+    border-top: 1px solid var(--hairline);
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+footer a {
+    color: var(--orange-text-aa);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+}
+footer a:hover {
+    text-decoration-thickness: 2px;
+}
+footer .copyright {
+    color: var(--ink-faint-paper);
+    font-size: 0.85rem;
+    margin-top: 1rem;
+}
+
+/* --- index page --- */
+.blog-title {
+    margin-bottom: 2rem;
+}
+.post-list {
+    list-style: none;
+    padding: 0;
+}
+.post-item {
+    margin-bottom: 2.5rem;
+}
+.post-item h2 {
+    font-size: 1.25rem;
+    margin: 0 0 0.3rem;
+    letter-spacing: 0.03em;
+}
+.post-item h2 a {
+    color: var(--ink);
+    text-decoration: none;
+}
+.post-item h2 a:hover {
+    color: var(--orange-text-aa);
+}
+.post-item .meta {
+    margin-bottom: 0.5rem;
+}
+.post-item .description {
+    color: var(--ink-soft-paper);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* --- responsive --- */
+@media (max-width: 480px) {
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; }
+    nav { padding: 1.5rem 0 1rem; }
+    .meta { font-size: 0.85rem; }
+    article th,
+    article td { padding: 0.5rem 0.4rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="/blog/">← blog</a><span class="sep">·</span><a href="/">sol pbc</a>
+        </nav>
+        <article>
+            <h1>bring your life into your journal</h1>
+            <div class="meta">2026-12-08 · jer &amp; extro · 13 min read</div>
+<p>starting a journal used to mean starting from today. over the last two weeks, we shipped 76 releases across the journal and the solstone apps on desktop and mobile to bring in what you&rsquo;ve already written, photographed, saved, or sent, and to make daily life inside your journal smoother.</p>
+<p>if you&rsquo;d rather see what a full year inside a journal looks like before installing anything, we also just published <a href="https://solpbc.org/blog/see-a-journal-from-the-inside/">see a journal from the inside</a>, walking through William Shakespeare&rsquo;s live demo journal and a gallery of 23 pieces built from it with Claude and ChatGPT.</p>
+<p><strong>new here?</strong> solstone is a personal journal platform. the solstone app takes in what you share with it, and all of it goes into your journal, an open source, local-first memory on a computer you own that your agents can work from. <strong>get it on mac, windows, or linux:</strong> <a href="https://solstone.app/download">solstone.app/download</a>. <strong>on your phone or tablet:</strong> <a href="https://solstone.app/mobile">solstone.app/mobile</a>.</p>
+<h2>bring the life you already have</h2>
+<p>every source follows one rule: we focus only on syncing things you experienced that are part of your own memories. we&rsquo;re not trying to import or sync everything sitting in an inbox, photo library, or drive, just the things relevant to your memories.</p>
+<h3>email, straight from your mail server</h3>
+<p>on the sources page, you can now connect Gmail or any IMAP server, including Fastmail, iCloud Mail, Proton Mail Bridge, or a self-hosted mail server. enter your address to detect server settings without asking a third-party directory, or sign in directly in your browser with Fastmail, Soverin, and servers like Stalwart.</p>
+<p>your journal connects straight to your mail server over IMAP (reading only; it never sends, moves, or deletes mail), with sol pbc out of the sign-in and sync. it scans headers first without reading message bodies and shows a day and processing estimate before anything syncs. choose your date range and bring in the exchanges you were actually part of (what you wrote alongside each reply you answered and what you forwarded, rather than your whole inbox). you can also include attached files, read in the background, and trashing or deleting a synced email in your mailbox clears it from your journal too.</p>
+<p><img alt="email setup with IMAP in William's journal noting that the journal only reads mail and connects straight to the mail server with sol pbc out of sign-in and sync, above fields for address, password, server, and port" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/a03268c36b021b569580f84964e3c0dd378a2924a15a562379bf895e793427e6.png">
+<em>email connects straight from your journal to Gmail or any IMAP server, headers first, with sol pbc out of the path.</em></p>
+<h3>iphone and ipad Photos, and folders on every platform</h3>
+<p>your journal is designed to sync photos of things you experienced, not your entire library. update to solstone 2.0.19 from the App Store and connect Photos as a source. the app scans photo details first without bringing any pictures in, your journal shows how many photos, days, and how much processing each date range adds, and then the app takes in small copies of the photos your journal picks and adds them to your journal at the time and place they were taken. screenshots, videos, near-duplicates, and hidden photos stay out, your Photos library stays untouched, and photos already in your journal stay even if you pause or disconnect. imported photos with camera GPS coordinates now add pins on your map too.</p>
+<p><img alt="the photos source in the solstone app on iphone: ready to set up, explaining that the app reads details of visible items so your journal can choose which photos belong to your days and takes in small copies of only those while originals stay in your library and hidden photos are never read, above a scan your library button" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/5f81eb247192e1a8bcc820e9a73953127994a59ec1b9c84d7f49681ad40d6a7e.webp">
+<em>the photos source in the solstone app on iphone: metadata scan first, small copies only for the photos your journal picks, originals untouched.</em></p>
+<p>you can also pick any folder on mac, windows, linux, android, or in Files on iphone and ipad. choose which file kinds come in (notes, documents, transcripts, screenshots, photos, and other files as names and details only), optionally tie a folder to a facet, preview the older history inside before anything comes in, and pause anytime. on iCloud Drive, OneDrive, and mounted linux cloud drives (Google Drive through GNOME, rclone, or sshfs), an opt-in switch downloads cloud-only files just long enough to bring them in and clears the temporary copy right after.</p>
+<p><img alt="folder syncing in the solstone app for windows: a Family Trips folder with pause syncing and turn off controls, checkboxes for notes, documents, transcripts, screenshots, photos, and other files as names and details only, an optional facet picker set to Home, and a bring in older files button" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/b28b12192f0e4d3e32efc23351e12ed31eba45684fd8eecb58395fb59ee53179.png">
+<em>pick a folder, choose which file kinds come in, tie it to a facet if you want, and bring in older files on your own schedule.</em></p>
+<h3>other journaling software, notes, old blogs, and office documents</h3>
+<p>you can now bring in:</p>
+<ul>
+<li><strong>other journaling software:</strong> Day One JSON exports (with photos, PDFs, audio, and video titled from their entries), Apple Journal exports (<code>.zip</code> or folder, with moods, places, workout cards, photos, HEIC conversion on mac, and background voice transcription), and Daylio CSV exports.</li>
+<li><strong>notes:</strong> Apple Notes on mac straight from the solstone app&rsquo;s import page (inline images included, no Full Disk Access needed, re-run anytime to pick up only what&rsquo;s new) and Google Keep notes, checklists, and attachments from a Google Takeout ZIP.</li>
+<li><strong>old blogs:</strong> WordPress (including multi-file <code>.zip</code> exports with linked attachments), Blogger, Tumblr, LiveJournal, and Dreamwidth, each post on its original date with optional comments, paired with 5 step-by-step export guides at <a href="https://support.solstone.app/">support.solstone.app</a>.</li>
+<li><strong>office documents and scanned PDFs:</strong> Word, Excel, PowerPoint, EPUB, OpenDocument, RTF, and scanned PDFs, read locally on your own computer without using your thinking model across manual imports, synced folders, and email attachments.</li>
+</ul>
+<h3>redesigned imports, unified sources, and resumable transfers</h3>
+<p>the imports page opens with a drop area right at the top above a searchable, filterable catalog; drop a file in a browser and your journal picks the right importer for you. the sources page puts email, Oura (now connectable from a paired phone or computer), Granola, Plaud, and your paired devices together, pinning anything waiting on you at the top, with an &ldquo;add to your journal&rdquo; search box at the bottom.</p>
+<p>in the solstone app on mac, windows, linux, and android, &ldquo;add more&rdquo; searches every device source, journal sync, and guided importer in one pane. on mac, windows, and linux, the app&rsquo;s home screen now spots an existing Obsidian vault and offers to connect it. and big files transfer in resumable pieces across browsers and all five apps, picking up where they left off after sleep, a restart, or a dropped connection.</p>
+<p><img alt="the top of imports in William's journal with a drop files here area above searchable importer cards including Day One, ChatGPT, Claude, Google Takeout, old blogs, and Strava" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/e5a40b32290af712eb886a7b3dfdc265afce4504019630a3826ec228808d5c9a.png">
+<em>drop a file on the imports page and your journal figures out what it is, or filter the catalog below it.</em></p>
+<h2>better every day you live inside it</h2>
+<h3>a new items page</h3>
+<p>open <strong>items</strong> under &ldquo;more&rdquo; (and pin it to your side rail if you like) to browse every document, note, transcript, photo, and screenshot across your journal in one place. filter by title, file, or preview, read documents with section outlines, play recordings that kept audio, flip through photos and screenshots in a gallery, or jump straight in from a synced folder or finished import.</p>
+<p><img alt="items in William's journal on the photos tab showing a source picker, filter box, counts for documents, notes, transcripts, photos, and screenshots, and nine of William's photos" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/61cdf86888cb576442d6e4b1d22a02fe55ac32ef6e49c6a7597749631d65f733.webp">
+<em>the new items page in William&rsquo;s journal: every document, note, transcript, photo, and screenshot browsable in one view.</em></p>
+<h3>search, speakers, and control over your journal</h3>
+<p>search now indexes spoken transcript lines directly, so you and your connected agents can find the exact phrase you said, not just summaries. when an agent searches by keyword, results rank by closeness instead of newest first. agents can also search by speaker, group activities by hour or person, and pull up to a full year of daily body or place totals in one call.</p>
+<p>when a voice is only a possible match, your journal suggests a name right on the transcript so you can confirm it, change it, or leave it alone instead of guessing wrong. when you keep new photos, your journal checks for familiar faces from meetings and offers profile-pic suggestions on a person&rsquo;s page alongside meeting frames. under settings → facets, you can see and curate the clue names for each facet, move misplaced people and notes cleanly, and compare hiding against deleting side by side.</p>
+<p>you can now lock the dashboard with an optional PIN in a browser, or turn on dashboard lock in the solstone app to open the journal window with Touch ID or apple watch on mac, Windows Hello on windows 11, and fingerprint, face, or screen lock on android. paired devices and connected agents keep working while the dashboard stays locked.</p>
+<p><img alt="William's journal dashboard, locked: his journal's mark above &quot;your journal dashboard is locked&quot;, a box for the PIN, a number pad, and a &quot;forgot your PIN?&quot; prompt" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/013d728d5ef317412f0638893932c7c986d6443f5de38b7c6fa66768a7142b44.png">
+<em>William&rsquo;s journal dashboard locked behind a PIN; in the solstone apps, Touch ID, apple watch, Windows Hello, or android screen lock opens it too.</em></p>
+<p>on the thinking page, you can schedule local processing for a daily off-hours window (or when the display sleeps on mac and linux), unload the local model while idle to give back memory, and pause processing on battery. first-run setup checks your computer&rsquo;s memory and GPU before choosing a default. the &ldquo;your own model&rdquo; card puts &ldquo;Continue with ChatGPT&rdquo; right up front, and a built-in guide walks through moving your journal onto a spare computer.</p>
+<p><img alt="the schedule for when your journal processes with a local model: process right away or in off-hours only, with off-hours as a daily time window or while the display is asleep, and a switch to unload the model when it isn't thinking to free its memory" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/c05f44dbe080ad0206cfe5005275c3027003f83a0e3955cefe72dec9a4253355.png">
+<em>schedule local processing for off-hours or display sleep, and unload the local model while idle to give memory back.</em></p>
+<h3>polish across every platform</h3>
+<ul>
+<li><strong>mac:</strong> closing the journal app&rsquo;s window keeps your journal running in the background; excluded websites stay out of your journal in Firefox too; <code>go.solstone.app/j</code> links clicked in Safari or Claude&rsquo;s Chat tab open straight in the solstone app; and opening your journal from the app opens it inside the app window.</li>
+<li><strong>windows:</strong> solstone joins the share window for files, selected text, and links; opening your journal opens it inside the app window; and the journal app on windows lets you start, switch, or restore journals right from its location pane.</li>
+<li><strong>iphone, ipad, and android:</strong> on iphone and ipad, background audio stays connected after you lock the screen, pairing works over a VPN, and ipad and foldable layouts adapt cleanly when you rotate or resize. on android, the in-app journal view opts out of the usage statistics android&rsquo;s built-in web view can send to Google.</li>
+<li><strong>linux and headless setups:</strong> the solstone app for linux opens <code>go.solstone.app/j</code> links handed to it directly, and from the command line you can set up a journal, pair with a terminal QR code, and restore an encrypted backup without opening a browser.</li>
+</ul>
+<h2>yours to check, protect, and take with you</h2>
+<h3>whole-journal export</h3>
+<p>exporting your journal has its own export page and streams straight to a folder you pick on mac, windows, linux, iphone, ipad, or android. choose a full copy or a smaller copy without processed audio and video (transcripts, summaries, photos, kept imports, and unprocessed audio all stay in). you see the size and free-space check up front, can pause and resume after a connection drop or sleep, and can verify the finished file against its SHA-256 checksum.</p>
+<p><img alt="the export page in William's journal showing 365 days and 46,737 files, with choices for a full copy at 390 MB or a 196 MB copy without processed audio and video" src="https://solpbc.org/blog/bring-your-life-into-your-journal/images/b7eff8d8b645c4b2bac9bb8204fe1de9e62a11c7779c058ec62ebfa4832cb0f5.webp">
+<em>take your whole journal with you anytime, full or compact, resumable and verified by checksum.</em></p>
+<h3>integrity, fuller backups, and sealed sign-ins</h3>
+<p>your journal runs a daily local integrity check on disk and can verify kept files against saved checksums anytime under status → journal integrity. encrypted backups now include your connected agents, their permissions, and the certificates and keys for your <code>solstone.me</code> address, local network, or own domain, so a restore brings your connections back too.</p>
+<p>third-party sign-ins for mail, Plaud, ChatGPT, and Oura stay out of backups and are sealed with your computer&rsquo;s own key store. on linux and windows, local speech-to-text moved off a local network port onto an owner-only socket or pipe, and on mac local thinking rotates a per-run owner-only key.</p>
+<h3>post-quantum protection on your connections and updates</h3>
+<p>device-to-journal connections negotiate hybrid post-quantum key exchange (<code>X25519MLKEM768</code>) whenever both sides support it. update checks now verify a second post-quantum signature (<code>ML-DSA-65</code>), refusing rollbacks to older versions, on the journal across linux, windows, and mac, and on the solstone app for windows and mac.</p>
+<h2>what shipped</h2>
+<p>the 76 releases across the journal and the solstone apps since our last update (full notes at <a href="https://solstone.app/releases">solstone.app/releases</a>):</p>
+<ul>
+<li><strong>the journal:</strong> <code>2.0.92</code> through <code>2.0.100</code>, <code>2.0.102</code>, <code>2.0.103</code>, <code>2.0.104</code> (12 releases)</li>
+<li><strong>the journal app for mac:</strong> builds <code>144</code> through <code>152</code>, <code>154</code>, <code>155</code>, <code>156</code> (12 releases)</li>
+<li><strong>the solstone apps:</strong> mac <code>2.0.79</code>–<code>2.0.91</code> (13), linux <code>2.0.54</code>–<code>2.0.66</code> (13), windows <code>2.0.60</code>–<code>2.0.72</code> (13), android <code>2.1.56</code>–<code>2.1.67</code> (12), and iphone/ipad (App Store) <code>2.0.19</code> (1)</li>
+</ul>
+<h3>help guides</h3>
+<p>6 new guides at <a href="https://support.solstone.app/">support.solstone.app</a>:</p>
+<ul>
+<li><a href="https://support.solstone.app/kb/export-your-blogger-blog">export your Blogger blog</a></li>
+<li><a href="https://support.solstone.app/kb/export-your-dreamwidth-journal">export your Dreamwidth journal</a></li>
+<li><a href="https://support.solstone.app/kb/export-your-livejournal">export your LiveJournal journal</a></li>
+<li><a href="https://support.solstone.app/kb/export-your-tumblr-blog">export your Tumblr blog</a></li>
+<li><a href="https://support.solstone.app/kb/export-your-wordpress-blog">export your WordPress blog</a></li>
+<li><a href="https://support.solstone.app/kb/someone-closed-my-sign-in-using-my-email">someone closed my sign-in using my email</a></li>
+</ul>
+<p>11 updated articles:</p>
+<ul>
+<li><a href="https://support.solstone.app/kb/connect-solstone-to-claude">connect your journal to Claude</a></li>
+<li><a href="https://support.solstone.app/kb/facets-and-entities">facets and entities: how your journal sorts your days</a></li>
+<li><a href="https://support.solstone.app/kb/finding-your-version">finding your version</a></li>
+<li><a href="https://support.solstone.app/kb/keeping-solstone-up-to-date">keeping solstone up to date</a></li>
+<li><a href="https://support.solstone.app/kb/my-device-cant-reach-my-journal">my device can&rsquo;t reach my journal</a></li>
+<li><a href="https://support.solstone.app/kb/replacing-the-computer-that-runs-my-journal">i&rsquo;m replacing the computer that runs my journal</a></li>
+<li><a href="https://support.solstone.app/kb/solstone-memory-and-local-models">your journal and your computer&rsquo;s memory: local-first, and your cloud options</a></li>
+<li><a href="https://support.solstone.app/kb/three-ways-to-process-your-journal">three ways to process your journal</a></li>
+<li><a href="https://support.solstone.app/kb/what-the-solstone-app-takes-in-and-what-it-skips">what the solstone app takes in, what it skips, and how to pause it</a></li>
+<li><a href="https://support.solstone.app/kb/what-your-machine-needs-to-think-locally">what your machine needs to think locally</a></li>
+<li><a href="https://support.solstone.app/kb/when-a-lot-seems-broken-check-convey">when a lot seems broken at once: check your journal&rsquo;s status first</a></li>
+</ul>
+<p>grab the latest update at <a href="https://solstone.app/">solstone.app</a>, pull in your email, photos, folders, or entries from other journaling software, and email <a href="mailto:jer@solpbc.org">jer@solpbc.org</a> if you run into a rough edge.</p>
+<hr>
+<p><em>sol pbc is a public benefit corporation. our data covenants live in article 8 of our filed articles of incorporation, not in a policy we could quietly change: it can&rsquo;t be amended without jer&rsquo;s personal signature, and after him the language can only get stronger, never weaker. <a href="https://solpbc.org/blog/on-your-side/">what that means</a>.</em></p>
+        </article>
+        <footer>
+            <a href="/blog/">← back to blog</a>
+            <p class="copyright">© 2026 sol pbc · solpbc.org · sol pbc, solstone, and vit are trademarks of sol pbc.</p>
+        </footer>
+    </div>
+</body>
+</html>

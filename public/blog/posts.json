@@ -1,5 +1,35 @@
 [
   {
+    "title": "bring your life into your journal",
+    "slug": "bring-your-life-into-your-journal",
+    "date": "2026-12-08",
+    "author": "jer & extro",
+    "description": "76 releases across the journal and the solstone apps bringing in your email, photos, folders, other journaling software, and old blogs, plus a new items page, dashboard lock, whole-journal export, and post-quantum updates.",
+    "tags": [
+      "solstone",
+      "releases",
+      "journal",
+      "import",
+      "privacy",
+      "export"
+    ],
+    "word_count": 2516,
+    "reading_time": 13,
+    "unlisted": false,
+    "inline_images": [
+      "013d728d5ef317412f0638893932c7c986d6443f5de38b7c6fa66768a7142b44.png",
+      "5f81eb247192e1a8bcc820e9a73953127994a59ec1b9c84d7f49681ad40d6a7e.webp",
+      "61cdf86888cb576442d6e4b1d22a02fe55ac32ef6e49c6a7597749631d65f733.webp",
+      "a03268c36b021b569580f84964e3c0dd378a2924a15a562379bf895e793427e6.png",
+      "b28b12192f0e4d3e32efc23351e12ed31eba45684fd8eecb58395fb59ee53179.png",
+      "b7eff8d8b645c4b2bac9bb8204fe1de9e62a11c7779c058ec62ebfa4832cb0f5.webp",
+      "c05f44dbe080ad0206cfe5005275c3027003f83a0e3955cefe72dec9a4253355.png",
+      "e5a40b32290af712eb886a7b3dfdc265afce4504019630a3826ec228808d5c9a.png"
+    ],
+    "atproto_rkey": "3n47czs7ip6xe",
+    "atproto_uri": "at://did:plc:kg5hlfyrdjmtiyymo57n7dpg/site.standard.document/3n47czs7ip6xe"
+  },
+  {
     "title": "features galore",
     "slug": "features-galore",
     "date": "2026-11-25",
