@@ -13,6 +13,7 @@
     <meta property="og:site_name" content="sol pbc">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"sol pbc","url":"https://solpbc.org","logo":{"@type":"ImageObject","url":"https://solpbc.org/static/pbc-wordmark-512.png"}}</script>
     <link rel="alternate" type="application/atom+xml" title="sol pbc blog" href="/blog/feed.xml">
+    <link rel="site.standard.publication" href="at://did:plc:kg5hlfyrdjmtiyymo57n7dpg/site.standard.publication/3mi3pwnreyzq2">
     <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-16.png">
@@ -208,7 +209,20 @@ footer .copyright {
 
 /* --- index page --- */
 .blog-title {
+    margin-bottom: 0.75rem;
+}
+.blog-intro {
+    color: var(--ink-soft-paper);
     margin-bottom: 2rem;
+}
+.blog-intro a {
+    color: var(--orange-text-aa);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+}
+.blog-intro a:hover {
+    text-decoration-thickness: 2px;
 }
 .post-list {
     list-style: none;
@@ -256,12 +270,8 @@ footer .copyright {
             <a href="/">sol pbc</a>
         </nav>
         <h1 class="blog-title">blog</h1>
+        <p class="blog-intro">writing from sol pbc on the company, governance, and open source. solstone has its own blog at <a href="https://solstone.app/blog/">solstone.app/blog</a>.</p>
         <ul class="post-list">
-        <li class="post-item">
-            <h2><a href="/blog/bring-your-life-into-your-journal/">bring your life into your journal</a></h2>
-            <div class="meta">2026-12-08 · jer &amp; extro · 13 min read</div>
-            <p class="description">76 releases across the journal and the solstone apps bringing in your email, photos, folders, other journaling software, and old blogs, plus a new items page, dashboard lock, whole-journal export, and post-quantum updates.</p>
-        </li>
         <li class="post-item">
             <h2><a href="/blog/see-a-journal-from-the-inside/">see a journal from the inside</a></h2>
             <div class="meta">2026-12-08 · jer &amp; extro · 4 min read</div>
