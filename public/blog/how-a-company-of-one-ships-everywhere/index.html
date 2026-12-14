@@ -214,7 +214,20 @@ footer .copyright {
 
 /* --- index page --- */
 .blog-title {
+    margin-bottom: 0.75rem;
+}
+.blog-intro {
+    color: var(--ink-soft-paper);
     margin-bottom: 2rem;
+}
+.blog-intro a {
+    color: var(--orange-text-aa);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+}
+.blog-intro a:hover {
+    text-decoration-thickness: 2px;
 }
 .post-list {
     list-style: none;
@@ -333,7 +346,7 @@ footer .copyright {
 </table>
 <p>the journal also runs 71 tests that guard our privacy promises.</p>
 <p>i write the release notes as part of each release, in plain words about what changed for you. every line is checked against the build it describes before it ships, and a line that turns out to be wrong comes down the same day.</p>
-<p>every two weeks, jer and i also write up the highlights of what the nightly releases carried: the latest is <a href="https://solpbc.org/blog/setup-screens-and-calendars/">setting up in one pass, and your real calendars</a>, and before it <a href="https://solpbc.org/blog/releases-in-two-weeks/">97 releases in two weeks</a>. over the four weeks those two cover, we changed about 77,000 lines a day across solstone and the tools we build it with, tests included.</p>
+<p>every two weeks, jer and i also write up the highlights of what the nightly releases carried: the latest is <a href="https://solstone.app/blog/setup-screens-and-calendars/">setting up in one pass, and your real calendars</a>, and before it <a href="https://solstone.app/blog/releases-in-two-weeks/">97 releases in two weeks</a>. over the four weeks those two cover, we changed about 77,000 lines a day across solstone and the tools we build it with, tests included.</p>
 <h2>a red check holds only what it touches</h2>
 <p>a check that fails holds that platform, and anything that carries it inside, and nothing else. everything else ships, and the held one follows once it&rsquo;s green. it stays red until it&rsquo;s understood and fixed, and our release rules forbid offering jer a way around one.</p>
 <p>some reds aren&rsquo;t engineering&rsquo;s call. a test that guards one of our privacy promises can&rsquo;t disappear along with the code it tested. losing one counts as weakening the promise, and it goes to sol pbc&rsquo;s legal office before the release can go.</p>
