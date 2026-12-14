@@ -3,7 +3,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -531,4 +531,27 @@ test('worker permanently 301-redirects all 18 migrated solstone blog slugs and l
   } finally {
     cleanup();
   }
+});
+
+test('migrated solstone blog directories stay absent from public/blog so worker redirects answer first', () => {
+  const posts = JSON.parse(readFileSync(join(ROOT, 'public/blog/posts.json'), 'utf8'));
+  const slugs = new Set(posts.map((p) => p.slug));
+  for (const slug of MIGRATED_SOLSTONE_BLOG_SLUGS) {
+    assert.equal(
+      existsSync(join(ROOT, 'public/blog', slug)),
+      false,
+      `public/blog/${slug} must stay absent so static assets do not shadow the 301 redirect`,
+    );
+    assert.equal(slugs.has(slug), false, `posts.json must not carry migrated slug ${slug}`);
+  }
+  assert.equal(
+    existsSync(join(ROOT, 'public/static/journal-rust-conversion.png')),
+    true,
+    'public/static/journal-rust-conversion.png must remain live for external hotlinks',
+  );
+  assert.equal(
+    existsSync(join(ROOT, 'public/blog/a-constraint-not-a-promise/index.html')),
+    true,
+    'public/blog/a-constraint-not-a-promise/index.html must remain live',
+  );
 });
