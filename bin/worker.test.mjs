@@ -430,3 +430,105 @@ test('worker negotiates bare routes, serves explicit prefixes, guards _auto, and
     cleanup();
   }
 });
+
+const MIGRATED_SOLSTONE_BLOG_SLUGS = [
+  'bring-your-life-into-your-journal',
+  'see-a-journal-from-the-inside',
+  'features-galore',
+  'how-your-journal-checks-our-machine',
+  'telling-your-journal-its-wrong',
+  'setup-screens-and-calendars',
+  'releases-in-two-weeks',
+  'confidential-processing-is-open',
+  'solstone-in-the-app-stores',
+  'your-agents-can-work-from-your-journal',
+  'v2-is-out',
+  'a-preview-of-v2',
+  'two-weeks-all-rust-no-python',
+  'eleven-releases-then-we-stopped',
+  'two-weeks-of-solstone',
+  'sol-keeps-a-journal',
+  'on-your-side',
+  'your-journal-on-your-device',
+];
+
+const STAYING_COMPANY_BLOG_SLUGS = [
+  'a-constraint-not-a-promise',
+  'ever-stronger',
+  'rooks-riding-thermals',
+  'how-a-company-of-one-ships-everywhere',
+];
+
+test('worker permanently 301-redirects all 18 migrated solstone blog slugs and leaves company blog untouched', async () => {
+  const { worker, cleanup } = await loadMultiLocaleWorker();
+  try {
+    const assetEntries = {
+      '/404': { body: '<html lang="en">404</html>' },
+      '/blog/': { body: '<html>blog index</html>' },
+      '/blog/feed.xml': { body: '<feed/>', type: 'application/xml' },
+      '/blog/posts.json': { body: '[]', type: 'application/json' },
+      '/static/journal-rust-conversion.png': { body: 'png', type: 'image/png' },
+    };
+    for (const slug of STAYING_COMPANY_BLOG_SLUGS) {
+      assetEntries[`/blog/${slug}/`] = { body: `<html>${slug}</html>` };
+    }
+    const env = { ASSETS: makeMockAssets(assetEntries) };
+    const ctx = { waitUntil() {} };
+
+    for (const slug of MIGRATED_SOLSTONE_BLOG_SLUGS) {
+      const cases = [
+        [`/blog/${slug}`, `https://solstone.app/blog/${slug}/`],
+        [`/blog/${slug}/`, `https://solstone.app/blog/${slug}/`],
+        [`/blog/${slug}/index.html`, `https://solstone.app/blog/${slug}/`],
+        [`/blog/${slug}?utm_source=test&a=1`, `https://solstone.app/blog/${slug}/?utm_source=test&a=1`],
+        [`/blog/${slug}/images/abc123.png?v=2`, `https://solstone.app/blog/${slug}/images/abc123.png?v=2`],
+        [`/blog/${slug}//images/abc123.png`, `https://solstone.app/blog/${slug}/images/abc123.png`],
+        [`/blog/${slug}///`, `https://solstone.app/blog/${slug}/`],
+      ];
+      for (const [path, expected] of cases) {
+        const res = await worker.fetch(new Request(`https://solpbc.org${path}`), env, ctx);
+        assert.equal(res.status, 301, path);
+        assert.equal(res.headers.get('Location'), expected, path);
+      }
+
+      const head = await worker.fetch(
+        new Request(`https://solpbc.org/blog/${slug}/?q=1`, { method: 'HEAD' }),
+        env,
+        ctx
+      );
+      assert.equal(head.status, 301, `HEAD /blog/${slug}/`);
+      assert.equal(head.headers.get('Location'), `https://solstone.app/blog/${slug}/?q=1`);
+
+      for (const method of ['POST', 'DELETE']) {
+        const bad = await worker.fetch(
+          new Request(`https://solpbc.org/blog/${slug}/`, { method }),
+          env,
+          ctx
+        );
+        assert.equal(bad.status, 405, `${method} /blog/${slug}/`);
+        assert.equal(bad.headers.get('Allow'), 'GET, HEAD');
+      }
+    }
+
+    // Negative controls: staying posts, lookalike prefix/suffix slugs, index, feed, manifest, legacy static image
+    for (const path of [
+      '/blog/',
+      '/blog/feed.xml',
+      '/blog/posts.json',
+      '/static/journal-rust-conversion.png',
+      ...STAYING_COMPANY_BLOG_SLUGS.map((s) => `/blog/${s}/`),
+    ]) {
+      const res = await worker.fetch(new Request(`https://solpbc.org${path}`), env, ctx);
+      assert.equal(res.status, 200, `must not redirect ${path}`);
+      assert.equal(res.headers.get('Location'), null, `must not set Location for ${path}`);
+    }
+
+    for (const lookalike of ['/blog/v2-is-out-again/', '/blog/v2-is-ou/']) {
+      const res = await worker.fetch(new Request(`https://solpbc.org${lookalike}`), env, ctx);
+      assert.equal(res.status, 404, `lookalike must not redirect: ${lookalike}`);
+      assert.equal(res.headers.get('Location'), null, `lookalike must not set Location: ${lookalike}`);
+    }
+  } finally {
+    cleanup();
+  }
+});

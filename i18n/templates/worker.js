@@ -85,6 +85,28 @@ const SOLSTONE_MARK_PATHS = new Set([
   '/brand/mark.html',
 ]);
 
+const SOLSTONE_BLOG_ORIGIN = 'https://solstone.app';
+const SOLSTONE_BLOG_SLUGS = new Set([
+  'bring-your-life-into-your-journal',
+  'see-a-journal-from-the-inside',
+  'features-galore',
+  'how-your-journal-checks-our-machine',
+  'telling-your-journal-its-wrong',
+  'setup-screens-and-calendars',
+  'releases-in-two-weeks',
+  'confidential-processing-is-open',
+  'solstone-in-the-app-stores',
+  'your-agents-can-work-from-your-journal',
+  'v2-is-out',
+  'a-preview-of-v2',
+  'two-weeks-all-rust-no-python',
+  'eleven-releases-then-we-stopped',
+  'two-weeks-of-solstone',
+  'sol-keeps-a-journal',
+  'on-your-side',
+  'your-journal-on-your-device',
+]);
+
 const CATALOG_HTML_ASSETS = new Map([
   ['/', { asset: '/', csp: '/' }],
   ['/brands/', { asset: '/brands/', csp: '/brands/' }],
@@ -516,6 +538,16 @@ export default {
 
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return applySecurityHeaders(methodNotAllowed('GET, HEAD'), url.pathname);
+    }
+
+    // solstone product blog posts moved to solstone.app/blog/ on 2026-12-14.
+    // Permanent 301 redirects preserve subpaths (e.g. /images/...) and query strings.
+    const blogMatch = /^\/blog\/([a-z0-9-]+)(?:\/(.*))?$/.exec(url.pathname);
+    if (blogMatch && SOLSTONE_BLOG_SLUGS.has(blogMatch[1])) {
+      const slug = blogMatch[1];
+      const tail = (blogMatch[2] ?? '').replace(/^\/+/, '');
+      const targetPath = !tail || tail === 'index.html' ? `/blog/${slug}/` : `/blog/${slug}/${tail}`;
+      return redirect(SOLSTONE_BLOG_ORIGIN + targetPath + url.search, 301);
     }
 
     if (MULTI_LOCALE) {
