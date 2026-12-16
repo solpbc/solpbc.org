@@ -443,7 +443,7 @@ solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc：一�
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc 绝不会出售、许可、再许可或出租你的数据，包括匿名化、聚合或去标识化的数据。就是这样。
 
-solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] 是个人 journal 平台。solstone 应用收下你分享给它的内容，全部进入你的 journal，一份开源、本地优先的记忆，你所用的智能体可以据此工作。你的 journal 始终是私密的，而且只属于你。
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] 是个人 journal 平台。solstone 应用收下你分享给它的内容，包括你的邮件，全部进入你的 journal，一份开源、本地优先的记忆，你所用的智能体可以据此工作。你的 journal 始终是私密的，而且只属于你。
 
 solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = 公司的具体 public benefit purpose，是通过提供 [2]开源[/2]、[3]尊重隐私[/3]的工具和服务，推进 [1]数字自决[/1]，使个人能够直接收集自己的 [4]个人数据[/4] 并从中获得认识。
 

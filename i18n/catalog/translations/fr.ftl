@@ -443,7 +443,7 @@ solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — un
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc ne vendra, ne concédera sous licence ou sous-licence ni ne louera jamais tes données, y compris les données anonymisées, agrégées ou désidentifiées. point.
 
-solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal est toujours privé, rien qu’à toi.
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, y compris tes e-mails, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal est toujours privé, rien qu’à toi.
 
 solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = l’objectif d’intérêt public spécifique de la société est de faire avancer [1]l’autodétermination numérique[/1] en fournissant des outils et services [2]open source[/2] [3]respectueux de la vie privée[/3] qui permettent à chacun de recueillir directement ses [4]données personnelles[/4] et d’en tirer des enseignements.
 

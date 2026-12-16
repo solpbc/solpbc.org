@@ -450,7 +450,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f727
 
 m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc ne vendra, ne concédera sous licence ou sous-licence ni ne louera jamais tes données, y compris les données anonymisées, agrégées ou désidentifiées. point.
 
-m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal est toujours privé, rien qu’à toi.
+m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] est une plateforme de journal personnel. l’app solstone reçoit ce que tu partages avec elle, y compris tes e-mails, et tout va dans ton journal, une mémoire open source, en local d’abord, sur laquelle les agents que tu utilises peuvent s’appuyer. ton journal est toujours privé, rien qu’à toi.
 
 m736f6c7062632e736974652e686f6d652e73706563696669637075626c696362656e65666974707572706f7365636f72706f726174696f6e6973616476616e = l’objectif d’intérêt public spécifique de la société est de faire avancer [1]l’autodétermination numérique[/1] en fournissant des outils et services [2]open source[/2] [3]respectueux de la vie privée[/3] qui permettent à chacun de recueillir directement ses [4]données personnelles[/4] et d’en tirer des enseignements.
 

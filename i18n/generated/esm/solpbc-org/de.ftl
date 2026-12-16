@@ -450,7 +450,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f727
 
 m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc wird deine Daten nie verkaufen, lizenzieren, unterlizenzieren oder vermieten, einschließlich anonymisierter, zusammengefasster oder de-identifizierter Daten. Punkt.
 
-m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] ist eine persönliche Journal-Plattform. die solstone-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal, ein quelloffenes Gedächtnis, lokal zuerst, von dem aus die Agenten, die du nutzt, arbeiten können. dein Journal ist immer privat, nur deins.
+m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] ist eine persönliche Journal-Plattform. die solstone-App nimmt entgegen, was du mit ihr teilst, deine E-Mails eingeschlossen, und alles davon geht in dein Journal, ein quelloffenes Gedächtnis, lokal zuerst, von dem aus die Agenten, die du nutzt, arbeiten können. dein Journal ist immer privat, nur deins.
 
 m736f6c7062632e736974652e686f6d652e73706563696669637075626c696362656e65666974707572706f7365636f72706f726174696f6e6973616476616e = der spezifische öffentliche Nutzenzweck der Gesellschaft ist, [1]digitale Selbstbestimmung[/1] voranzubringen, indem sie [2]quelloffene[/2], [3]den Datenschutz achtende[/3] Werkzeuge und Dienste bereitstellt, die es Einzelpersonen ermöglichen, ihre [4]persönlichen Daten[/4] direkt zu sammeln und daraus Einsicht zu gewinnen.
 

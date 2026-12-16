@@ -450,7 +450,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f727
 
 m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc will never sell, license, sublicense, or lease your data, including anonymized, aggregated, or de-identified data. period.
 
-m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] is a personal journal platform. the solstone app takes in what you share with it, and all of it goes into your journal, an open source, local-first memory the agents you use can work from. your journal is always private, only yours.
+m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] is a personal journal platform. the solstone app takes in what you share with it, your email included, and all of it goes into your journal, an open source, local-first memory the agents you use can work from. your journal is always private, only yours.
 
 m736f6c7062632e736974652e686f6d652e73706563696669637075626c696362656e65666974707572706f7365636f72706f726174696f6e6973616476616e = the specific public benefit purpose of the corporation is to advance [1]digital self-determination[/1] by providing [2]open-source[/2], [3]privacy-respecting[/3] tools and services that enable individuals to directly collect and gain insight from their [4]personal data[/4].
 
