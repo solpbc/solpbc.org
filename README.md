@@ -26,7 +26,7 @@ public/          static assets served by CF Workers
 ├── contact/     contact form (Turnstile-protected)
 ├── blog/        blog posts and feed
 ├── static/      logo and favicon assets
-├── articles.html, bylaws.html, privacy.html
+├── articles.html, bylaws.html, copyright.html, privacy.html
 └── _headers     security headers for asset responses
 worker.js        static assets + contact form handler + security headers
 wrangler.toml    CF Workers deployment config

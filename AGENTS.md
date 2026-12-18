@@ -14,6 +14,6 @@ Run `make check` before committing. It checks catalog freshness, regenerates the
 
 ## excluded files
 
-The blog publisher owns `public/blog/`. Legal pages (`articles.html`, `bylaws.html`, `privacy.html`, and `privacy/`) stay hand-maintained. Leave them outside this build, along with talks, PDFs, governance documents, the sitemap and downloadable brand assets.
+The blog publisher owns `public/blog/`. Legal pages (`articles.html`, `bylaws.html`, `copyright.html`, `privacy.html`, and `privacy/`) stay hand-maintained. Leave them outside this build, along with talks, PDFs, governance documents, the sitemap and downloadable brand assets.
 
 The hidden contact field labeled `company` is a deliberate literal. Do not submit the production contact form to test a change; drive responses locally.
