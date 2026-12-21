@@ -221,12 +221,22 @@ function checkBalanced(text, where, failures) {
 }
 
 function decodeHTML(text) {
-  return text.replace(/&(#x[0-9a-fA-F]+|#\d+|amp|lt|gt|quot|apos);/g, (_, entity) => {
-    if (entity === 'amp') return '&';
-    if (entity === 'lt') return '<';
-    if (entity === 'gt') return '>';
-    if (entity === 'quot') return '"';
-    if (entity === 'apos') return "'";
+  const named = {
+    amp: '&',
+    lt: '<',
+    gt: '>',
+    quot: '"',
+    apos: "'",
+    nbsp: '\u00a0',
+    mdash: '\u2014',
+    ndash: '\u2013',
+    rsquo: '\u2019',
+    lsquo: '\u2018',
+    rdquo: '\u201d',
+    ldquo: '\u201c',
+  };
+  return text.replace(/&(#x[0-9a-fA-F]+|#\d+|amp|lt|gt|quot|apos|nbsp|mdash|ndash|rsquo|lsquo|rdquo|ldquo);/g, (_, entity) => {
+    if (Object.hasOwn(named, entity)) return named[entity];
     if (entity.startsWith('#x')) return String.fromCodePoint(parseInt(entity.slice(2), 16));
     return String.fromCodePoint(parseInt(entity.slice(1), 10));
   });
@@ -251,15 +261,27 @@ function parseAttributes(rawAttrs) {
   return attrs;
 }
 
+function escapeRegExp(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function scrubAllowToken(str, exact) {
+  if (!exact || !str.includes(exact)) return str;
+  if (/^[\p{L}\p{N}_-]+$/u.test(exact)) {
+    return str.replace(new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(exact)}(?![\\p{L}\\p{N}])`, 'gu'), ' ');
+  }
+  return str.split(exact).join(' ');
+}
+
 function verifyExposed(text, where, allowlist, failures, options = {}) {
   if (!checkBalanced(text, where, failures)) return;
   let stripped = stripBracketed(text);
   if (options.allowHoneypotCompany) {
     stripped = stripped.replace(/\bcompany\b/g, ' ');
   }
-  for (const exact of allowlist) {
-    if (!exact) continue;
-    stripped = stripped.split(exact).join(' ');
+  const activeAllow = options.autonyms ? [...allowlist, ...options.autonyms].sort((a, b) => b.length - a.length) : allowlist;
+  for (const exact of activeAllow) {
+    stripped = scrubAllowToken(stripped, exact);
   }
   const runs = stripped.match(ALPHA_RUN_RE);
   if (runs && runs.length > 0) {
@@ -267,22 +289,23 @@ function verifyExposed(text, where, allowlist, failures, options = {}) {
   }
 }
 
-function buildAllowlist(packagedLocales, stringLiterals) {
-  const entries = new Set();
-  for (const loc of packagedLocales) {
-    entries.add(autonymFor(loc));
-  }
+function buildAllowlists(packagedLocales, stringLiterals) {
+  const autonyms = [...new Set(packagedLocales.map((loc) => autonymFor(loc)))].sort((a, b) => b.length - a.length);
+  const literalSet = new Set();
   for (const lit of stringLiterals) {
-    if (LETTER_RE.test(lit)) entries.add(lit);
+    if (LETTER_RE.test(lit)) literalSet.add(lit);
   }
-  return [...entries].sort((a, b) => b.length - a.length);
+  const literals = [...literalSet].sort((a, b) => b.length - a.length);
+  return { literals, autonyms };
 }
 
-function auditHTML(html, routeName, allowlist, failures) {
-  const stats = { textNodes: 0, attrs: 0, inertScripts: 0 };
+function auditHTML(html, routeName, allowlists, failures) {
+  const stats = { textNodes: 0, attrs: 0, inertScripts: 0, styleContents: 0 };
   const tokenRe = /<!--[\s\S]*?-->|<!doctype[^>]*>|<\/([a-zA-Z][a-zA-Z0-9:-]*)\s*>|<([a-zA-Z][a-zA-Z0-9:-]*)(\s[^>]*?)?(\/?)>|([^<]+)/gi;
-  const skipTags = new Set(['script', 'style', 'noscript', 'template']);
+  const skipTags = new Set(['script', 'style', 'template']);
   const stack = [];
+  let currentStyle = null;
+  let currentInertScript = null;
   let m;
 
   while ((m = tokenRe.exec(html)) !== null) {
@@ -291,6 +314,29 @@ function auditHTML(html, routeName, allowlist, failures) {
 
     if (closeTag) {
       const lower = closeTag.toLowerCase();
+      if (lower === 'style' && currentStyle !== null) {
+        const contentRe = /content\s*:\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')/g;
+        let cm;
+        while ((cm = contentRe.exec(currentStyle)) !== null) {
+          const decoded = unescapeCSSString(cm[1]);
+          if (LETTER_RE.test(decoded)) {
+            stats.styleContents += 1;
+            verifyExposed(decoded, `${routeName} <style> content`, allowlists.literals, failures);
+          }
+        }
+        currentStyle = null;
+      }
+      if (lower === 'script' && currentInertScript !== null) {
+        for (const attrMatch of currentInertScript.body.matchAll(/\baria-label="([^"]*)"/gi)) {
+          stats.attrs += 1;
+          verifyExposed(decodeHTML(attrMatch[1]), `${routeName} <script#${currentInertScript.id}>[aria-label]`, allowlists.literals, failures);
+        }
+        for (const titleMatch of currentInertScript.body.matchAll(/<title>([\s\S]*?)<\/title>/gi)) {
+          stats.textNodes += 1;
+          verifyExposed(decodeHTML(titleMatch[1]), `${routeName} <script#${currentInertScript.id}><title>`, allowlists.literals, failures);
+        }
+        currentInertScript = null;
+      }
       while (stack.length > 0) {
         const popped = stack.pop();
         if (popped.tag === lower) break;
@@ -305,33 +351,66 @@ function auditHTML(html, routeName, allowlist, failures) {
       const insideSkip = stack.some((s) => skipTags.has(s.tag));
 
       if (!insideSkip) {
-        if (lower === 'script' && attrMap.type === 'text/plain') stats.inertScripts += 1;
+        if (lower === 'style') currentStyle = '';
+        if (lower === 'script' && attrMap.type === 'text/plain') {
+          stats.inertScripts += 1;
+          currentInertScript = { id: attrMap.id ?? 'anon', body: '' };
+        }
         for (const attr of attrs) {
           if (attr.name === 'placeholder' || attr.name === 'aria-label' || attr.name === 'title' || attr.name === 'alt') {
             stats.attrs += 1;
-            verifyExposed(attr.value, `${routeName} <${lower}>[${attr.name}]`, allowlist, failures);
+            verifyExposed(attr.value, `${routeName} <${lower}>[${attr.name}]`, allowlists.literals, failures, {
+              autonyms: stack.some((s) => s.inLangPicker) ? allowlists.autonyms : null,
+            });
           }
         }
-        if (lower === 'meta' && (attrMap.name ?? '').toLowerCase() === 'description' && attrMap.content) {
+        if (
+          lower === 'input'
+          && ['submit', 'button'].includes((attrMap.type ?? '').toLowerCase())
+          && attrMap.value
+        ) {
           stats.attrs += 1;
-          verifyExposed(attrMap.content, `${routeName} <meta name="description">[content]`, allowlist, failures);
+          verifyExposed(attrMap.value, `${routeName} <input type="${attrMap.type}">[value]`, allowlists.literals, failures);
         }
+        if (lower === 'meta' && attrMap.content) {
+          const metaName = (attrMap.name ?? '').toLowerCase();
+          const metaProp = (attrMap.property ?? '').toLowerCase();
+          if (metaName === 'description') {
+            stats.attrs += 1;
+            verifyExposed(attrMap.content, `${routeName} <meta name="description">[content]`, allowlists.literals, failures);
+          } else if (['og:title', 'og:description', 'og:site_name'].includes(metaProp)) {
+            stats.attrs += 1;
+            verifyExposed(attrMap.content, `${routeName} <meta property="${metaProp}">[content]`, allowlists.literals, failures);
+          }
+        }
+      } else if (currentInertScript !== null) {
+        currentInertScript.body += raw;
       }
 
       const isVoid = Boolean(selfClose) || new Set([
         'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr',
       ]).has(lower);
       if (!isVoid) {
+        const classes = (attrMap.class ?? '').split(/\s+/);
         stack.push({
           tag: lower,
           forAttr: attrMap.for ?? '',
-          inHoneypot: stack.some((s) => s.inHoneypot) || (attrMap.class ?? '').split(/\s+/).includes('honeypot'),
+          inHoneypot: stack.some((s) => s.inHoneypot) || classes.includes('honeypot'),
+          inLangPicker: stack.some((s) => s.inLangPicker) || (lower === 'details' && classes.includes('lang-picker')),
         });
       }
       continue;
     }
 
     if (text !== undefined) {
+      if (currentStyle !== null) {
+        currentStyle += text;
+        continue;
+      }
+      if (currentInertScript !== null) {
+        currentInertScript.body += text;
+        continue;
+      }
       const insideSkip = stack.some((s) => skipTags.has(s.tag));
       if (insideSkip) continue;
       const decoded = decodeHTML(text);
@@ -339,9 +418,13 @@ function auditHTML(html, routeName, allowlist, failures) {
       stats.textNodes += 1;
       const top = stack[stack.length - 1];
       const inTitle = stack.some((s) => s.tag === 'title');
+      const inLangPicker = stack.some((s) => s.inLangPicker);
       const allowHoneypotCompany = Boolean(top && top.tag === 'label' && top.forAttr === 'company' && top.inHoneypot);
       const label = inTitle ? `${routeName} <title>` : `${routeName} <${top ? top.tag : 'root'}>`;
-      verifyExposed(decoded, label, allowlist, failures, { allowHoneypotCompany });
+      verifyExposed(decoded, label, allowlists.literals, failures, {
+        allowHoneypotCompany,
+        autonyms: inLangPicker ? allowlists.autonyms : null,
+      });
     }
   }
 
@@ -384,6 +467,20 @@ function auditCatalogAndSyntheticArgs(pseudo, failures) {
         if (!stripped.includes(lit)) {
           failures.push(`${where}: StringLiteral ${JSON.stringify(lit)} was mutated or bracketed in ${JSON.stringify(rendered)}`);
         }
+      }
+
+      // Ensure static alphabetic text in EVERY variant (including unrendered variants) is bracketed.
+      let residual = stripped.replace(INLINE_MARKER_RE, ' ');
+      for (const [k, v] of args) {
+        if (info.formatIntent === 'enum' && info.selectorVar === k) continue;
+        residual = residual.split(v).join(' ');
+      }
+      for (const lit of [...(pseudo.perKeyLiterals.get(key) ?? [])].sort((a, b) => b.length - a.length)) {
+        residual = scrubAllowToken(residual, lit);
+      }
+      const unbracketed = residual.match(ALPHA_RUN_RE);
+      if (unbracketed && unbracketed.length > 0) {
+        failures.push(`${where}: unbracketed static alphabetic run(s) ${JSON.stringify(unbracketed)} in ${JSON.stringify(rendered)}`);
       }
     }
   }
@@ -447,11 +544,11 @@ async function runContactStateCheck(contactJS, pseudo, failures) {
     idle: pseudo.render('en-US', 'solpbc.site.contact.send', [['state', 'idle']], { useIsolating: false }),
   };
 
-  async function mount(search, fetchImpl) {
+  async function mount(search, fetchImpl, opts = {}) {
     const btn = makeFakeElement('submit', { classes: ['submit-btn'] });
     btn.textContent = expected.idle;
-    const turnstileInput = makeFakeElement('turnstile');
-    turnstileInput.value = 'tok';
+    const turnstileInput = opts.omitTurnstileInput ? null : makeFakeElement('turnstile');
+    if (turnstileInput) turnstileInput.value = 'tok';
     const form = makeFakeElement('contact-form', {
       queryMap: {
         '.submit-btn': btn,
@@ -476,7 +573,7 @@ async function runContactStateCheck(contactJS, pseudo, failures) {
       URLSearchParams,
       window: {
         location: { search },
-        turnstile: { reset() { turnstileResets += 1; } },
+        ...(opts.omitTurnstileApi ? {} : { turnstile: { reset() { turnstileResets += 1; } } }),
       },
       document: {
         getElementById(id) { return fields[id] ?? null; },
@@ -493,9 +590,15 @@ async function runContactStateCheck(contactJS, pseudo, failures) {
   const qErr = await mount('?error=1', () => Promise.reject(new Error('unexpected fetch')));
   cases.push(['query-error', qErr.errorEl.hidden === false && qErr.errorEl.textContent === expected.generic]);
 
-  // Validation / raw server error code must never leak raw to DOM
+  // Real worker.js error strings + empty/false payloads must never leak raw to DOM
   for (const [label, payload, want] of [
-    ['validation-generic', { ok: false, error: 'email and message are required' }, expected.generic],
+    ['worker-valid-email', { ok: false, error: 'valid email is required' }, expected.generic],
+    ['worker-message-required', { ok: false, error: 'message is required' }, expected.generic],
+    ['worker-invalid-body', { ok: false, error: 'invalid request body' }, expected.generic],
+    ['worker-submission-rejected', { ok: false, error: 'submission rejected' }, expected.generic],
+    ['worker-internal-error', { ok: false, error: 'internal error' }, expected.generic],
+    ['worker-empty-json', {}, expected.generic],
+    ['worker-ok-false-bare', { ok: false }, expected.generic],
     ['verification-failed', { ok: false, error: 'verification failed' }, expected.verification],
     ['rate-limited', { ok: false, error: 'too many requests' }, expected.rateLimited],
   ]) {
@@ -506,12 +609,29 @@ async function runContactStateCheck(contactJS, pseudo, failures) {
     const ok = sawSending
       && s.errorEl.hidden === false
       && s.errorEl.textContent === want
-      && !s.errorEl.textContent.includes(payload.error)
+      && (!payload.error || !s.errorEl.textContent.includes(payload.error))
       && s.btn.disabled === false
       && s.btn.textContent === expected.idle
       && s.getTurnstileResets() === 1;
     cases.push([label, ok]);
   }
+
+  // Non-JSON response body + missing turnstile input / global API
+  const badJson = await mount(
+    '',
+    () => Promise.resolve({ json: () => Promise.reject(new SyntaxError('not json')) }),
+    { omitTurnstileInput: true, omitTurnstileApi: true },
+  );
+  badJson.form.listeners.submit({ preventDefault() {} });
+  await flushMicrotasks();
+  cases.push([
+    'non-json-no-turnstile',
+    badJson.errorEl.hidden === false
+      && badJson.errorEl.textContent === expected.generic
+      && badJson.btn.disabled === false
+      && badJson.btn.textContent === expected.idle
+      && badJson.getTurnstileResets() === 0,
+  ]);
 
   // Network / fetch failure
   const net = await mount('', () => Promise.reject(new Error('offline')));
@@ -541,6 +661,7 @@ async function runBrandStateCheck(brandJS, pseudo, failures) {
   const expectedDone = pseudo.render('en-US', 'solpbc.site.brands.copysvg', [['state', 'done']], { useIsolating: false });
   const expectedManual = pseudo.render('en-US', 'solpbc.site.brands.copysvg', [['state', 'manual']], { useIsolating: false });
   const expectedFailed = pseudo.render('en-US', 'solpbc.site.brands.copyfailed', [], { useIsolating: false });
+  const expectedDownload = pseudo.render('en-US', 'solpbc.site.brands.download', [], { useIsolating: false });
 
   async function mount(writeTextImpl) {
     const live = makeFakeElement('copy-live');
@@ -552,16 +673,58 @@ async function runBrandStateCheck(brandJS, pseudo, failures) {
       attrs: { 'data-copy-text': '#06D6A0' },
       closestMap: { '.swatch': swatch },
     });
-    const copyBtn = makeFakeElement('btn-1', {
-      classes: ['copy-btn'],
-      attrs: { 'data-copy-text': 'test' },
+    const orphanChip = makeFakeElement('chip-orphan', {
+      classes: ['chip'],
+      attrs: { 'data-copy-text': '#FFFFFF' },
     });
-    copyBtn.textContent = 'idle';
+    const copyVal = makeFakeElement('copy-val-1');
+    copyVal.textContent = 'open source is social';
+    const copyRowSrc = makeFakeElement('sl-vit-tag', {
+      queryMap: { '.copy-val': copyVal },
+    });
+    copyRowSrc.textContent = 'taglineopen source is social';
+    copyRowSrc.cloneNode = () => ({
+      textContent: 'open source is social',
+      querySelectorAll() { return [{ remove() {} }]; },
+    });
+    const rowBtn = makeFakeElement('btn-row', {
+      classes: ['copy-btn'],
+      attrs: { 'data-copy-from': '#sl-vit-tag', 'data-skip': '.kind' },
+    });
+    rowBtn.textContent = 'copy';
+
+    const constSrc = makeFakeElement('vit-mark-const');
+    constSrc.textContent = "const VIT_MARK = 'v\u0307';";
+    const constBtn = makeFakeElement('btn-const', {
+      classes: ['copy-btn'],
+      attrs: { 'data-copy-text-const': '', 'data-copy-from': '#vit-mark-const' },
+    });
+    constBtn.textContent = 'copy constant';
+
+    const hiddenSvg = makeFakeElement('s-badge');
+    hiddenSvg.offsetParent = null;
+    hiddenSvg.textContent = '<svg/>';
+    let dlFocused = false;
+    const dlLink = { focus() { dlFocused = true; } };
+    const dlBox = makeFakeElement('dl-box', { queryMap: { 'a[download]': dlLink } });
+    const svgBtn = makeFakeElement('btn-svg', {
+      classes: ['copy-btn'],
+      attrs: { 'data-copy-from': '#s-badge' },
+      closestMap: { '.dl': dlBox },
+    });
+    svgBtn.textContent = 'copy svg';
+
     let selectedNode = null;
+    let lastCopied = null;
+    let nextTimer = 1;
+    const timers = new Map();
+    const wrappedWrite = writeTextImpl
+      ? (txt) => { lastCopied = txt; return writeTextImpl(txt); }
+      : null;
     const ctx = {
-      setTimeout: () => 1,
-      clearTimeout: () => {},
-      navigator: writeTextImpl ? { clipboard: { writeText: writeTextImpl } } : {},
+      setTimeout: (fn) => { const id = nextTimer++; timers.set(id, fn); return id; },
+      clearTimeout: (id) => { timers.delete(id); },
+      navigator: wrappedWrite ? { clipboard: { writeText: wrappedWrite } } : {},
       window: {
         getSelection() {
           return {
@@ -573,13 +736,42 @@ async function runBrandStateCheck(brandJS, pseudo, failures) {
       document: {
         documentElement: { classList: makeFakeElement().classList },
         getElementById(id) { return id === 'copy-live' ? live : null; },
-        querySelectorAll(sel) { return sel === '.copy-btn, .swatch .chip' ? [copyBtn, chip] : []; },
-        querySelector() { return null; },
+        querySelectorAll(sel) {
+          return sel === '.copy-btn, .swatch .chip'
+            ? [rowBtn, constBtn, svgBtn, chip, orphanChip]
+            : [];
+        },
+        querySelector(sel) {
+          if (sel === '#sl-vit-tag') return copyRowSrc;
+          if (sel === '#vit-mark-const') return constSrc;
+          if (sel === '#s-badge') return hiddenSvg;
+          return null;
+        },
         createRange() { return { node: null, selectNodeContents(n) { this.node = n; } }; },
       },
     };
     vm.runInNewContext(brandJS, ctx, { filename: 'brand.js' });
-    return { live, hex, chip, copyBtn, getSelected: () => selectedNode };
+    const flushTimers = () => {
+      for (const [id, fn] of [...timers.entries()]) {
+        timers.delete(id);
+        fn();
+      }
+    };
+    return {
+      live,
+      hex,
+      copyVal,
+      constSrc,
+      chip,
+      orphanChip,
+      rowBtn,
+      constBtn,
+      svgBtn,
+      flushTimers,
+      getSelected: () => selectedNode,
+      getLastCopied: () => lastCopied,
+      wasDlFocused: () => dlFocused,
+    };
   }
 
   const okState = await mount(() => Promise.resolve());
@@ -587,6 +779,24 @@ async function runBrandStateCheck(brandJS, pseudo, failures) {
   await flushMicrotasks();
   if (okState.chip.getAttribute('data-state') !== 'done' || okState.live.textContent !== expectedDone) {
     failures.push('brand.js state check failed: swatch-done');
+  }
+  okState.rowBtn.listeners.click();
+  await flushMicrotasks();
+  if (
+    okState.rowBtn.getAttribute('data-state') !== 'done'
+    || okState.rowBtn.textContent !== expectedDone
+    || okState.getLastCopied() !== 'open source is social'
+  ) {
+    failures.push('brand.js state check failed: copy-btn-done');
+  }
+  okState.flushTimers();
+  if (okState.rowBtn.textContent !== 'copy' || okState.rowBtn.getAttribute('data-state') !== null) {
+    failures.push('brand.js state check failed: hold-timer-reset');
+  }
+  okState.constBtn.listeners.click();
+  await flushMicrotasks();
+  if (okState.getLastCopied() !== "const VIT_MARK = 'v\u0307';") {
+    failures.push('brand.js state check failed: copy-text-const');
   }
 
   const failState = await mount(() => Promise.reject(new Error('denied')));
@@ -599,23 +809,57 @@ async function runBrandStateCheck(brandJS, pseudo, failures) {
   ) {
     failures.push('brand.js state check failed: swatch-manual');
   }
-  failState.copyBtn.listeners.click();
+  failState.rowBtn.listeners.click();
   await flushMicrotasks();
-  if (failState.copyBtn.textContent !== expectedManual || failState.copyBtn.getAttribute('data-state') !== 'manual') {
-    failures.push('brand.js state check failed: copy-btn-manual');
+  if (
+    failState.rowBtn.textContent !== expectedManual
+    || failState.rowBtn.getAttribute('data-state') !== 'manual'
+    || failState.getSelected() !== failState.copyVal
+  ) {
+    failures.push('brand.js state check failed: copyrow-manual-excludes-kind');
   }
-  return ['swatch-done', 'swatch-manual', 'copy-btn-manual'];
+  failState.svgBtn.listeners.click();
+  await flushMicrotasks();
+  if (
+    failState.svgBtn.textContent !== expectedDownload
+    || failState.svgBtn.getAttribute('data-state') !== 'manual'
+    || failState.live.textContent !== expectedDownload
+    || !failState.wasDlFocused()
+  ) {
+    failures.push('brand.js state check failed: hidden-svg-download-fallback');
+  }
+  failState.orphanChip.listeners.click();
+  await flushMicrotasks();
+  if (failState.orphanChip.getAttribute('data-state') !== 'manual') {
+    failures.push('brand.js state check failed: orphan-chip-safe');
+  }
+
+  // Missing navigator.clipboard API fallback path
+  const noClip = await mount(null);
+  noClip.constBtn.listeners.click();
+  if (
+    noClip.constBtn.textContent !== expectedManual
+    || noClip.constBtn.getAttribute('data-state') !== 'manual'
+    || noClip.getSelected() !== noClip.constSrc
+  ) {
+    failures.push('brand.js state check failed: no-clipboard-api');
+  }
+  return [
+    'swatch-done',
+    'copy-btn-done',
+    'hold-timer-reset',
+    'copy-text-const',
+    'swatch-manual',
+    'copyrow-manual-excludes-kind',
+    'hidden-svg-download-fallback',
+    'orphan-chip-safe',
+    'no-clipboard-api',
+  ];
 }
 
 function writeOutDir(outDir, barePages, prefixedPages, prefixedLocale) {
-  const generatedDir = resolve(ROOT, 'i18n/generated');
-  const publicDir = resolve(ROOT, 'public');
-  if (
-    outDir === generatedDir || outDir.startsWith(`${generatedDir}/`)
-    || outDir === publicDir || outDir.startsWith(`${publicDir}/`)
-    || outDir === ROOT
-  ) {
-    throw new Error(`Refusing to write pseudo-locale output into ${outDir}`);
+  if (outDir === ROOT || outDir.startsWith(`${ROOT}/`)) {
+    throw new Error(`Refusing to write pseudo-locale output inside repository root: ${outDir}`);
   }
   rmSync(outDir, { recursive: true, force: true });
   mkdirSync(outDir, { recursive: true });
@@ -641,7 +885,7 @@ async function main() {
   const failures = [];
 
   const catalogStats = auditCatalogAndSyntheticArgs(pseudo, failures);
-  const allowlist = buildAllowlist(packagedLocales, pseudo.stringLiterals);
+  const allowlists = buildAllowlists(packagedLocales, pseudo.stringLiterals);
 
   const barePages = buildPages(ROOT, pseudo.render, 'en-US', { packagedLocales, prefixed: false });
   const prefixedPages = buildPages(ROOT, pseudo.render, PREFIXED_PASS_LOCALE, { packagedLocales, prefixed: true });
@@ -654,15 +898,16 @@ async function main() {
 
   const passStats = {};
   for (const [passName, pages] of [['bare', barePages], ['prefixed', prefixedPages]]) {
-    const totals = { routes: 0, textNodes: 0, attrs: 0, inertScripts: 0 };
+    const totals = { routes: 0, textNodes: 0, attrs: 0, inertScripts: 0, styleContents: 0 };
     for (const routeName of Object.keys(PAGE_ROUTES)) {
       const html = pages.get(routeName);
       if (!html) continue;
       totals.routes += 1;
-      const st = auditHTML(html, `${passName}:${routeName}`, allowlist, failures);
+      const st = auditHTML(html, `${passName}:${routeName}`, allowlists, failures);
       totals.textNodes += st.textNodes;
       totals.attrs += st.attrs;
       totals.inertScripts += st.inertScripts;
+      totals.styleContents += st.styleContents;
     }
     passStats[passName] = totals;
   }
@@ -693,6 +938,18 @@ async function main() {
   const contactStates = await runContactStateCheck(barePages.get('public/contact/contact.js') ?? '', pseudo, failures);
   const brandStates = await runBrandStateCheck(barePages.get('public/brands/brand.js') ?? '', pseudo, failures);
 
+  // Enforce coverage floors so a skipped or truncated run cannot exit 0.
+  assert.equal(catalogStats.checkedVariants, 244, 'Expected 244 catalog variants');
+  assert.ok(catalogStats.checkedLiterals >= 29, `Expected >=29 StringLiterals, got ${catalogStats.checkedLiterals}`);
+  assert.ok(catalogStats.checkedSyntheticArgs >= 2, `Expected >=2 synthetic args, got ${catalogStats.checkedSyntheticArgs}`);
+  assert.equal(passStats.bare.routes, 5, 'Expected 5 bare routes');
+  assert.equal(passStats.prefixed.routes, 5, 'Expected 5 prefixed routes');
+  assert.ok(passStats.bare.textNodes >= 450, `Expected >=450 bare text nodes, got ${passStats.bare.textNodes}`);
+  assert.ok(passStats.bare.attrs >= 60, `Expected >=60 bare attrs (incl. OG + SVG islands), got ${passStats.bare.attrs}`);
+  assert.ok(passStats.bare.styleContents >= 2, `Expected >=2 CSS content declarations, got ${passStats.bare.styleContents}`);
+  assert.equal(contactStates.length, 13, 'Expected 13 contact.js states');
+  assert.equal(brandStates.length, 9, 'Expected 9 brand.js states');
+
   if (opts.outDir) {
     writeOutDir(opts.outDir, barePages, prefixedPages, PREFIXED_PASS_LOCALE);
   }
@@ -704,7 +961,8 @@ async function main() {
       prefixed: { locale: PREFIXED_PASS_LOCALE, ...passStats.prefixed },
     },
     catalog: catalogStats,
-    allowlistCount: allowlist.length,
+    allowlistCount: allowlists.literals.length,
+    autonymCount: allowlists.autonyms.length,
     states: { contact: contactStates, brand: brandStates },
     outDir: opts.outDir,
     failures,

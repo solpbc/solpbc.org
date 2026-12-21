@@ -78,8 +78,21 @@ test('multi-locale build emits canonical, hreflang, picker, and scoped link rewr
   assert.ok(bareHome.includes('href="/en/" lang="en" hreflang="en" aria-current="true"'));
   assert.ok(bareHome.includes('<a href="/contact">'));
   assert.equal((bareHome.match(/rel="alternate" hreflang=/g) || []).length, 11);
-  assert.ok(bareEn.get('public/brands/index.html').includes('.swatch .chip[data-state="manual"]::after'));
-  assert.ok(bareEn.get('public/brands/index.html').includes('content: "select and copy"'));
+  const manualSentinel = 'sentinel-manual-copy';
+  const sentinelPages = buildPages(
+    root,
+    (_locale, id, args, options) => (
+      id === 'solpbc.site.brands.copy' && args.some(([k, v]) => k === 'state' && v === 'manual')
+        ? manualSentinel
+        : render('en-US', id, args, options)
+    ),
+    'en-US',
+    { packagedLocales: ten, prefixed: false },
+  );
+  assert.match(
+    sentinelPages.get('public/brands/index.html'),
+    new RegExp(`\\.swatch\\s+\\.chip\\[data-state="manual"\\]::after\\s*\\{[^}]*content:\\s*${cssString(manualSentinel).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`),
+  );
 
   // Explicit /en/ escape hatch: canonical -> bare, NO hreflang, prefixed internal links, browser-language reset
   const expEn = buildPages(root, stubRender, 'en-US', { packagedLocales: ten, prefixed: true });

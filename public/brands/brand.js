@@ -16,6 +16,7 @@
   var live = document.getElementById('copy-live');
   var SUCCESS = "copied";        // build spec §6.9
   var FALLBACK = "select and copy";
+  var DOWNLOAD_FALLBACK = "download";
   var HOLD_MS = 1500;            // "~1.5s" — build spec §6.9
 
   function announce(msg) { if (live) { live.textContent = ''; live.textContent = msg; } }
@@ -56,14 +57,18 @@
       var swatch = btn.closest('.swatch');
       src = swatch ? swatch.querySelector('.hex') : null;
     }
-    if (!src || !src.offsetParent) return; // not selectable if not visible
+    if (!src || !src.offsetParent) return false; // not selectable if not visible
+    var skip = btn.getAttribute('data-skip');
+    var target = (skip && src.querySelector('.copy-val')) || src;
     try {
       var range = document.createRange();
-      range.selectNodeContents(src);
+      range.selectNodeContents(target);
       var s = window.getSelection();
       s.removeAllRanges();
       s.addRange(range);
+      return true;
     } catch (e) { /* selection unsupported — value is still visible text */ }
+    return true;
   }
 
   function flash(btn, label, state) {
@@ -88,9 +93,17 @@
     if (text == null) { return; }
     var ok = function () { flash(btn, SUCCESS, 'done'); announce(SUCCESS); };
     var fail = function () {
-      selectSource(btn);
-      flash(btn, FALLBACK, 'manual');
-      announce("copy failed. select and copy.");
+      var selectable = selectSource(btn);
+      if (selectable) {
+        flash(btn, FALLBACK, 'manual');
+        announce("copy failed. select and copy.");
+        return;
+      }
+      var dlBox = btn.closest && btn.closest('.dl');
+      var dlLink = dlBox ? dlBox.querySelector('a[download]') : null;
+      if (dlLink && dlLink.focus) { dlLink.focus(); }
+      flash(btn, DOWNLOAD_FALLBACK, 'manual');
+      announce(DOWNLOAD_FALLBACK);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(ok, fail);
