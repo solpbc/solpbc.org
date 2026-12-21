@@ -78,6 +78,8 @@ test('multi-locale build emits canonical, hreflang, picker, and scoped link rewr
   assert.ok(bareHome.includes('href="/en/" lang="en" hreflang="en" aria-current="true"'));
   assert.ok(bareHome.includes('<a href="/contact">'));
   assert.equal((bareHome.match(/rel="alternate" hreflang=/g) || []).length, 11);
+  assert.ok(bareEn.get('public/brands/index.html').includes('.swatch .chip[data-state="manual"]::after'));
+  assert.ok(bareEn.get('public/brands/index.html').includes('content: "select and copy"'));
 
   // Explicit /en/ escape hatch: canonical -> bare, NO hreflang, prefixed internal links, browser-language reset
   const expEn = buildPages(root, stubRender, 'en-US', { packagedLocales: ten, prefixed: true });

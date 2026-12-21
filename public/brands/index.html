@@ -286,10 +286,18 @@ html.js .copy-btn { display: inline-flex; }
   width: 100%; min-height: 78px; border: 0; cursor: pointer; display: block;
   position: relative;
 }
-.swatch .chip[data-state="done"]::after {
-  content: "copied"; position: absolute; left: 0; right: 0; bottom: 8px;
+.swatch .chip[data-state="done"]::after,
+.swatch .chip[data-state="manual"]::after {
+  position: absolute; left: 0; right: 0; bottom: 8px;
   font: 600 .72rem 'Inter', system-ui, sans-serif; color: #fff;
-  background: rgba(0,0,0,.6); padding: .12rem 0; text-align: center;
+  background: rgba(0,0,0,.6); padding: .12rem .25rem; text-align: center;
+  line-height: 1.25; overflow-wrap: anywhere;
+}
+.swatch .chip[data-state="done"]::after {
+  content: "copied";
+}
+.swatch .chip[data-state="manual"]::after {
+  content: "select and copy";
 }
 .swatch .lbl { padding: .55rem .7rem .65rem; }
 .swatch .lbl b { font-size: .82rem; font-weight: 600; }

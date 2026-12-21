@@ -51,8 +51,11 @@
 
   function selectSource(btn) {
     var sel = btn.getAttribute('data-copy-from');
-    if (!sel) return;
-    var src = document.querySelector(sel);
+    var src = sel ? document.querySelector(sel) : null;
+    if (!src && btn.classList.contains('chip')) {
+      var swatch = btn.closest('.swatch');
+      src = swatch ? swatch.querySelector('.hex') : null;
+    }
     if (!src || !src.offsetParent) return; // not selectable if not visible
     try {
       var range = document.createRange();
