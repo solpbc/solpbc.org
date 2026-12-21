@@ -1,4 +1,4 @@
-.PHONY: install build deploy dev dev-pages sitemap brands check
+.PHONY: install build deploy dev dev-pages sitemap brands check pseudo-locale
 
 LOCALE ?= es-419
 OUT ?= .dev-pages
@@ -25,6 +25,9 @@ dev: build
 check:
 	node bin/check-pages.mjs
 	node --test bin/render-pages.test.mjs bin/worker.test.mjs
+
+pseudo-locale:
+	node bin/pseudo-locale.mjs --strict
 
 dev-pages:
 	node bin/check-pages.mjs --dev --locale $(LOCALE) --out $(OUT)
