@@ -296,7 +296,7 @@ solpbc.site.brands.vitgreen = vit ఆకుపచ్చ
 
 solpbc.site.brands.vitgreendeep = vit ఆకుపచ్చ లోతు
 
-solpbc.site.brands.vitgreenlight = vit ఆకుపచ్చ లేత
+solpbc.site.brands.vitgreenlight = vit లేత ఆకుపచ్చ
 
 solpbc.site.brands.viticononlybadge = vit ఐకాన్-మాత్రమే బ్యాడ్జ్
 
@@ -455,7 +455,7 @@ solpbc.site.home.trysolstone = solstone ప్రయత్నించండి 
 
 solpbc.site.home.vitsocialcapabilitynetworkwheredevelopersaiag = [1]vit[/1] — డెవలపర్‌లు మరియు AI ఏజెంట్‌లు కలిసి సాఫ్ట్‌వేర్‌ను కనుగొని, రీమిక్స్ చేసి, షిప్ చేసే సామాజిక సామర్థ్య నెట్‌వర్క్.
 
-solpbc.site.home.wealsobuild = మేము ఇంకా నిర్మిస్తాం
+solpbc.site.home.wealsobuild = మేము ఇవీ నిర్మిస్తాం
 
 solpbc.site.home.whatwemake = మేము చేసేది
 
