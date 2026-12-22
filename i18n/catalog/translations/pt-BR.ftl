@@ -20,11 +20,11 @@ solpbc.site.brands.brandsolpbc = marca — sol pbc
 
 solpbc.site.brands.callaction = chamada
 
-solpbc.site.brands.clearspace8 = área de proteção 8%
+solpbc.site.brands.clearspace8 = área de respiro 8%
 
-solpbc.site.brands.clearspacedotwidth = área de proteção = largura do ponto
+solpbc.site.brands.clearspacedotwidth = área de respiro = largura do ponto
 
-solpbc.site.brands.clearspaceminimumsize = área de proteção e tamanho mínimo
+solpbc.site.brands.clearspaceminimumsize = área de respiro e tamanho mínimo
 
 solpbc.site.brands.coloreddarkbackgroundsshownvitgreen = para fundos coloridos / escuros — mostrado no verde vit
 
@@ -148,9 +148,9 @@ solpbc.site.brands.markissunringnamesetinsideit = a marca é um anel de sol com 
 
 solpbc.site.brands.markisvreadsasoneword = a marca É o v — lê-se como uma palavra
 
-solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = mínimo de 16 px (só a marca). área de proteção: pelo menos a largura do ponto em todos os lados.
+solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = mínimo de 16 px (só a marca). área de respiro: pelo menos a largura do ponto em todos os lados.
 
-solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = mínimo de 32 px. área de proteção: pelo menos 8% do tamanho exibido em todos os lados.
+solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = mínimo de 32 px. área de respiro: pelo menos 8% do tamanho exibido em todos os lados.
 
 solpbc.site.brands.n059669 = { $tok }
 
@@ -228,7 +228,7 @@ solpbc.site.brands.social = social
 
 solpbc.site.brands.solpbc32pixels = sol pbc a 32 pixels
 
-solpbc.site.brands.solpbcclearspacediagram = diagrama da área de proteção de sol pbc
+solpbc.site.brands.solpbcclearspacediagram = diagrama da área de respiro de sol pbc
 
 solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc é uma colorado public benefit corporation (forma societária de benefício público no Colorado) que constrói ferramentas open source, que respeitam a privacidade, para a autodeterminação digital, e permite que as pessoas coletem diretamente os seus dados pessoais e tirem deles um entendimento. o produto principal da empresa é o solstone, uma plataforma de diário pessoal open source e local primeiro. o app solstone recebe o que você compartilha com ele, e tudo isso vai para o seu diário: uma memória com a qual os agentes que você usa podem trabalhar. o seu diário continua sempre privado, e só seu. compromissos vinculantes nos articles of incorporation (documento constitutivo da sociedade no Colorado) de sol pbc fixam os compromissos de privacidade de sol pbc: qualquer sucessor tem de assumir compromissos não menos protetores, e os seus dados nunca são vendidos. os compromissos não podem ser alterados sem a assinatura pessoal do fundador e, depois dele, o texto só pode ficar mais forte, nunca mais fraco. fundada por jer (criador do XMPP/Jabber) em 2026.
 
@@ -284,7 +284,7 @@ solpbc.site.brands.vit = vit
 
 solpbc.site.brands.vit16pixels = vit a 16 pixels
 
-solpbc.site.brands.vitclearspacediagram = diagrama da área de proteção do vit
+solpbc.site.brands.vitclearspacediagram = diagrama da área de respiro do vit
 
 solpbc.site.brands.vitenabledbadge = badge vit ativado
 
