@@ -138,7 +138,7 @@ solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc 和 vit 的标
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc 和 vit 的标志、颜色和文字。无需账户，页面不会跟踪你，也不会发出第三方请求。打开开发者工具检查。
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = sol pbc 和 vit 的标志、颜色和文字。solstone 有自己的品牌页，在 [1]solstone.app/brand[/1]。取你需要的：用于媒体报道，用于撰写关于我们的内容，用于展示你的项目能与我们的工具配合。没有账户，没有表单，没有许可邮件。
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = sol pbc 和 vit 的标志、颜色和文字。solstone 有自己的品牌页，在 [1]solstone.app/brand[/1]。取你需要的：用于媒体报道，用于撰写关于我们的内容，用于展示你的项目能与我们的工具配合。无需账户，无需表单，也无需许可邮件。
 
 solpbc.site.brands.logoswordmarks = 标志和字标
 
@@ -264,7 +264,7 @@ solpbc.site.brands.thatswholestanceitssamestance = 这就是我们的立场，�
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = 公司字标共用 solstone 的光束、圆环和色板（金色 [1]#FFCC33[/1]、橙色 [2]#E8913A[/2]），只有一处不同：圆环更宽，用来容纳这三个字母的字形。完整色板在 [3]solstone 的品牌页[/3]。
 
-solpbc.site.brands.theseassetsarefreeusepresswritingabout = 这些品牌资产文件可自由使用：用于媒体报道，用于撰写关于我们的内容，用于集成，以及用于表明一个项目能与 solstone 或 vit 配合。没有账户，没有表单，没有许可邮件。取你需要的。
+solpbc.site.brands.theseassetsarefreeusepresswritingabout = 这些品牌资产文件可自由使用：用于媒体报道，用于撰写关于我们的内容，用于集成，以及用于表明一个项目能与 solstone 或 vit 配合。无需账户，无需表单，也无需许可邮件。取你需要的。
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = solstone 标志、标志与名称的锁定组合、应用图标、颜色和下载，都在 solstone 自己的网站上：[1]solstone.app/brand[/1]。标志的设计故事也在那里：[2]solstone.app/brand/logo[/2]。
 
@@ -393,7 +393,7 @@ solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc 不跟踪你，不做�
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = 谢谢你联系。jer 会回复你。
 
-solpbc.site.contact.thatdidntsendpleasetryagainor = 没有发送出去。请重试，或发电子邮件给 jer，地址是 solpbc dot org。
+solpbc.site.contact.thatdidntsendpleasetryagainor = 没有发送出去。请重试，或发电子邮件至 jer at solpbc dot org。
 
 solpbc.site.contact.whatsyourmind = 想说些什么？[1]*[/1]
 
