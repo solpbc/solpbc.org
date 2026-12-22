@@ -258,7 +258,7 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = ట్యాగ్‌లైన్
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = తెలుపు నేపథ్యంపై వచనానికి vit ఆకుపచ్చ లోతు ({ $hex1 }) వాడండి. ప్రకాశవంతమైన ఆకుపచ్చ రంగులు చిహ్నాలు, ఫిల్‌లకు మాత్రమే, ప్రధాన వచనానికి కాదు.
+solpbc.site.brands.textwhiteusevitgreendeep059669brighter = తెలుపు నేపథ్యంపై వచనానికి vit ముదురు ఆకుపచ్చ ({ $hex1 }) వాడండి. ప్రకాశవంతమైన ఆకుపచ్చ రంగులు చిహ్నాలు, ఫిల్‌లకు మాత్రమే, ప్రధాన వచనానికి కాదు.
 
 solpbc.site.brands.thatswholestanceitssamestance = ఇదే మా వైఖరి. ఉత్పత్తికీ ఇదే వర్తిస్తుంది. ఈ బ్రాండ్ పేజీలో డెవలపర్ టూల్‌లు తెరిస్తే ఇవేవీ కనిపించవు. ఖాతా లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు, అనలిటిక్స్ లేదు, మూడో పక్షం నుంచి ఏదీ లేదు. నమ్మకాన్ని కొలవడం కంటే సంపాదించుకోవడమే మాకు ముఖ్యం.
 
@@ -294,7 +294,7 @@ solpbc.site.brands.vitenabledhttpsvitorgbadgevit = [![vit ఎనేబుల్]
 
 solpbc.site.brands.vitgreen = vit ఆకుపచ్చ
 
-solpbc.site.brands.vitgreendeep = vit ఆకుపచ్చ లోతు
+solpbc.site.brands.vitgreendeep = vit ముదురు ఆకుపచ్చ
 
 solpbc.site.brands.vitgreenlight = vit లేత ఆకుపచ్చ
 
