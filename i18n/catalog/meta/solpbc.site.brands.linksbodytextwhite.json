@@ -1,0 +1,16 @@
+{
+  "description": "links and body text on white",
+  "context": "found as td. the use of vit green text (#047857).",
+  "surfaces": [
+    "solpbc.org"
+  ],
+  "bundles": [
+    "solpbc-org"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 28,
+  "source_revision": "57d01192a6520b36bd4c99ae6b682eda2ae57686f4c0d84c21bf956a19c7afb9",
+  "risk": "routine",
+  "auto_merge": true
+}

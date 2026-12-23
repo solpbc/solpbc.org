@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = గ్రేడియంట్
 
 solpbc.site.brands.hex = hex
 
-solpbc.site.brands.highcontrasttextwhite = అధిక కాంట్రాస్ట్ / తెలుపుపై వచనం
+solpbc.site.brands.highcontrasttextwhite = తెలుపుపై స్టిక్కర్ ట్యాగ్‌లైన్, వచనం కాని యాక్సెంట్‌లు (ప్రధాన వచనానికి కాదు)
 
 solpbc.site.brands.iconbadge = ఐకాన్ బ్యాడ్జ్
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = బజార్‌లో చేరండి
 
 solpbc.site.brands.lightergreendarkbackgrounds = లేత ఆకుపచ్చ — ముదురు నేపథ్యాలకు
 
+solpbc.site.brands.linksbodytextwhite = తెలుపుపై లింక్‌లు, ప్రధాన వచనం
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = తెలుపు నేపథ్యంపై లింక్‌లకు, ప్రధాన వచనానికి vit వచన ఆకుపచ్చ ({ $hex1 }, 5.48:1, AA) వాడండి. vit ముదురు ఆకుపచ్చ ({ $hex2 }) స్టిక్కర్ ట్యాగ్‌లైన్‌కు, వచనం కాని యాక్సెంట్‌లకు మాత్రమే, ప్రధాన వచనానికి కాదు. ప్రకాశవంతమైన ఆకుపచ్చ రంగులు చిహ్నాలకు, ఫిల్‌లకు.
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc, vit లోగోలు, రంగులు, పదాలు, అలాగే solstone బ్రాండ్ పేజీకి లింక్. వీటిని స్వేచ్ఛగా వాడవచ్చు. ఇందుకు ఖాతా అవసరం లేదు, ఈమెయిల్ ద్వారా అనుమతీ అడగక్కర్లేదు. ఈ పేజీ వేరెవరి సర్వర్ నుంచీ ఏదీ లోడ్ చేయదు.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc, vit లోగోలు, రంగులు, పదాలు. ఖాతా లేదు, ట్రాకింగ్ లేదు, మూడో పక్షాలకు అభ్యర్థనలు వెళ్లవు. డెవలపర్ టూల్‌లు తెరిచి సరిచూడండి.
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = కనీసం 16 
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = కనిష్టం 32 px. క్లియర్‌స్పేస్: చూపించే పరిమాణంలో కనీసం 8%, అన్ని వైపులా.
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -258,7 +262,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = ట్యాగ్‌లైన్
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = తెలుపు నేపథ్యంపై వచనానికి vit ముదురు ఆకుపచ్చ ({ $hex1 }) వాడండి. ప్రకాశవంతమైన ఆకుపచ్చ రంగులు చిహ్నాలు, ఫిల్‌లకు మాత్రమే, ప్రధాన వచనానికి కాదు.
 
 solpbc.site.brands.thatswholestanceitssamestance = ఇదే మా వైఖరి. ఉత్పత్తికీ ఇదే వర్తిస్తుంది. ఈ బ్రాండ్ పేజీలో డెవలపర్ టూల్‌లు తెరిస్తే ఇవేవీ కనిపించవు. ఖాతా లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు, అనలిటిక్స్ లేదు, మూడో పక్షం నుంచి ఏదీ లేదు. నమ్మకాన్ని కొలవడం కంటే సంపాదించుకోవడమే మాకు ముఖ్యం.
 
@@ -298,6 +301,7 @@ solpbc.site.brands.vitgreendeep = vit ముదురు ఆకుపచ్చ
 
 solpbc.site.brands.vitgreenlight = vit లేత ఆకుపచ్చ
 
+solpbc.site.brands.vitgreentext = vit వచన ఆకుపచ్చ
 solpbc.site.brands.viticononlybadge = vit ఐకాన్-మాత్రమే బ్యాడ్జ్
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit ద్వారా solstone అందరికీ మెరుగవుతుంది — రిప్యూటేషన్ మరియు ప్రావెనెన్స్ ముఖ్యమైన సామాజిక నెట్‌వర్క్‌పై సాఫ్ట్‌వేర్ సామర్థ్యాలను పంచే ఓపెన్ ప్రోటోకాల్.

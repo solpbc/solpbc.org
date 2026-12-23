@@ -822,6 +822,41 @@
       "selector": null
     },
     {
+      "id": "solpbc.site.brands.linksbodytextwhite",
+      "resource": "m736f6c7062632e736974652e6272616e64732e6c696e6b73626f6479746578747768697465",
+      "namespace": "solpbc.site.brands",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "solpbc.site.brands.linksbodytextwhiteusevitgreentext",
+      "resource": "m736f6c7062632e736974652e6272616e64732e6c696e6b73626f6479746578747768697465757365766974677265656e74657874",
+      "namespace": "solpbc.site.brands",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "hex1",
+          "kind": "mark-word",
+          "value": "#047857"
+        },
+        {
+          "name": "hex2",
+          "kind": "mark-word",
+          "value": "#059669"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan",
       "resource": "m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974616e",
       "namespace": "solpbc.site.brands",
@@ -930,6 +965,24 @@
       "selector": null
     },
     {
+      "id": "solpbc.site.brands.n047857",
+      "resource": "m736f6c7062632e736974652e6272616e64732e6e303437383537",
+      "namespace": "solpbc.site.brands",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "tok",
+          "kind": "mark-word",
+          "value": "#047857"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "solpbc.site.brands.n059669",
       "resource": "m736f6c7062632e736974652e6272616e64732e6e303539363639",
       "namespace": "solpbc.site.brands",
@@ -1033,6 +1086,24 @@
           "name": "tok",
           "kind": "mark-word",
           "value": "#34D399"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "solpbc.site.brands.n412087",
+      "resource": "m736f6c7062632e736974652e6272616e64732e6e343132303837",
+      "namespace": "solpbc.site.brands",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "tok",
+          "kind": "mark-word",
+          "value": "4, 120, 87"
         }
       ],
       "selector": null
@@ -1648,8 +1719,8 @@
       "resource": "m736f6c7062632e736974652e6272616e64732e746578747768697465757365766974677265656e646565703035393636396272696768746572",
       "namespace": "solpbc.site.brands",
       "owner": "solpbc-org",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "solpbc.site.brands.linksbodytextwhiteusevitgreentext",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -1903,6 +1974,18 @@
     {
       "id": "solpbc.site.brands.vitgreenlight",
       "resource": "m736f6c7062632e736974652e6272616e64732e766974677265656e6c69676874",
+      "namespace": "solpbc.site.brands",
+      "owner": "solpbc-org",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "solpbc.site.brands.vitgreentext",
+      "resource": "m736f6c7062632e736974652e6272616e64732e766974677265656e74657874",
       "namespace": "solpbc.site.brands",
       "owner": "solpbc-org",
       "tombstone": false,

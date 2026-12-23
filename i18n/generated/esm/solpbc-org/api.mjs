@@ -431,6 +431,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "solpbc.site.brands.linksbodytextwhite": {
+    resourceKey: "m736f6c7062632e736974652e6272616e64732e6c696e6b73626f6479746578747768697465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "solpbc.site.brands.linksbodytextwhiteusevitgreentext": {
+    resourceKey: "m736f6c7062632e736974652e6272616e64732e6c696e6b73626f6479746578747768697465757365766974677265656e74657874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan": {
     resourceKey: "m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974616e",
     formatIntent: "text",
@@ -485,6 +497,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "solpbc.site.brands.n047857": {
+    resourceKey: "m736f6c7062632e736974652e6272616e64732e6e303437383537",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "solpbc.site.brands.n059669": {
     resourceKey: "m736f6c7062632e736974652e6272616e64732e6e303539363639",
     formatIntent: "text",
@@ -517,6 +535,12 @@ const MESSAGES = {
   },
   "solpbc.site.brands.n34d399": {
     resourceKey: "m736f6c7062632e736974652e6272616e64732e6e333464333939",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "solpbc.site.brands.n412087": {
+    resourceKey: "m736f6c7062632e736974652e6272616e64732e6e343132303837",
     formatIntent: "text",
     arguments: [
     ],
@@ -803,12 +827,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "solpbc.site.brands.textwhiteusevitgreendeep059669brighter": {
-    resourceKey: "m736f6c7062632e736974652e6272616e64732e746578747768697465757365766974677265656e646565703035393636396272696768746572",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "solpbc.site.brands.thatswholestanceitssamestance": {
     resourceKey: "m736f6c7062632e736974652e6272616e64732e746861747377686f6c657374616e636569747373616d657374616e6365",
     formatIntent: "text",
@@ -919,6 +937,12 @@ const MESSAGES = {
   },
   "solpbc.site.brands.vitgreenlight": {
     resourceKey: "m736f6c7062632e736974652e6272616e64732e766974677265656e6c69676874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "solpbc.site.brands.vitgreentext": {
+    resourceKey: "m736f6c7062632e736974652e6272616e64732e766974677265656e74657874",
     formatIntent: "text",
     arguments: [
     ],

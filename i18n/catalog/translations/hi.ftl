@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = ग्रेडिएंट
 
 solpbc.site.brands.hex = hex
 
-solpbc.site.brands.highcontrasttextwhite = ज़्यादा कंट्रास्ट / सफ़ेद पर टेक्स्ट
+solpbc.site.brands.highcontrasttextwhite = सफ़ेद पृष्ठभूमि पर स्टिकर की टैगलाइन, और टेक्स्ट के अलावा बाकी चीज़ें उभारने के लिए (मुख्य टेक्स्ट के लिए नहीं)
 
 solpbc.site.brands.iconbadge = आइकन वाला बैज
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = बाज़ार से जुड़ें
 
 solpbc.site.brands.lightergreendarkbackgrounds = हल्का हरा, गहरी पृष्ठभूमि के लिए
 
+solpbc.site.brands.linksbodytextwhite = सफ़ेद पृष्ठभूमि पर लिंक और मुख्य टेक्स्ट
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = सफ़ेद पृष्ठभूमि पर लिंक और मुख्य टेक्स्ट के लिए, टेक्स्ट वाला vit हरा ({ $hex1 }, 5.48:1, AA) इस्तेमाल करें। गहरा vit हरा ({ $hex2 }) स्टिकर की टैगलाइन और टेक्स्ट के अलावा बाकी चीज़ें उभारने के लिए है, मुख्य टेक्स्ट के लिए नहीं। चमकीले हरे रंग चिह्नों और रंग भरने के लिए हैं।
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc और vit के लोगो, रंग और शब्द, साथ ही solstone के ब्रांड पेज का लिंक। मुफ़्त इस्तेमाल करें। खाते या अनुमति के लिए ईमेल की ज़रूरत नहीं है। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc और vit के लोगो, रंग और शब्द। कोई खाता, ट्रैकिंग या तीसरे पक्ष को अनुरोध नहीं। डेवलपर टूल खोलकर देख लें।
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = न्यूनत�
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = न्यूनतम 32 px। चारों ओर दिखाए गए आकार का कम से कम 8% खाली रखें।
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -258,7 +262,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = टैगलाइन
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = सफ़ेद पृष्ठभूमि पर टेक्स्ट के लिए गहरा vit हरा ({ $hex1 }) इस्तेमाल करें। चमकीले हरे रंग चिह्नों और रंग भरने के लिए हैं। इन्हें मुख्य टेक्स्ट के लिए इस्तेमाल न करें।
 
 solpbc.site.brands.thatswholestanceitssamestance = हमारे उत्पाद की तरह इस ब्रांड पेज का भी यही उसूल है। डेवलपर टूल खोलें और देखें कि वहाँ क्या मिलता है। कोई खाता, ट्रैकिंग, कुकी, ऐनालिटिक्स या तीसरे पक्ष की कोई चीज़ नहीं। हम भरोसा मापने के बजाय उसे कमाना चाहते हैं।
 
@@ -298,6 +301,7 @@ solpbc.site.brands.vitgreendeep = गहरा vit हरा
 
 solpbc.site.brands.vitgreenlight = हल्का vit हरा
 
+solpbc.site.brands.vitgreentext = टेक्स्ट वाला vit हरा
 solpbc.site.brands.viticononlybadge = vit का सिर्फ़ आइकन वाला बैज
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit से solstone सभी के लिए बेहतर होता है। यह सॉफ़्टवेयर क्षमताएँ ऐसे सोशल नेटवर्क पर साझा करने का खुला प्रोटोकॉल है जहाँ साख और स्रोत का विवरण मायने रखते हैं।

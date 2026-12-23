@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = ไล่สี
 
 solpbc.site.brands.hex = hex
 
-solpbc.site.brands.highcontrasttextwhite = คอนทราสต์สูง / ข้อความบนพื้นขาว
+solpbc.site.brands.highcontrasttextwhite = คำโปรยบนสติกเกอร์พื้นขาวและจุดเน้นที่ไม่ใช่ข้อความ (ไม่ใช้กับข้อความเนื้อหา)
 
 solpbc.site.brands.iconbadge = แบดจ์ไอคอน
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = เข้าร่วมบาซาร์
 
 solpbc.site.brands.lightergreendarkbackgrounds = สีเขียวที่สว่างกว่า สำหรับพื้นหลังสีเข้ม
 
+solpbc.site.brands.linksbodytextwhite = ลิงก์และข้อความเนื้อหาบนพื้นขาว
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = ใช้ "สีเขียว vit สำหรับข้อความ" ({ $hex1 }, 5.48:1, AA) กับลิงก์และข้อความเนื้อหาบนพื้นขาว "สีเขียวเข้ม vit" ({ $hex2 }) ใช้กับคำโปรยบนสติกเกอร์และจุดเน้นที่ไม่ใช่ข้อความ ไม่ใช้กับข้อความเนื้อหา สีเขียวที่สว่างกว่าใช้กับเครื่องหมายและพื้นที่ลงสี
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = โลโก้ สี และถ้อยคำของ sol pbc และ vit พร้อมลิงก์ไปหน้าแบรนด์ของ solstone ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่น
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = โลโก้ สี และถ้อยคำของ sol pbc และ vit ไม่มีบัญชี ไม่มีการติดตาม และไม่มีคำขอไปยังบุคคลที่สาม เปิดเครื่องมือสำหรับนักพัฒนาเพื่อตรวจสอบได้
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = ขั้นต่�
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = ขั้นต่ำ 32 px เว้นทุกด้านอย่างน้อย 8% ของขนาดที่แสดง
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -258,7 +262,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = คำโปรย
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = ใช้สีเขียวเข้ม vit ({ $hex1 }) กับข้อความบนพื้นขาว สีเขียวที่สว่างกว่าใช้กับเครื่องหมายและพื้นที่ลงสี ไม่ใช้กับข้อความเนื้อหา
 
 solpbc.site.brands.thatswholestanceitssamestance = นี่คือหลักเดียวกับที่เราใช้กับผลิตภัณฑ์ เปิดเครื่องมือสำหรับนักพัฒนาบนหน้าแบรนด์นี้แล้วจะไม่พบอะไร ไม่มีบัญชี ไม่มีการติดตาม ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีอะไรจากบุคคลที่สาม เราขอสร้างความไว้วางใจแทนการวัดผล
 
@@ -298,6 +301,7 @@ solpbc.site.brands.vitgreendeep = สีเขียวเข้ม vit
 
 solpbc.site.brands.vitgreenlight = สีเขียวอ่อน vit
 
+solpbc.site.brands.vitgreentext = สีเขียว vit สำหรับข้อความ
 solpbc.site.brands.viticononlybadge = แบดจ์ vit แบบไอคอนอย่างเดียว
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit ช่วยให้ solstone ดีขึ้นสำหรับทุกคน เป็นโปรโตคอลเปิดสำหรับแชร์ความสามารถของซอฟต์แวร์ผ่านเครือข่ายสังคมที่ให้ความสำคัญกับชื่อเสียงและที่มา

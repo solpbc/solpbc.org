@@ -939,7 +939,7 @@ async function main() {
   const brandStates = await runBrandStateCheck(barePages.get('public/brands/brand.js') ?? '', pseudo, failures);
 
   // Enforce coverage floors so a skipped or truncated run cannot exit 0.
-  assert.equal(catalogStats.checkedVariants, 244, 'Expected 244 catalog variants');
+  assert.equal(catalogStats.checkedVariants, 248, 'Expected 248 catalog variants');
   assert.ok(catalogStats.checkedLiterals >= 29, `Expected >=29 StringLiterals, got ${catalogStats.checkedLiterals}`);
   assert.ok(catalogStats.checkedSyntheticArgs >= 2, `Expected >=2 synthetic args, got ${catalogStats.checkedSyntheticArgs}`);
   assert.equal(passStats.bare.routes, 5, 'Expected 5 bare routes');

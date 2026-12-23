@@ -1,0 +1,28 @@
+{
+  "description": "for links and body text on white, use vit green text (#047857, 5.48:1, AA). vit green deep (#059669) is for the sticker tagline and non-text accents, not body text; the brighter greens are for marks and fills.",
+  "context": "protected bytes (hex, formula, domain, url, or the vit mark). not a defect. not rewritten. found as li. 5.48:1 is a contrast ratio, AA the WCAG level it passes.",
+  "surfaces": [
+    "solpbc.org"
+  ],
+  "bundles": [
+    "solpbc-org"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 209,
+  "source_revision": "5c58ce3815be5ffe371af5b37d62255d6d8ec818f6c265a5633afa72d0d304b4",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "hex1",
+      "kind": "mark-word",
+      "value": "#047857"
+    },
+    {
+      "name": "hex2",
+      "kind": "mark-word",
+      "value": "#059669"
+    }
+  ]
+}

@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = အရောင်ပြေး
 
 solpbc.site.brands.hex = hex
 
-solpbc.site.brands.highcontrasttextwhite = အရောင်ကွာခြားမှုမြင့် / အဖြူပေါ်ရှိ စာသား
+solpbc.site.brands.highcontrasttextwhite = စတစ်ကာ၏ အဖြူပေါ်ရှိ အမှတ်တံဆိပ်ဆောင်ပုဒ်၊ စာသားမဟုတ်သော အလှဆင်အပိုင်းများအတွက် (ကိုယ်ထည်စာသားအတွက် မဟုတ်)
 
 solpbc.site.brands.iconbadge = အိုင်ကွန်တံဆိပ်
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = ဈေးဝိုင်းထဲ ဝင်ပ�
 
 solpbc.site.brands.lightergreendarkbackgrounds = ပိုဖျော့သော အစိမ်း၊ နောက်ခံအမှောင်အတွက်
 
+solpbc.site.brands.linksbodytextwhite = အဖြူပေါ်ရှိ လင့်ခ်များနှင့် ကိုယ်ထည်စာသား
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = အဖြူပေါ်ရှိ လင့်ခ်များနှင့် ကိုယ်ထည်စာသားအတွက် စာသားသုံး vit အစိမ်း ({ $hex1 }, 5.48:1, AA) ကို သုံးပါ။ vit အစိမ်းရင့် ({ $hex2 }) သည် စတစ်ကာ၏ အမှတ်တံဆိပ်ဆောင်ပုဒ်နှင့် စာသားမဟုတ်သော အလှဆင်အပိုင်းများအတွက်ဖြစ်ပြီး ကိုယ်ထည်စာသားအတွက် မဟုတ်ပါ။ ပိုတောက်သော အစိမ်းများသည် အမှတ်အသားများနှင့် အရောင်ဖြည့်သည့် နေရာများအတွက် ဖြစ်သည်။
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc နှင့် vit တို့၏ လိုဂို၊ အရောင်နှင့် စာသားများ၊ solstone အမှတ်တံဆိပ်စာမျက်နှာသို့ လင့်ခ်။ အခမဲ့သုံးနိုင်သည်။ အကောင့်ဖွင့်ရန်၊ အီးမေးလ်ဖြင့် ခွင့်တောင်းရန် မလိုပါ။ ဤစာမျက်နှာသည် အခြားသူ၏ ဆာဗာမှ မည်သည့်အရာမျှ မရယူပါ။
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc နှင့် vit တို့၏ လိုဂို၊ အရောင်နှင့် စာသားများ။ အကောင့်ဖွင့်ရန် မလိုပါ။ ခြေရာမခံပါ။ ပြင်ပအဖွဲ့အစည်းထံ တောင်းဆိုချက်မပို့ပါ။ ဆော့ဖ်ဝဲရေးသူသုံး ကိရိယာများကို ဖွင့်ပြီး စစ်ကြည့်ပါ။
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = အနည်းဆ�
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = အနည်းဆုံး 32 px။ ဘက်တိုင်းတွင် ဖော်ပြထားသည့် အရွယ်၏ 8% အနည်းဆုံး ချန်ပါ။
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -258,7 +262,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = အမှတ်တံဆိပ်ဆောင်ပုဒ်
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = အဖြူပေါ်ရှိ စာသားအတွက် vit အစိမ်းရင့် ({ $hex1 }) ကို သုံးပါ။ ပိုတောက်သော အစိမ်းများသည် အမှတ်အသားနှင့် အရောင်ဖြည့်ရန်ဖြစ်ပြီး စာကိုယ်အတွက် မသုံးပါနှင့်။
 
 solpbc.site.brands.thatswholestanceitssamestance = ဤသည်မှာ ရပ်တည်ချက် အပြည့်အစုံ ဖြစ်ပြီး ထုတ်ကုန်၏ ရပ်တည်ချက်နှင့် တူညီသည်။ ဘရောက်ဇာ၏ ဆော့ဖ်ဝဲရေးသူသုံး ကိရိယာများကို ဖွင့်ကြည့်လျှင် မည်သည့်အရာမျှ မတွေ့ရသည့် အမှတ်တံဆိပ်စာမျက်နှာ ဖြစ်သည်။ အကောင့်၊ ခြေရာခံမှု၊ ကွတ်ကီး၊ အသုံးပြုမှုစာရင်းအင်းနှင့် ပြင်ပအဖွဲ့အစည်းမှ မည်သည့်အရာမျှ မရှိပါ။ ယုံကြည်မှုကို တိုင်းတာနေမည့်အစား ရယူလိုပါသည်။
 
@@ -298,6 +301,7 @@ solpbc.site.brands.vitgreendeep = vit အစိမ်းရင့်
 
 solpbc.site.brands.vitgreenlight = vit အစိမ်းဖျော့
 
+solpbc.site.brands.vitgreentext = စာသားသုံး vit အစိမ်း
 solpbc.site.brands.viticononlybadge = vit အိုင်ကွန်သက်သက် တံဆိပ်
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit သည် လူတိုင်းအတွက် solstone ပိုကောင်းလာစေသည်။ ဂုဏ်သတင်းနှင့် မူလရင်းမြစ်ကို အလေးထားသည့် လူမှုကွန်ရက်ပေါ်တွင် ဆော့ဖ်ဝဲ လုပ်ဆောင်နိုင်စွမ်းများ မျှဝေရန် ဖွင့်ပေးထားသည့် ပရိုတိုကောဖြစ်သည်။

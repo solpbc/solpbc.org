@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = 渐变
 
 solpbc.site.brands.hex = 十六进制
 
-solpbc.site.brands.highcontrasttextwhite = 高对比度 / 白底文字
+solpbc.site.brands.highcontrasttextwhite = 白底贴纸上的标语，非文字点缀（不用于正文）
 
 solpbc.site.brands.iconbadge = 图标徽章
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = 加入集市
 
 solpbc.site.brands.lightergreendarkbackgrounds = 较浅的绿，用于深色背景
 
+solpbc.site.brands.linksbodytextwhite = 白底上的链接和正文
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = 白底上的链接和正文，用 vit 文字绿（{ $hex1 }，5.48:1，AA）。vit 深绿（{ $hex2 }）用于贴纸标语和非文字点缀，不用于正文。更亮的绿用于标志和填充。
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = sol pbc 和 vit 的标志、颜色和文字，以及 solstone 品牌页的链接。可自由使用，无需账户，也无需许可邮件。这个页面不从任何其他人的服务器加载任何东西。
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = sol pbc 和 vit 的标志、颜色和文字。无需账户，页面不会跟踪你，也不会发出第三方请求。打开开发者工具检查。
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = 最小 16 px（仅�
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = 最小 32 px。安全空间：四周至少为显示尺寸的 8%。
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -258,7 +262,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = 标语
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = 白底上的文字，用 vit 深绿（{ $hex1 }）。更亮的绿用于标志和填充，不用于正文。
 
 solpbc.site.brands.thatswholestanceitssamestance = 这就是我们的立场，也和产品一贯的做法一样：打开开发者工具，这个品牌页里找不到这些东西。无需账户，无跟踪，无 cookie，无访问统计，也不接入任何第三方。信任要靠行动赢得，我们不靠统计来衡量它。
 
@@ -298,6 +301,7 @@ solpbc.site.brands.vitgreendeep = vit 深绿
 
 solpbc.site.brands.vitgreenlight = vit 浅绿
 
+solpbc.site.brands.vitgreentext = vit 文字绿
 solpbc.site.brands.viticononlybadge = vit 仅图标徽章
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit 是一个开放协议，让人们在重视信誉和出处的社交网络上分享软件能力，让 solstone 因此对每个人都更好用。

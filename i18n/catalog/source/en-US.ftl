@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = gradient
 
 solpbc.site.brands.hex = hex
 
-solpbc.site.brands.highcontrasttextwhite = high-contrast / text on white
+solpbc.site.brands.highcontrasttextwhite = sticker tagline on white, non-text accents (not body text)
 
 solpbc.site.brands.iconbadge = icon badge
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = join the bazaar
 
 solpbc.site.brands.lightergreendarkbackgrounds = the lighter green — for dark backgrounds
 
+solpbc.site.brands.linksbodytextwhite = links and body text on white
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = for links and body text on white, use vit green text ({ $hex1 }, 5.48:1, AA). vit green deep ({ $hex2 }) is for the sticker tagline and non-text accents, not body text; the brighter greens are for marks and fills.
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = logos, colors, and words for sol pbc and vit, and a link to solstone's brand page. free to use, no account or permission email. this page loads nothing from anyone else's server.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = logos, colors, and words for sol pbc and vit. no account, no tracking, no third-party requests. open developer tools and check.
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = minimum 16 px (mark
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = minimum 32 px. clearspace: at least 8% of the displayed size on all sides.
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -253,7 +257,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = tagline
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = for text on white, use vit green deep ({ $hex1 }) — the brighter greens are for marks and fills, not body text.
 
 solpbc.site.brands.thatswholestanceitssamestance = that's the whole stance, and it's the same stance as the product: a brand page you can open developer tools on and find nothing. no account, no tracking, no cookies, no analytics, no third-party anything. we'd rather earn it than measure it.
 
@@ -293,6 +296,7 @@ solpbc.site.brands.vitgreendeep = vit green deep
 
 solpbc.site.brands.vitgreenlight = vit green light
 
+solpbc.site.brands.vitgreentext = vit green text
 solpbc.site.brands.viticononlybadge = vit icon-only badge
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit is how solstone gets better for everyone — the open protocol for sharing software capabilities over a social network where reputation and provenance matter.

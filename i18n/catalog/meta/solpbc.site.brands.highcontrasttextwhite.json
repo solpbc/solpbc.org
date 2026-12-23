@@ -1,6 +1,6 @@
 {
-  "description": "high-contrast / text on white",
-  "context": "found as td.",
+  "description": "sticker tagline on white, non-text accents (not body text)",
+  "context": "found as td. the use of vit green deep (#059669).",
   "surfaces": [
     "solpbc.org"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 29,
-  "source_revision": "7024bb87c9f27c0c50c99ff19c754beb276135ba5eb609fb7d8572cdbffe6345",
+  "max_length": 58,
+  "source_revision": "fe5c49692bd6ea25d6177657d0a467d80db6b4556fdd52c1964ce68c9e6e5618",
   "risk": "routine",
   "auto_merge": true
 }

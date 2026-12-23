@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = Verlauf
 
 solpbc.site.brands.hex = Hex
 
-solpbc.site.brands.highcontrasttextwhite = hoher Kontrast / Text auf Weiß
+solpbc.site.brands.highcontrasttextwhite = Aufkleber-Slogan auf Weiß, Akzente ohne Text (nicht für Fließtext)
 
 solpbc.site.brands.iconbadge = Symbol-Badge
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = tritt dem Basar bei
 
 solpbc.site.brands.lightergreendarkbackgrounds = das hellere Grün — für dunkle Hintergründe
 
+solpbc.site.brands.linksbodytextwhite = Links und Fließtext auf Weiß
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = für Links und Fließtext auf Weiß nutz vit-Grün Text ({ $hex1 }, 5,48:1, AA). vit-Grün tief ({ $hex2 }) ist für den Aufkleber-Slogan und Akzente ohne Text, nicht für Fließtext. die leuchtenderen Grüns sind für Signets und Füllungen.
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = Logos, Farben und Wörter von sol pbc und vit und ein Link zur Markenseite von solstone. frei nutzbar, ohne Anmeldung oder Erlaubnis per E-Mail. diese Seite lädt nichts von fremden Servern.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = Logos, Farben und Wörter von sol pbc und vit. keine Anmeldung, kein Tracking, keine Anfragen an Dritte. öffne die Entwicklerwerkzeuge und prüfe nach.
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = Minimum 16 px (nur 
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = Minimum 32 px. Freiraum: mindestens 8 % der angezeigten Größe auf allen Seiten.
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -258,7 +262,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = Slogan
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = für Text auf Weiß nutz vit-Grün tief ({ $hex1 }) — die leuchtenderen Grüns sind für Signets und Füllungen, nicht für Fließtext.
 
 solpbc.site.brands.thatswholestanceitssamestance = dieselbe Haltung gilt für das Produkt und für diese Markenseite. öffne die Entwicklerwerkzeuge und du wirst nichts davon finden. keine Anmeldung, kein Tracking, keine Cookies, keine Analytik, nichts von Dritten. Vertrauen verdienen wir uns lieber, als es zu messen.
 
@@ -298,6 +301,7 @@ solpbc.site.brands.vitgreendeep = vit-Grün tief
 
 solpbc.site.brands.vitgreenlight = vit-Grün hell
 
+solpbc.site.brands.vitgreentext = vit-Grün Text
 solpbc.site.brands.viticononlybadge = vit-Badge nur mit Symbol
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = mit vit wird solstone für alle besser — das offene Protokoll zum Teilen von Software-Fähigkeiten über ein soziales Netzwerk, in dem Reputation und Provenienz wichtig sind.

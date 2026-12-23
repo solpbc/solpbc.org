@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = degradê
 
 solpbc.site.brands.hex = hexadecimal
 
-solpbc.site.brands.highcontrasttextwhite = alto contraste / texto em fundo branco
+solpbc.site.brands.highcontrasttextwhite = slogan do adesivo em fundo branco, acentos não textuais (não para o corpo do texto)
 
 solpbc.site.brands.iconbadge = badge de ícone
 
@@ -134,6 +134,8 @@ solpbc.site.brands.joinbazaar = entre no bazar
 
 solpbc.site.brands.lightergreendarkbackgrounds = o verde mais claro — para fundos escuros
 
+solpbc.site.brands.linksbodytextwhite = links e corpo do texto em fundo branco
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = para links e corpo do texto em fundo branco, use o verde vit para texto ({ $hex1 }, 5,48:1, AA). o verde vit profundo ({ $hex2 }) é para o slogan do adesivo e acentos não textuais, não para o corpo do texto; os verdes mais vivos são para marcas e preenchimentos.
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = logotipos, cores e palavras para sol pbc e vit, e um link para a página de marca do solstone. pode usar, sem conta e sem e-mail pedindo permissão. esta página não carrega nada do servidor de mais ninguém.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = logotipos, cores e palavras para sol pbc e vit. sem conta, sem rastreamento, sem solicitações a terceiros. abra as ferramentas de desenvolvedor e confira.
@@ -152,6 +154,7 @@ solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = mínimo de 16 px (s
 
 solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = mínimo de 32 px. área de respiro: pelo menos 8% do tamanho exibido em todos os lados.
 
+solpbc.site.brands.n047857 = { $tok }
 solpbc.site.brands.n059669 = { $tok }
 
 solpbc.site.brands.n06d6a0 = { $tok }
@@ -164,6 +167,7 @@ solpbc.site.brands.n333333 = { $tok }
 
 solpbc.site.brands.n34d399 = { $tok }
 
+solpbc.site.brands.n412087 = { $tok }
 solpbc.site.brands.n5150105 = { $tok }
 
 solpbc.site.brands.n515151 = { $tok }
@@ -258,7 +262,6 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = slogan
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = para texto em fundo branco, use o verde vit profundo ({ $hex1 }) — os verdes mais claros são para marcas e preenchimentos, não para o corpo do texto.
 
 solpbc.site.brands.thatswholestanceitssamestance = essa é a postura inteira, e é a mesma postura do produto: uma página de marca em que você pode abrir as ferramentas do desenvolvedor e não encontrar nada. sem conta, sem rastreamento, sem cookies, sem estatísticas de visita, sem nada de terceiros. preferimos merecer isso a medir.
 
@@ -298,6 +301,7 @@ solpbc.site.brands.vitgreendeep = verde vit profundo
 
 solpbc.site.brands.vitgreenlight = verde vit claro
 
+solpbc.site.brands.vitgreentext = verde vit para texto
 solpbc.site.brands.viticononlybadge = badge só com o ícone do vit
 
 solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit é como o solstone fica melhor para todo mundo — o protocolo aberto para compartilhar capacidades de software numa rede social em que reputação e proveniência importam.

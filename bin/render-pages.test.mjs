@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildPages, inlineHTML, escapeHTML, cssString } from './render-pages.mjs';
+import { badgeGeometry, buildPages, inlineHTML, escapeHTML, cssString } from './render-pages.mjs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { render } from '../i18n/generated/esm/solpbc-org/api.mjs';
@@ -141,4 +141,15 @@ test('multi-locale build emits canonical, hreflang, picker, and scoped link rewr
 
   // Worker template embeds exact ordered PACKAGED_LOCALES
   assert.ok(bareEn.get('worker.js').includes('["en-US","de","es-419","fr","hi","it","my","te","th","zh-Hans"]'));
+});
+
+test('a readme badge keeps its English artwork and widens for a longer translated word', () => {
+  const words = { 'solpbc.site.brands.opensource': 'open source', 'solpbc.site.brands.social': 'social' };
+  const longer = { ...words, 'solpbc.site.brands.opensource': 'código abierto' };
+  const english = badgeGeometry('social', (id) => words[id]);
+  assert.deepEqual(english, { left: 88, right: 68, total: 156, seam: 87.5, leftText: 44, rightText: 121, shown: 188 });
+  const spanish = badgeGeometry('social', (id, source) => (source ? words : longer)[id]);
+  assert.ok(spanish.left > english.left);
+  assert.equal(spanish.total, spanish.left + spanish.right);
+  assert.equal(spanish.right, english.right);
 });

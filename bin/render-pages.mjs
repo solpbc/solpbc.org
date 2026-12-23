@@ -364,6 +364,54 @@ function buildHreflangTags(packaged, canonicalPath, indent) {
   return tags.join('\n');
 }
 
+// A readme badge is two fixed panels in the template's English artwork. A translated word
+// gets a panel that is wider or narrower by the difference in estimated text width, so the
+// English artwork (and the downloads that match it) never changes. Units are Verdana's at
+// 11px; the panels' own padding absorbs the difference between readers' fonts.
+const BADGES = {
+  vit: { words: [null, 'solpbc.site.brands.enabled'], panels: [38, 70], shown: 160 },
+  social: { words: ['solpbc.site.brands.opensource', 'solpbc.site.brands.social'], panels: [88, 68], shown: 188 },
+};
+const SCRIPT_UNITS = [
+  [/\p{Script=Han}/u, 11],
+  [/\p{Script=Myanmar}/u, 8.6],
+  [/\p{Script=Telugu}/u, 8.6],
+  [/\p{Script=Devanagari}/u, 6],
+  [/\p{Script=Thai}/u, 5.8],
+  [/[ijl]/, 3.1],
+  [/[frt\s]/, 4.4],
+  [/[cksvxyz]/, 5.8],
+  [/[mw]/, 10.4],
+];
+
+export function badgeTextWidth(text) {
+  let width = 0;
+  for (const ch of text.normalize('NFD')) {
+    if (/\p{Mn}/u.test(ch)) continue;
+    width += SCRIPT_UNITS.find(([re]) => re.test(ch))?.[1] ?? 6.8;
+  }
+  return width;
+}
+
+export function badgeGeometry(name, textFor) {
+  const badge = BADGES[name];
+  if (!badge) throw new Error(`Unknown badge ${name}`);
+  const [left, right] = badge.panels.map((panel, i) => {
+    const id = badge.words[i];
+    if (!id) return panel;
+    return Math.round(panel + badgeTextWidth(textFor(id, false)) - badgeTextWidth(textFor(id, true)));
+  });
+  const total = left + right;
+  const english = badge.panels[0] + badge.panels[1];
+  return {
+    left, right, total,
+    seam: left - 0.5,
+    leftText: left / 2,
+    rightText: left + right / 2 - 1,
+    shown: Math.round((badge.shown * total) / english),
+  };
+}
+
 export function buildPages(root, render, locale = SOURCE_LOCALE, options = {}) {
   const base = join(root, 'i18n/templates');
   const inline = JSON.parse(readFileSync(join(base, 'inline.json'), 'utf8'));
@@ -385,6 +433,12 @@ export function buildPages(root, render, locale = SOURCE_LOCALE, options = {}) {
           JSON.stringify(packaged)
         );
       }
+      source = source.replace(/%%badge:(\w+)\.(\w+)%%/g, (_, badge, key) => {
+        const value = badgeGeometry(badge, (id, english) =>
+          render(english ? SOURCE_LOCALE : locale, id, [], { useIsolating: false }))[key];
+        if (value === undefined) throw new Error(`${name}: unknown badge value ${badge}.${key}`);
+        return String(value);
+      });
       source = source.replace(/%%([^%]+)%%/g, (_, token) => {
         const match = /^(html|rich|attr|js|css):(solpbc\.[a-zA-Z0-9.]+)(?: (\{.*\}))?$/.exec(token);
         if (!match) throw new Error(`${name}: invalid token ${token}`);

@@ -1,0 +1,16 @@
+{
+  "description": "vit green text",
+  "context": "found as b, td. the name of a color, a sibling of vit green deep: the vit green to use for text.",
+  "surfaces": [
+    "solpbc.org"
+  ],
+  "bundles": [
+    "solpbc-org"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 14,
+  "source_revision": "70534dd28b09e4ae1fffef8857032de607af9f1e7325974ff409d0d24abf7a03",
+  "risk": "routine",
+  "auto_merge": true
+}
