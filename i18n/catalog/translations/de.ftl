@@ -20,7 +20,7 @@ solpbc.site.brands.brandsolpbc = Marke — sol pbc
 
 solpbc.site.brands.callaction = Handlungsaufruf
 
-solpbc.site.brands.clearspace8 = Freiraum 8%
+solpbc.site.brands.clearspace8 = Freiraum 8 %
 
 solpbc.site.brands.clearspacedotwidth = Freiraum = Punktbreite
 
@@ -150,7 +150,7 @@ solpbc.site.brands.markisvreadsasoneword = das Signet IST das v — liest sich a
 
 solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = Minimum 16 px (nur das Signet). Freiraum: mindestens die Breite des Punkts auf allen Seiten.
 
-solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = Minimum 32 px. Freiraum: mindestens 8% der angezeigten Größe auf allen Seiten.
+solpbc.site.brands.minimum32pxclearspaceleast8displayedsize = Minimum 32 px. Freiraum: mindestens 8 % der angezeigten Größe auf allen Seiten.
 
 solpbc.site.brands.n059669 = { $tok }
 
