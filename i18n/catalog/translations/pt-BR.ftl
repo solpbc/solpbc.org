@@ -260,7 +260,7 @@ solpbc.site.brands.tagline = slogan
 
 solpbc.site.brands.textwhiteusevitgreendeep059669brighter = para texto em fundo branco, use o verde vit profundo ({ $hex1 }) — os verdes mais claros são para marcas e preenchimentos, não para o corpo do texto.
 
-solpbc.site.brands.thatswholestanceitssamestance = é essa a postura inteira, e é a mesma postura do produto: uma página de marca em que você pode abrir as ferramentas de desenvolvedor e não encontrar nada. sem conta, sem rastreamento, sem cookies, sem estatísticas de visita, sem nada de terceiros. preferimos merecer isso a medir.
+solpbc.site.brands.thatswholestanceitssamestance = essa é a postura inteira, e é a mesma postura do produto: uma página de marca em que você pode abrir as ferramentas do desenvolvedor e não encontrar nada. sem conta, sem rastreamento, sem cookies, sem estatísticas de visita, sem nada de terceiros. preferimos merecer isso a medir.
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = o wordmark da empresa compartilha os feixes, o anel e a paleta do solstone (dourado [1]#FFCC33[/1], laranja [2]#E8913A[/2]), com uma diferença: o anel é mais largo, para caber o glifo de três letras. a paleta completa está na [3]página de marca do solstone[/3].
 
@@ -268,7 +268,7 @@ solpbc.site.brands.theseassetsarefreeusepresswritingabout = estes elementos grá
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = a marca do solstone, as composições da marca, o ícone do app, as cores e os arquivos para baixar estão no próprio site do solstone: [1]solstone.app/brand[/1]. a história do desenho da marca também está lá: [2]solstone.app/brand/logo[/2].
 
-solpbc.site.brands.thispageloadsnothinganyoneelsesserver = esta página não carrega nada do servidor de mais ninguém: sem fontes de terceiros, sem estatísticas de visita, sem rastreamento, sem cookies. abra as ferramentas de desenvolvedor e confira. é esse o ponto.
+solpbc.site.brands.thispageloadsnothinganyoneelsesserver = esta página não carrega nada do servidor de mais ninguém: sem fontes de terceiros, sem estatísticas de visita, sem rastreamento, sem cookies. abra as ferramentas do desenvolvedor e verifique. é esse o ponto.
 
 solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = duas fontes tipográficas: [1]comfortaa[/1] para destaque, [2]inter[/2] para texto. as duas são open source e auto-hospedadas — esta página as serve a partir de { $dom1 }, e não de uma CDN de fontes. sem complexidade de licença, sem solicitações a terceiros, nada entra em contato com o fabricante quando você carrega a página.
 
