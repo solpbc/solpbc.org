@@ -1,4 +1,4 @@
-solpbc.site.brands.badgelabelsbodytext = label badge, isi teks
+solpbc.site.brands.badgelabelsbodytext = label badge, teks isi
 
 solpbc.site.brands.badgesocialopensource = badge-social-open-source
 
@@ -92,9 +92,9 @@ solpbc.site.brands.dontshadowed = jangan: diberi bayangan
 
 solpbc.site.brands.dontstretched = jangan: diregangkan
 
-solpbc.site.brands.dontuseourmarksornamesimply = jangan gunakan logo atau nama kami untuk menyiratkan bahwa sol pbc membuat, mendukung, atau berafiliasi dengan sesuatu yang tidak kami buat atau bukan bagian dari kami
+solpbc.site.brands.dontuseourmarksornamesimply = jangan gunakan logo atau nama kami untuk menyiratkan bahwa sol pbc membuat, mendukung, atau berafiliasi dengan sesuatu yang tidak kami buat atau tidak melibatkan kami
 
-solpbc.site.brands.dontusethemasyourownproduct = jangan gunakan sebagai produk, aplikasi, atau identitas sosial Anda sendiri, atau dengan cara apa pun yang akan dibaca orang sebagai "ini adalah sol pbc"
+solpbc.site.brands.dontusethemasyourownproduct = jangan gunakan logo atau nama itu sebagai produk, aplikasi, atau identitas sosial Anda sendiri, atau dengan cara apa pun yang secara wajar akan dibaca orang sebagai "ini adalah sol pbc"
 
 solpbc.site.brands.download = unduh
 
@@ -114,7 +114,7 @@ solpbc.site.brands.extro = extro
 
 solpbc.site.brands.extroissolpbcsaicofounder = extro adalah agen AI yang membantu jer menjalankan sol pbc sehari-hari, mencakup strategi, hukum, keuangan, dan operasional. extro bukan produk maupun chatbot.
 
-solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = beberapa hal, untuk melindungi orang-orang yang mempercayai nama-nama ini:
+solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = beberapa hal, untuk melindungi orang-orang yang memercayai nama-nama ini:
 
 solpbc.site.brands.ffffff = { $tok }
 
@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = gradien
 
 solpbc.site.brands.hex = hex
 
-solpbc.site.brands.highcontrasttextwhite = tagline stiker di latar putih, aksen non-teks (bukan isi teks)
+solpbc.site.brands.highcontrasttextwhite = tagline stiker di latar putih, aksen non-teks (bukan teks isi)
 
 solpbc.site.brands.iconbadge = badge ikon
 
@@ -134,9 +134,9 @@ solpbc.site.brands.joinbazaar = bergabunglah ke bazar
 
 solpbc.site.brands.lightergreendarkbackgrounds = hijau yang lebih terang — untuk latar belakang gelap
 
-solpbc.site.brands.linksbodytextwhite = tautan dan isi teks di latar putih
+solpbc.site.brands.linksbodytextwhite = tautan dan teks isi di latar putih
 
-solpbc.site.brands.linksbodytextwhiteusevitgreentext = untuk tautan dan isi teks di latar putih, gunakan vit green text ({ $hex1 }, 5,48:1, AA). vit green deep ({ $hex2 }) adalah untuk tagline stiker dan aksen non-teks, bukan isi teks; warna hijau yang lebih terang digunakan untuk logo dan isian.
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = untuk tautan dan teks isi di latar putih, gunakan vit green text ({ $hex1 }, 5,48:1, AA). vit green deep ({ $hex2 }) untuk tagline stiker dan aksen non-teks, bukan teks isi; warna hijau yang lebih terang digunakan untuk logo dan isian.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = logo, warna, dan kata-kata untuk sol pbc dan vit, serta tautan ke halaman merek solstone. gratis digunakan, tanpa akun atau email izin. halaman ini tidak memuat apa pun dari server pihak lain.
 
@@ -148,7 +148,7 @@ solpbc.site.brands.logoswordmarks = logo dan wordmark
 
 solpbc.site.brands.markfullcolorlight = logo, warna penuh — di latar terang
 
-solpbc.site.brands.markissunringnamesetinsideit = logo ini berbentuk cincin matahari dengan nama di dalamnya. cincin ini sengaja terbuka — dapat bernapas di latar belakang apa pun alih-alih berada di dalam kotak. warna oranye memiliki dua nilai, bukan satu: kami menurunkan ke oranye lebih gelap di tempat warna terang tidak lolos kontras aksesibilitas, termasuk di latar belakang kami yang paling umum. aturan itu tidak bersifat opsional. nilai mereknya adalah kepercayaan, dan kepercayaan runtuh begitu permukaan merek itu sendiri gagal melayani orang yang mencoba membacanya.
+solpbc.site.brands.markissunringnamesetinsideit = logo ini berbentuk cincin matahari dengan nama di dalamnya. cincin ini sengaja terbuka — dapat bernapas di latar belakang apa pun alih-alih berada di dalam kotak. warna oranye memiliki dua nilai, bukan satu: kami beralih ke oranye yang lebih gelap di tempat warna terang tidak lolos kontras aksesibilitas, termasuk di latar belakang kami yang paling umum. aturan itu tidak bersifat opsional. nilai mereknya adalah kepercayaan, dan kepercayaan runtuh begitu tampilan merek itu sendiri gagal melayani orang yang mencoba membacanya.
 
 solpbc.site.brands.markisvreadsasoneword = logo ADALAH huruf v — terbaca sebagai satu kata
 
@@ -292,9 +292,9 @@ solpbc.site.brands.vit16pixels = vit pada 16 piksel
 
 solpbc.site.brands.vitclearspacediagram = diagram ruang bebas vit
 
-solpbc.site.brands.vitenabledbadge = badge vit enabled
+solpbc.site.brands.vitenabledbadge = badge vit aktif
 
-solpbc.site.brands.vitenabledbadgeflat = badge vit enabled, datar
+solpbc.site.brands.vitenabledbadgeflat = badge vit aktif, datar
 
 solpbc.site.brands.vitenabledhttpsvitorgbadgevit = [![vit enabled]({ $url1 })]({ $url2 })
 
@@ -366,7 +366,7 @@ solpbc.site.chrome.bylaws = bylaws
 
 solpbc.site.chrome.contact = kontak
 
-solpbc.site.chrome.english.notice = kebijakan privasi tersedia dalam Bahasa Inggris. jika Anda memiliki pertanyaan, tanyakan di support.solstone.app.
+solpbc.site.chrome.english.notice = kebijakan privasi tersedia dalam bahasa Inggris. jika Anda memiliki pertanyaan, tanyakan di support.solstone.app.
 
 solpbc.site.chrome.language = bahasa
 
@@ -392,7 +392,7 @@ solpbc.site.contact.contactsolpbc = kontak — sol pbc
 
 solpbc.site.contact.gettouch = hubungi kami
 
-solpbc.site.contact.gettouchsolpbcyourmessagegoesjer = hubungi sol pbc. pesan Anda dikirim langsung ke jer.
+solpbc.site.contact.gettouchsolpbcyourmessagegoesjer = hubungi sol pbc. pesan Anda dikirim ke jer.
 
 solpbc.site.contact.lotmessagescameherejustnowpleasewait = terlalu banyak pesan masuk dari sini baru saja. mohon tunggu satu menit, lalu kirim lagi.
 
@@ -415,7 +415,7 @@ solpbc.site.contact.whatsyourmind = apa yang ingin Anda sampaikan? [1]*[/1]
 
 solpbc.site.contact.youremail = email Anda [1]*[/1]
 
-solpbc.site.contact.yourmessagegoesjernoticketingsystemno = pesan Anda dikirim langsung ke jer. tanpa sistem tiket, tanpa balasan otomatis.
+solpbc.site.contact.yourmessagegoesjernoticketingsystemno = pesan Anda dikirim ke jer. tanpa sistem tiket, tanpa balasan otomatis.
 
 solpbc.site.contact.yourmessagehasbeensentsolpbc = pesan Anda telah dikirim ke sol pbc.
 
@@ -431,7 +431,7 @@ solpbc.site.home.duringjersstewardshipasdirectorcompanys = selama pengelolaan je
 
 solpbc.site.home.foundedjeremiemiller = didirikan oleh jeremie miller
 
-solpbc.site.home.foundedsolelyoperatedjeremiemiller = didirikan dan dioperasikan sendiri oleh [1]jeremie miller[/1]
+solpbc.site.home.foundedsolelyoperatedjeremiemiller = didirikan dan dioperasikan seorang diri oleh [1]jeremie miller[/1]
 
 solpbc.site.home.founderstewardship = pengelolaan pendiri
 
@@ -459,7 +459,7 @@ solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — pu
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc tidak akan pernah menjual, melisensikan, menyublisensikan, atau menyewakan data Anda, termasuk data yang dianonimkan, diagregasi, atau dihilangkan identitasnya. titik.
 
-solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] adalah platform jurnal pribadi. aplikasi solstone menerima apa yang Anda bagikan dengannya, termasuk email Anda, dan semuanya masuk ke jurnal Anda, ingatan sumber terbuka yang mengutamakan lokal yang dapat digunakan oleh agen yang Anda pakai. jurnal Anda selalu pribadi, hanya milik Anda.
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] adalah platform jurnal pribadi. aplikasi solstone menerima apa yang Anda bagikan dengannya, termasuk email Anda, dan semuanya masuk ke jurnal Anda, ingatan sumber terbuka yang mengutamakan lokal dan dapat digunakan oleh agen yang Anda pakai. jurnal Anda selalu pribadi, hanya milik Anda.
 
 solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = tujuan manfaat publik khusus perusahaan ini adalah memajukan [1]hak menentukan sendiri urusan digital[/1] dengan menyediakan alat dan layanan [2]sumber terbuka[/2] [3]yang menghormati privasi[/3] yang memungkinkan setiap orang mengumpulkan dan memperoleh wawasan dari [4]data pribadi[/4] mereka secara langsung.
 
