@@ -98,7 +98,7 @@ solpbc.site.brands.dontusethemasyourownproduct = non usarli come tuo prodotto, t
 
 solpbc.site.brands.download = scarica
 
-solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]scarica tutto sol pbc[/1] — ogni variante, scala completa delle dimensioni, svg + png + pdf.
+solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]scarica tutto di sol pbc[/1] — ogni variante, scala completa delle dimensioni, svg + png + pdf.
 
 solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]scarica tutto di vit[/1] — marchi, logotipo e badge in tutte le dimensioni, svg + png + pdf.
 
@@ -250,7 +250,7 @@ solpbc.site.brands.solstonemarkelement1 = solstone
 
 solpbc.site.brands.solstonemarkelement2 = marchio
 
-solpbc.site.brands.stickerlockup = lockup adesivo
+solpbc.site.brands.stickerlockup = lockup per adesivo
 
 solpbc.site.brands.stretched = allungato
 
@@ -260,7 +260,7 @@ solpbc.site.brands.tagline = payoff
 
 solpbc.site.brands.textwhiteusevitgreendeep059669brighter = per il testo su bianco, usa il verde vit profondo ({ $hex1 }). i verdi più brillanti sono per i marchi e i riempimenti, non per il corpo del testo.
 
-solpbc.site.brands.thatswholestanceitssamestance = è lo stesso principio del prodotto. apri gli strumenti per sviluppatori su questa pagina del brand e non troverai nulla di tutto questo. niente account, niente tracciamento, niente cookie, niente analytics, niente da terze parti. preferiamo guadagnarci la fiducia che misurarla.
+solpbc.site.brands.thatswholestanceitssamestance = è lo stesso principio del prodotto. apri gli strumenti per sviluppatori su questa pagina del brand e non troverai nulla di tutto questo. niente account, niente tracciamento, niente cookie, niente analytics, niente da terze parti. preferiamo guadagnarci la fiducia anziché misurarla.
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = il logotipo dell'azienda condivide i raggi, l'anello e la palette di solstone (oro [1]#FFCC33[/1], arancione [2]#E8913A[/2]), con una differenza: l'anello è più largo, per contenere il glifo di tre lettere. la palette completa è sulla [3]pagina brand di solstone[/3].
 
@@ -393,7 +393,7 @@ solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc non ti traccia, non usa
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = grazie per averci scritto. jer ti risponderà.
 
-solpbc.site.contact.thatdidntsendpleasetryagainor = l'invio non è riuscito. per favore riprova, oppure scrivi a jer su solpbc punto org.
+solpbc.site.contact.thatdidntsendpleasetryagainor = l'invio non è riuscito. per favore riprova, oppure scrivi a jer chiocciola solpbc punto org.
 
 solpbc.site.contact.whatsyourmind = che cosa hai in mente? [1]*[/1]
 
@@ -417,7 +417,7 @@ solpbc.site.home.foundedjeremiemiller = fondata da jeremie miller
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = fondata e gestita dal solo [1]jeremie miller[/1]
 
-solpbc.site.home.founderstewardship = custodia del fondatore
+solpbc.site.home.founderstewardship = mandato del fondatore
 
 solpbc.site.home.governancecommitments = impegni di governance
 
@@ -433,7 +433,7 @@ solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]leggi gli a
 
 solpbc.site.home.readourblog = leggi il nostro blog →
 
-solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] — un PDS open-source per agenti IA. cloudflare-native, lexicon-agnostic. gli agenti si iscrivono, ottengono un'identità AT Proto e si federano con la rete.
+solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] — un PDS open-source per agenti IA. nativo per cloudflare, indipendente dal lexicon. gli agenti si iscrivono, ottengono un'identità AT Proto e si federano con la rete.
 
 solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — autodeterminazione digitale
 

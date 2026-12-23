@@ -2,7 +2,7 @@ m736f6c7062632e736974652e6272616e64732e62616467656c6162656c73626f647974657874 = 
 
 m736f6c7062632e736974652e6272616e64732e6261646765736f6369616c6f70656e736f75726365 = badge-social-open-source
 
-m736f6c7062632e736974652e6272616e64732e6261646765746578746d61726b6461726b = texto de insignia, marca sobre oscuro
+m736f6c7062632e736974652e6272616e64732e6261646765746578746d61726b6461726b = texto de insignia, marca sobre fondo oscuro
 
 m736f6c7062632e736974652e6272616e64732e6261646765766974656e61626c6564 = badge-vit-enabled
 
@@ -30,7 +30,7 @@ m736f6c7062632e736974652e6272616e64732e636f6c6f7265646461726b6261636b67726f756e6
 
 m736f6c7062632e736974652e6272616e64732e636f6c6f7273 = colores
 
-m736f6c7062632e736974652e6272616e64732e636f6d70616e796d61726b66756c6c636f6c6f726c69676874 = marca de la empresa, a todo color — sobre claro
+m736f6c7062632e736974652e6272616e64732e636f6d70616e796d61726b66756c6c636f6c6f726c69676874 = marca de la empresa, a todo color — sobre fondo claro
 
 m736f6c7062632e736974652e6272616e64732e636f6e73747669746d61726b7676 = { "const VIT_MARK = 'v̇'; // v̇" }
 
@@ -70,7 +70,7 @@ m736f6c7062632e736974652e6272616e64732e6461726b6d6f6465686f766572 = modo oscuro 
 
 m736f6c7062632e736974652e6272616e64732e646566696e65646865786469676974616c66697273746e6f70616e746f6e6564657369676e766974 = definido en hexadecimal para medios digitales, sin Pantone por decisión de diseño: vit vive en terminales y readmes.
 
-m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726e656172626c61636b = calcomanía troquelada — sobre casi negro
+m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726e656172626c61636b = calcomanía troquelada — sobre fondo casi negro
 
 m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726f70656e736f757263656973736f6369616c7768697465 = calcomanía troquelada — "el código abierto es social", sobre blanco
 
@@ -92,15 +92,15 @@ m736f6c7062632e736974652e6272616e64732e646f6e74736861646f776564 = no: con sombra
 
 m736f6c7062632e736974652e6272616e64732e646f6e74737472657463686564 = no: estirada
 
-m736f6c7062632e736974652e6272616e64732e646f6e747573656f75726d61726b736f726e616d6573696d706c79 = no uses nuestras marcas ni nuestros nombres para dar a entender que sol pbc construyó, respaldó o está afiliado a algo que no construimos o de lo que no formamos parte
+m736f6c7062632e736974652e6272616e64732e646f6e747573656f75726d61726b736f726e616d6573696d706c79 = no uses nuestras marcas ni nuestros nombres para dar a entender que sol pbc construyó o respaldó algo que no construimos, o que está afiliada a algo de lo que no formamos parte
 
 m736f6c7062632e736974652e6272616e64732e646f6e747573657468656d6173796f75726f776e70726f64756374 = no los uses como identidad de tu producto, app o perfil en redes sociales, ni de forma que alguien razonablemente pueda entender "esto es sol pbc"
 
 m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164 = descarga
 
-m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c736f6c706263657665727976617269616e7466756c6c73697a65 = [1]descargar todo sol pbc[/1] — cada variante, escala completa de tamaños, svg + png + pdf.
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c736f6c706263657665727976617269616e7466756c6c73697a65 = [1]descargar todo lo de sol pbc[/1] — cada variante, escala completa de tamaños, svg + png + pdf.
 
-m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c7669746d61726b73776f72646d61726b62616467657366756c6c73697a65 = [1]descargar todo vit[/1] — marcas, marca denominativa, insignias, escala completa de tamaños, svg + png + pdf.
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c7669746d61726b73776f72646d61726b62616467657366756c6c73697a65 = [1]descargar todo lo de vit[/1] — marcas, marca denominativa, insignias, escala completa de tamaños, svg + png + pdf.
 
 m736f6c7062632e736974652e6272616e64732e646f776e6c6f616465766572797468696e67 = descargar todo
 
@@ -138,11 +138,11 @@ m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666
 
 m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e647669746e6f = logos, colores y palabras de sol pbc y vit. sin cuenta, sin rastreo, sin solicitudes a terceros. abre las herramientas para desarrolladores y revisa.
 
-m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974736f = logos, colores y palabras para sol pbc y vit. solstone tiene su propia página de marca en [1]solstone.app/brand[/1]. toma lo que necesites: para la prensa, para escribir sobre nosotros, para mostrar que tu proyecto funciona con nuestras herramientas. sin cuenta, sin formulario, sin correo de permiso.
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974736f = logos, colores y palabras para sol pbc y vit. solstone tiene su propia página de marca en [1]solstone.app/brand[/1]. toma lo que necesites: para la prensa, para escribir sobre nosotros, para mostrar que tu proyecto funciona con nuestras herramientas. sin cuenta, sin formulario, sin pedir permiso por correo.
 
 m736f6c7062632e736974652e6272616e64732e6c6f676f73776f72646d61726b73 = logos y marcas denominativas
 
-m736f6c7062632e736974652e6272616e64732e6d61726b66756c6c636f6c6f726c69676874 = la marca, a todo color — sobre claro
+m736f6c7062632e736974652e6272616e64732e6d61726b66756c6c636f6c6f726c69676874 = la marca, a todo color — sobre fondo claro
 
 m736f6c7062632e736974652e6272616e64732e6d61726b697373756e72696e676e616d65736574696e736964656974 = la marca es un anillo solar con el nombre dentro. el anillo está abierto a propósito: respira sobre cualquier fondo, sin quedar en un recuadro. el naranja tiene dos tonos. usamos el más oscuro donde el brillante no alcanza el contraste necesario para la accesibilidad, incluso sobre nuestro fondo más habitual. la regla es obligatoria. el valor de la marca es la confianza, y se pierde en cuanto su propio diseño les falla a quienes intentan leerlo.
 
@@ -200,7 +200,7 @@ m736f6c7062632e736974652e6272616e64732e706e67353132 = png 512
 
 m736f6c7062632e736974652e6272616e64732e7072696d6172796d61726b626164676573616363656e7473 = principal — marca, insignias, acentos
 
-m736f6c7062632e736974652e6272616e64732e7072696d6172796d61726b6c69676874 = marca principal — sobre claro
+m736f6c7062632e736974652e6272616e64732e7072696d6172796d61726b6c69676874 = marca principal — sobre fondo claro
 
 m736f6c7062632e736974652e6272616e64732e70726f706f7274696f6e6368616e676564 = con otra proporción
 
@@ -264,7 +264,7 @@ m736f6c7062632e736974652e6272616e64732e746861747377686f6c657374616e6365697473736
 
 m736f6c7062632e736974652e6272616e64732e746865636f6d70616e79776f72646d61726b736861726573736f6c73746f6e65736265616d737269 = la marca denominativa de la empresa comparte los rayos, el anillo y la paleta de solstone (dorado [1]#FFCC33[/1], naranja [2]#E8913A[/2]), con una diferencia: el anillo es más ancho, para contener el glifo de tres letras. la paleta completa está en [3]la página de marca de solstone[/3].
 
-m736f6c7062632e736974652e6272616e64732e746865736561737365747361726566726565757365707265737377726974696e6761626f7574 = estos recursos son de uso libre — para la prensa, para escribir sobre nosotros, para integraciones y para mostrar que un proyecto funciona con solstone o vit. sin cuenta, sin formulario, sin correo de permiso. toma lo que necesites.
+m736f6c7062632e736974652e6272616e64732e746865736561737365747361726566726565757365707265737377726974696e6761626f7574 = estos recursos son de uso libre — para la prensa, para escribir sobre nosotros, para integraciones y para mostrar que un proyecto funciona con solstone o vit. sin cuenta, sin formulario, sin pedir permiso por correo. toma lo que necesites.
 
 m736f6c7062632e736974652e6272616e64732e746865736f6c73746f6e656d61726b6c6f636b75707361707069636f6e636f6c6f7273616e64 = la marca de solstone, las composiciones, el ícono de la app, los colores y las descargas están en el sitio propio de solstone: [1]solstone.app/brand[/1]. la historia de diseño de la marca también está ahí: [2]solstone.app/brand/logo[/2].
 
@@ -318,7 +318,7 @@ m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e6
 
 m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e6432 = vit-mark, fondo oscuro
 
-m736f6c7062632e736974652e6272616e64732e7669746d61726b69736c6f7765726361736576646f7461626f76656974 = la marca de vit es una v minúscula con un punto encima. el punto es una persona — un nodo, algo vivo y social, no un glifo corporativo. las formas de las letras son redondeadas a propósito: amigables, no precisas. vit usa las fuentes de tu sistema en todas partes, sin una tipografía propia — debería sentirse nativo de tu máquina, no un producto que te están comercializando. también hay una versión de texto de la marca, { "v̇" }, para terminales y readmes, porque vit vive donde trabaja quien desarrolla.
+m736f6c7062632e736974652e6272616e64732e7669746d61726b69736c6f7765726361736576646f7461626f76656974 = la marca de vit es una v minúscula con un punto encima. el punto es una persona — un nodo, algo vivo y social, no un glifo corporativo. las formas de las letras son redondeadas a propósito: amigables, no precisas. vit usa las fuentes de tu sistema en todas partes, sin una tipografía propia — debería sentirse como parte de tu computadora, no como un producto que te quieren promocionar. también hay una versión de texto de la marca, { "v̇" }, para terminales y readmes, porque vit vive donde trabaja quien desarrolla.
 
 m736f6c7062632e736974652e6272616e64732e7669746d61726b7768697465 = marca de vit, blanco
 
@@ -378,7 +378,7 @@ m736f6c7062632e736974652e636f6e746163742e616969737573656473637265656e796f75726d6
 
 m736f6c7062632e736974652e636f6e746163742e6261636b736f6c7062636f7267 = ← volver a { "solpbc.org" }
 
-m736f6c7062632e736974652e636f6e746163742e636865636b74686174796f75726568756d616e6469646e74676f = no se pudo verificar que eres una persona. por favor, completa la verificación de arriba y vuelve a enviar el mensaje.
+m736f6c7062632e736974652e636f6e746163742e636865636b74686174796f75726568756d616e6469646e74676f = no se pudo verificar que seas una persona. por favor, completa la verificación de arriba y vuelve a enviar el mensaje.
 
 m736f6c7062632e736974652e636f6e746163742e636f6e74616374736f6c706263 = contacto — sol pbc
 
@@ -424,7 +424,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465646a6572656d69656d696c6c6572 = fu
 
 m736f6c7062632e736974652e686f6d652e666f756e646564736f6c656c796f706572617465646a6572656d69656d696c6c6572 = fundada y operada únicamente por [1]jeremie miller[/1]
 
-m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = custodia del fundador
+m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = mandato del fundador
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = compromisos de gobernanza
 

@@ -2,7 +2,7 @@ m736f6c7062632e736974652e6272616e64732e62616467656c6162656c73626f647974657874 = 
 
 m736f6c7062632e736974652e6272616e64732e6261646765736f6369616c6f70656e736f75726365 = badge-social-open-source
 
-m736f6c7062632e736974652e6272616e64732e6261646765746578746d61726b6461726b = Badge-Text, Signet auf Dunkel
+m736f6c7062632e736974652e6272616e64732e6261646765746578746d61726b6461726b = Badge-Text, Signet auf dunklem Grund
 
 m736f6c7062632e736974652e6272616e64732e6261646765766974656e61626c6564 = badge-vit-enabled
 
@@ -56,7 +56,7 @@ m736f6c7062632e736974652e6272616e64732e636f7079737667_v646f6e65 = kopiert
 
 m736f6c7062632e736974652e6272616e64732e636f7079737667_v6d616e75616c = auswählen und kopieren
 
-m736f6c7062632e736974652e6272616e64732e636f707976636f706965736c69746572616c74776f636f6465706f696e74737472696e6776 = { "v̇" } kopieren kopiert die wörtliche Zeichenkette aus zwei Codepunkten { "v̇" } (U+0076 U+0307). Konstante kopieren kopiert den wörtlichen Text: [1]const VIT_MARK = '{ "v̇" }';[/1]
+m736f6c7062632e736974652e6272616e64732e636f707976636f706965736c69746572616c74776f636f6465706f696e74737472696e6776 = "{ "v̇" } kopieren" kopiert die wörtliche Zeichenkette aus zwei Codepunkten { "v̇" } (U+0076 U+0307). "Konstante kopieren" kopiert den wörtlichen Text: [1]const VIT_MARK = '{ "v̇" }';[/1]
 
 m736f6c7062632e736974652e6272616e64732e636f70797669746d61726b_v69646c65 = { "v̇" } kopieren
 
@@ -74,9 +74,9 @@ m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726e656172626c616
 
 m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726f70656e736f757263656973736f6369616c7768697465 = Stanzaufkleber — "quelloffen ist sozial", auf Weiß
 
-m736f6c7062632e736974652e6272616e64732e646f646f6e74 = tun · nicht tun
+m736f6c7062632e736974652e6272616e64732e646f646f6e74 = so ja · so nicht
 
-m736f6c7062632e736974652e6272616e64732e646f6e74626f786564 = nicht: Kasten
+m736f6c7062632e736974652e6272616e64732e646f6e74626f786564 = nicht: in einem Kasten
 
 m736f6c7062632e736974652e6272616e64732e646f6e746566666563746564 = nicht: mit Effekt
 
@@ -94,7 +94,7 @@ m736f6c7062632e736974652e6272616e64732e646f6e74737472657463686564 = nicht: gestr
 
 m736f6c7062632e736974652e6272616e64732e646f6e747573656f75726d61726b736f726e616d6573696d706c79 = verwende unsere Signets oder Namen nicht, um nahezulegen, dass sol pbc etwas gebaut oder befürwortet hat oder damit verbunden ist, das wir nicht gebaut haben oder wovon wir kein Teil sind
 
-m736f6c7062632e736974652e6272616e64732e646f6e747573657468656d6173796f75726f776e70726f64756374 = verwende sie nicht für dein eigenes Produkt, deine App oder deinen Auftritt in sozialen Medien und auch nicht so, dass vernünftigerweise der Eindruck entsteht: "das ist sol pbc"
+m736f6c7062632e736974652e6272616e64732e646f6e747573657468656d6173796f75726f776e70726f64756374 = verwende sie nicht als Kennzeichen deines eigenen Produkts, deiner App oder deines Auftritts in sozialen Medien und auch nicht so, dass vernünftigerweise der Eindruck entsteht: "das ist sol pbc"
 
 m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164 = herunterladen
 
@@ -228,7 +228,7 @@ m736f6c7062632e736974652e6272616e64732e736f6369616c = sozial
 
 m736f6c7062632e736974652e6272616e64732e736f6c7062633332706978656c73 = sol pbc bei 32 Pixeln
 
-m736f6c7062632e736974652e6272616e64732e736f6c706263636c65617273706163656469616772616d = Freiraum am sol pbc-Signet
+m736f6c7062632e736974652e6272616e64732e736f6c706263636c65617273706163656469616772616d = Diagramm zum Freiraum am Signet von sol pbc
 
 m736f6c7062632e736974652e6272616e64732e736f6c706263697361636f6c6f7261646f7075626c696362656e65666974636f72706f726174696f6e = sol pbc ist eine public benefit corporation (US-Rechtsform) in Colorado, die quelloffene, den Datenschutz achtende Werkzeuge für digitale Selbstbestimmung baut und Einzelpersonen ihre persönlichen Daten direkt sammeln und daraus Einsicht gewinnen lässt. das Flaggschiffprodukt des Unternehmens ist solstone, eine quelloffene persönliche Journal-Plattform, lokal zuerst. die solstone-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal: ein Gedächtnis, von dem aus die Agenten, die du nutzt, arbeiten können, immer privat, nur deins. bindende Verpflichtungen in den articles of incorporation (Gründungsurkunde) von sol pbc legen seine Datenschutzverpflichtungen verbindlich fest: jeder Rechtsnachfolger muss Verpflichtungen übernehmen, die nicht weniger schützen, und deine Daten werden nie verkauft. die Verpflichtungen können nicht ohne die persönliche Unterschrift des Gründers geändert werden, und nach ihm kann der Wortlaut nur stärker werden, nie schwächer. gegründet von jer (Urheber von XMPP/Jabber) im Jahr 2026.
 
@@ -284,11 +284,11 @@ m736f6c7062632e736974652e6272616e64732e766974 = vit
 
 m736f6c7062632e736974652e6272616e64732e7669743136706978656c73 = vit bei 16 Pixeln
 
-m736f6c7062632e736974652e6272616e64732e766974636c65617273706163656469616772616d = Freiraum am vit-Signet
+m736f6c7062632e736974652e6272616e64732e766974636c65617273706163656469616772616d = Diagramm zum Freiraum am vit-Signet
 
-m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765 = Badge vit aktiviert
+m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765 = Badge "vit aktiviert"
 
-m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765666c6174 = Badge vit aktiviert, flach
+m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765666c6174 = Badge "vit aktiviert", flach
 
 m736f6c7062632e736974652e6272616e64732e766974656e61626c656468747470737669746f72676261646765766974 = [![vit aktiviert]({ "https://v-it.org/badge/vit-enabled.svg" })]({ "https://v-it.org" })
 
@@ -300,7 +300,7 @@ m736f6c7062632e736974652e6272616e64732e766974677265656e6c69676874 = vit-Grün he
 
 m736f6c7062632e736974652e6272616e64732e76697469636f6e6f6e6c796261646765 = vit-Badge nur mit Symbol
 
-m736f6c7062632e736974652e6272616e64732e7669746973686f77736f6c73746f6e656765747362657474657265766572796f6e656f70656e = vit ist, wie solstone für alle besser wird — das offene Protokoll zum Teilen von Software-Fähigkeiten über ein soziales Netzwerk, in dem Reputation und Provenienz wichtig sind.
+m736f6c7062632e736974652e6272616e64732e7669746973686f77736f6c73746f6e656765747362657474657265766572796f6e656f70656e = mit vit wird solstone für alle besser — das offene Protokoll zum Teilen von Software-Fähigkeiten über ein soziales Netzwerk, in dem Reputation und Provenienz wichtig sind.
 
 m736f6c7062632e736974652e6272616e64732e7669746c6f636b7570737469636b6572626c61636b = vit-lockup-sticker-black
 
@@ -318,7 +318,7 @@ m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e6
 
 m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e6432 = vit-mark, dunkler Hintergrund
 
-m736f6c7062632e736974652e6272616e64732e7669746d61726b69736c6f7765726361736576646f7461626f76656974 = das vit-Signet ist ein kleingeschriebenes v mit einem Punkt darüber. der Punkt ist eine Person — ein Knoten, etwas Lebendiges und Soziales, nicht eine Unternehmensglyphe. die Buchstabenformen sind absichtlich gerundet: freundlich, nicht präzise. vit nutzt überall deine Systemschriften, keine eigene Schrift — vit soll sich auf deinem Rechner nativ anfühlen, nicht wie ein Produkt, das an dich vermarktet wird. es gibt auch eine Textfassung des Signets, { "v̇" }, für Terminals und Readmes, weil vit dort lebt, wo Entwickler arbeiten.
+m736f6c7062632e736974652e6272616e64732e7669746d61726b69736c6f7765726361736576646f7461626f76656974 = das vit-Signet ist ein kleingeschriebenes v mit einem Punkt darüber. der Punkt ist eine Person — ein Knoten, etwas Lebendiges und Soziales, keine Unternehmensglyphe. die Buchstabenformen sind absichtlich gerundet: freundlich, nicht präzise. vit nutzt überall deine Systemschriften, keine eigene Schrift — vit soll sich auf deinem Rechner nativ anfühlen, nicht wie ein Produkt, das an dich vermarktet wird. es gibt auch eine Textfassung des Signets, { "v̇" }, für Terminals und Readmes, weil vit dort lebt, wo Entwickler arbeiten.
 
 m736f6c7062632e736974652e6272616e64732e7669746d61726b7768697465 = vit-Signet, weiß
 
@@ -400,7 +400,7 @@ m736f6c7062632e736974652e636f6e746163742e736f6c706263646f65736e74747261636b796f7
 
 m736f6c7062632e736974652e636f6e746163742e7468616e6b737265616368696e676f75746a657277696c6c6765746261636b796f75 = danke für deine Nachricht. jer meldet sich bei dir.
 
-m736f6c7062632e736974652e636f6e746163742e746861746469646e7473656e64706c65617365747279616761696e6f72 = das Senden ist nicht gelungen. bitte versuch es noch einmal oder schreib jer unter solpbc punkt org.
+m736f6c7062632e736974652e636f6e746163742e746861746469646e7473656e64706c65617365747279616761696e6f72 = das Senden ist nicht gelungen. bitte versuch es noch einmal oder schreib an jer at solpbc punkt org.
 
 m736f6c7062632e736974652e636f6e746163742e7768617473796f75726d696e64 = was möchtest du uns sagen? [1]*[/1]
 
@@ -444,7 +444,7 @@ m736f6c7062632e736974652e686f6d652e726f6f6b6572796f70656e736f7572636570647361696
 
 m736f6c7062632e736974652e686f6d652e736f6c7062636469676974616c73656c6664657465726d696e6174696f6e = sol pbc — digitale Selbstbestimmung
 
-m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = sol pbc-Logo
+m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = Logo von sol pbc
 
 m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc — eine public benefit corporation, die digitale Selbstbestimmung voranbringt. bindende Verpflichtungen der Unternehmensverfassung schützen deine Daten. quelloffene KI-Werkzeuge, Datenschutz zuerst. gegründet von jeremie miller, Urheber von XMPP.
 

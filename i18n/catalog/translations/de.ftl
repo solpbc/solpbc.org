@@ -2,7 +2,7 @@ solpbc.site.brands.badgelabelsbodytext = Badge-Labels, Fließtext
 
 solpbc.site.brands.badgesocialopensource = badge-social-open-source
 
-solpbc.site.brands.badgetextmarkdark = Badge-Text, Signet auf Dunkel
+solpbc.site.brands.badgetextmarkdark = Badge-Text, Signet auf dunklem Grund
 
 solpbc.site.brands.badgevitenabled = badge-vit-enabled
 
@@ -56,7 +56,7 @@ solpbc.site.brands.copysvg = { $state ->
     [manual] auswählen und kopieren
 }
 
-solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = { $mark1 } kopieren kopiert die wörtliche Zeichenkette aus zwei Codepunkten { $mark1 } (U+0076 U+0307). Konstante kopieren kopiert den wörtlichen Text: [1]const VIT_MARK = '{ $mark1 }';[/1]
+solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = "{ $mark1 } kopieren" kopiert die wörtliche Zeichenkette aus zwei Codepunkten { $mark1 } (U+0076 U+0307). "Konstante kopieren" kopiert den wörtlichen Text: [1]const VIT_MARK = '{ $mark1 }';[/1]
 
 solpbc.site.brands.copyvitmark = { $state ->
    *[idle] { $mark } kopieren
@@ -74,9 +74,9 @@ solpbc.site.brands.diecutstickernearblack = Stanzaufkleber auf fast schwarzem Gr
 
 solpbc.site.brands.diecutstickeropensourceissocialwhite = Stanzaufkleber — "quelloffen ist sozial", auf Weiß
 
-solpbc.site.brands.dodont = tun · nicht tun
+solpbc.site.brands.dodont = so ja · so nicht
 
-solpbc.site.brands.dontboxed = nicht: Kasten
+solpbc.site.brands.dontboxed = nicht: in einem Kasten
 
 solpbc.site.brands.donteffected = nicht: mit Effekt
 
@@ -94,7 +94,7 @@ solpbc.site.brands.dontstretched = nicht: gestreckt
 
 solpbc.site.brands.dontuseourmarksornamesimply = verwende unsere Signets oder Namen nicht, um nahezulegen, dass sol pbc etwas gebaut oder befürwortet hat oder damit verbunden ist, das wir nicht gebaut haben oder wovon wir kein Teil sind
 
-solpbc.site.brands.dontusethemasyourownproduct = verwende sie nicht für dein eigenes Produkt, deine App oder deinen Auftritt in sozialen Medien und auch nicht so, dass vernünftigerweise der Eindruck entsteht: "das ist sol pbc"
+solpbc.site.brands.dontusethemasyourownproduct = verwende sie nicht als Kennzeichen deines eigenen Produkts, deiner App oder deines Auftritts in sozialen Medien und auch nicht so, dass vernünftigerweise der Eindruck entsteht: "das ist sol pbc"
 
 solpbc.site.brands.download = herunterladen
 
@@ -228,7 +228,7 @@ solpbc.site.brands.social = sozial
 
 solpbc.site.brands.solpbc32pixels = sol pbc bei 32 Pixeln
 
-solpbc.site.brands.solpbcclearspacediagram = Freiraum am sol pbc-Signet
+solpbc.site.brands.solpbcclearspacediagram = Diagramm zum Freiraum am Signet von sol pbc
 
 solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ist eine public benefit corporation (US-Rechtsform) in Colorado, die quelloffene, den Datenschutz achtende Werkzeuge für digitale Selbstbestimmung baut und Einzelpersonen ihre persönlichen Daten direkt sammeln und daraus Einsicht gewinnen lässt. das Flaggschiffprodukt des Unternehmens ist solstone, eine quelloffene persönliche Journal-Plattform, lokal zuerst. die solstone-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal: ein Gedächtnis, von dem aus die Agenten, die du nutzt, arbeiten können, immer privat, nur deins. bindende Verpflichtungen in den articles of incorporation (Gründungsurkunde) von sol pbc legen seine Datenschutzverpflichtungen verbindlich fest: jeder Rechtsnachfolger muss Verpflichtungen übernehmen, die nicht weniger schützen, und deine Daten werden nie verkauft. die Verpflichtungen können nicht ohne die persönliche Unterschrift des Gründers geändert werden, und nach ihm kann der Wortlaut nur stärker werden, nie schwächer. gegründet von jer (Urheber von XMPP/Jabber) im Jahr 2026.
 
@@ -284,11 +284,11 @@ solpbc.site.brands.vit = vit
 
 solpbc.site.brands.vit16pixels = vit bei 16 Pixeln
 
-solpbc.site.brands.vitclearspacediagram = Freiraum am vit-Signet
+solpbc.site.brands.vitclearspacediagram = Diagramm zum Freiraum am vit-Signet
 
-solpbc.site.brands.vitenabledbadge = Badge vit aktiviert
+solpbc.site.brands.vitenabledbadge = Badge "vit aktiviert"
 
-solpbc.site.brands.vitenabledbadgeflat = Badge vit aktiviert, flach
+solpbc.site.brands.vitenabledbadgeflat = Badge "vit aktiviert", flach
 
 solpbc.site.brands.vitenabledhttpsvitorgbadgevit = [![vit aktiviert]({ $url1 })]({ $url2 })
 
@@ -300,7 +300,7 @@ solpbc.site.brands.vitgreenlight = vit-Grün hell
 
 solpbc.site.brands.viticononlybadge = vit-Badge nur mit Symbol
 
-solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = vit ist, wie solstone für alle besser wird — das offene Protokoll zum Teilen von Software-Fähigkeiten über ein soziales Netzwerk, in dem Reputation und Provenienz wichtig sind.
+solpbc.site.brands.vitishowsolstonegetsbettereveryoneopen = mit vit wird solstone für alle besser — das offene Protokoll zum Teilen von Software-Fähigkeiten über ein soziales Netzwerk, in dem Reputation und Provenienz wichtig sind.
 
 solpbc.site.brands.vitlockupstickerblack = vit-lockup-sticker-black
 
@@ -318,7 +318,7 @@ solpbc.site.brands.vitmarkdarkbackground = vit-Signet, dunkler Hintergrund
 
 solpbc.site.brands.vitmarkdarkbackground2 = vit-mark, dunkler Hintergrund
 
-solpbc.site.brands.vitmarkislowercasevdotaboveit = das vit-Signet ist ein kleingeschriebenes v mit einem Punkt darüber. der Punkt ist eine Person — ein Knoten, etwas Lebendiges und Soziales, nicht eine Unternehmensglyphe. die Buchstabenformen sind absichtlich gerundet: freundlich, nicht präzise. vit nutzt überall deine Systemschriften, keine eigene Schrift — vit soll sich auf deinem Rechner nativ anfühlen, nicht wie ein Produkt, das an dich vermarktet wird. es gibt auch eine Textfassung des Signets, { $mark1 }, für Terminals und Readmes, weil vit dort lebt, wo Entwickler arbeiten.
+solpbc.site.brands.vitmarkislowercasevdotaboveit = das vit-Signet ist ein kleingeschriebenes v mit einem Punkt darüber. der Punkt ist eine Person — ein Knoten, etwas Lebendiges und Soziales, keine Unternehmensglyphe. die Buchstabenformen sind absichtlich gerundet: freundlich, nicht präzise. vit nutzt überall deine Systemschriften, keine eigene Schrift — vit soll sich auf deinem Rechner nativ anfühlen, nicht wie ein Produkt, das an dich vermarktet wird. es gibt auch eine Textfassung des Signets, { $mark1 }, für Terminals und Readmes, weil vit dort lebt, wo Entwickler arbeiten.
 
 solpbc.site.brands.vitmarkwhite = vit-Signet, weiß
 
@@ -393,7 +393,7 @@ solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc verfolgt dich nicht, nu
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = danke für deine Nachricht. jer meldet sich bei dir.
 
-solpbc.site.contact.thatdidntsendpleasetryagainor = das Senden ist nicht gelungen. bitte versuch es noch einmal oder schreib jer unter solpbc punkt org.
+solpbc.site.contact.thatdidntsendpleasetryagainor = das Senden ist nicht gelungen. bitte versuch es noch einmal oder schreib an jer at solpbc punkt org.
 
 solpbc.site.contact.whatsyourmind = was möchtest du uns sagen? [1]*[/1]
 
@@ -437,7 +437,7 @@ solpbc.site.home.rookeryopensourcepdsaiagentscloudflarenative = [1]rookery[/1] �
 
 solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — digitale Selbstbestimmung
 
-solpbc.site.home.solpbclogo = sol pbc-Logo
+solpbc.site.home.solpbclogo = Logo von sol pbc
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — eine public benefit corporation, die digitale Selbstbestimmung voranbringt. bindende Verpflichtungen der Unternehmensverfassung schützen deine Daten. quelloffene KI-Werkzeuge, Datenschutz zuerst. gegründet von jeremie miller, Urheber von XMPP.
 

@@ -92,7 +92,7 @@ m736f6c7062632e736974652e6272616e64732e646f6e74736861646f776564 = à éviter : 
 
 m736f6c7062632e736974652e6272616e64732e646f6e74737472657463686564 = à éviter : étiré
 
-m736f6c7062632e736974652e6272616e64732e646f6e747573656f75726d61726b736f726e616d6573696d706c79 = n’utilise pas nos symboles ou nos noms pour laisser croire que sol pbc a créé, a approuvé ou est affilié à quelque chose que nous n’avons pas créé ou dont nous ne faisons pas partie.
+m736f6c7062632e736974652e6272616e64732e646f6e747573656f75726d61726b736f726e616d6573696d706c79 = n’utilise pas nos marques ou nos noms pour laisser croire que sol pbc a créé ou approuvé quelque chose que nous n’avons pas créé, ou qu’elle est affiliée à quelque chose dont nous ne faisons pas partie.
 
 m736f6c7062632e736974652e6272616e64732e646f6e747573657468656d6173796f75726f776e70726f64756374 = n’en fais pas l’identité de ton produit, de ton app ou de tes réseaux sociaux, et ne les utilise pas d’une façon qui pourrait raisonnablement faire croire que "c’est sol pbc"
 
@@ -134,11 +134,11 @@ m736f6c7062632e736974652e6272616e64732e6a6f696e62617a616172 = rejoindre le bazar
 
 m736f6c7062632e736974652e6272616e64732e6c696768746572677265656e6461726b6261636b67726f756e6473 = le vert plus clair — sur fond sombre
 
-m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974616e = les logos, couleurs et mots de sol pbc et vit, et un lien vers la page de marque de solstone. en libre usage, sans compte ni demande par e-mail. cette page ne charge rien depuis un serveur tiers.
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974616e = les logos, couleurs et mots de sol pbc et vit, et un lien vers la page de marque de solstone. en libre usage, sans compte ni demande d’autorisation par e-mail. cette page ne charge rien depuis un serveur tiers.
 
 m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e647669746e6f = les logos, couleurs et mots de sol pbc et vit. ni compte, ni suivi, ni requête vers des tiers. ouvre les outils de développement pour vérifier.
 
-m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974736f = les logos, couleurs et mots de sol pbc et vit. solstone a sa propre page de marque sur [1]solstone.app/brand[/1]. prends ce qu’il te faut pour la presse, pour parler de nous ou pour montrer que ton projet fonctionne avec nos outils. ni compte, ni formulaire, ni demande par e-mail.
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974736f = les logos, couleurs et mots de sol pbc et vit. solstone a sa propre page de marque sur [1]solstone.app/brand[/1]. prends ce qu’il te faut pour la presse, pour parler de nous ou pour montrer que ton projet fonctionne avec nos outils. ni compte, ni formulaire, ni demande d’autorisation par e-mail.
 
 m736f6c7062632e736974652e6272616e64732e6c6f676f73776f72646d61726b73 = logos et logos typographiques
 
@@ -146,7 +146,7 @@ m736f6c7062632e736974652e6272616e64732e6d61726b66756c6c636f6c6f726c69676874 = le
 
 m736f6c7062632e736974652e6272616e64732e6d61726b697373756e72696e676e616d65736574696e736964656974 = le symbole est un anneau solaire qui entoure le nom. l’anneau est ouvert par choix : il respire sur tous les fonds sans cadre. l’orange a deux valeurs, pas une seule. on passe à un orange plus foncé quand le plus vif n’offre pas un contraste accessible, y compris sur notre fond le plus courant. cette règle est obligatoire. notre marque repose sur la confiance, et on la perd dès que la surface de la marque elle-même ne se lit plus pour les gens qui essaient de la lire.
 
-m736f6c7062632e736974652e6272616e64732e6d61726b697376726561647361736f6e65776f7264 = le symbole EST le v — le tout se lit d’un seul mot
+m736f6c7062632e736974652e6272616e64732e6d61726b697376726561647361736f6e65776f7264 = le signe graphique EST le v — le tout se lit comme un seul mot
 
 m736f6c7062632e736974652e6272616e64732e6d696e696d756d313670786d61726b6f6e6c79636c65617273706163656c656173747769647468 = 16 px minimum (symbole seul). marge d’au moins la largeur du point de chaque côté.
 
@@ -264,7 +264,7 @@ m736f6c7062632e736974652e6272616e64732e746861747377686f6c657374616e6365697473736
 
 m736f6c7062632e736974652e6272616e64732e746865636f6d70616e79776f72646d61726b736861726573736f6c73746f6e65736265616d737269 = le logo typographique de la société reprend les rayons, l’anneau et la palette de solstone (or [1]#FFCC33[/1], orange [2]#E8913A[/2]). seul l’anneau est plus large, pour loger le glyphe à trois lettres. la palette complète est sur [3]la page de marque de solstone[/3].
 
-m736f6c7062632e736974652e6272616e64732e746865736561737365747361726566726565757365707265737377726974696e6761626f7574 = ces éléments sont en libre usage pour la presse, pour parler de nous, pour des intégrations ou pour montrer qu’un projet fonctionne avec solstone ou vit. ni compte, ni formulaire, ni demande par e-mail. prends ce qu’il te faut.
+m736f6c7062632e736974652e6272616e64732e746865736561737365747361726566726565757365707265737377726974696e6761626f7574 = ces éléments sont en libre usage pour la presse, pour parler de nous, pour des intégrations ou pour montrer qu’un projet fonctionne avec solstone ou vit. ni compte, ni formulaire, ni demande d’autorisation par e-mail. prends ce qu’il te faut.
 
 m736f6c7062632e736974652e6272616e64732e746865736f6c73746f6e656d61726b6c6f636b75707361707069636f6e636f6c6f7273616e64 = le symbole de solstone, ses blocs-signatures, l’icône de l’app, les couleurs et les téléchargements sont sur le site de solstone : [1]solstone.app/brand[/1]. l’histoire du symbole s’y trouve aussi : [2]solstone.app/brand/logo[/2].
 

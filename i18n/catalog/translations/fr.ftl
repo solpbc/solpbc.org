@@ -92,7 +92,7 @@ solpbc.site.brands.dontshadowed = à éviter : avec ombre
 
 solpbc.site.brands.dontstretched = à éviter : étiré
 
-solpbc.site.brands.dontuseourmarksornamesimply = n’utilise pas nos symboles ou nos noms pour laisser croire que sol pbc a créé, a approuvé ou est affilié à quelque chose que nous n’avons pas créé ou dont nous ne faisons pas partie.
+solpbc.site.brands.dontuseourmarksornamesimply = n’utilise pas nos marques ou nos noms pour laisser croire que sol pbc a créé ou approuvé quelque chose que nous n’avons pas créé, ou qu’elle est affiliée à quelque chose dont nous ne faisons pas partie.
 
 solpbc.site.brands.dontusethemasyourownproduct = n’en fais pas l’identité de ton produit, de ton app ou de tes réseaux sociaux, et ne les utilise pas d’une façon qui pourrait raisonnablement faire croire que "c’est sol pbc"
 
@@ -134,11 +134,11 @@ solpbc.site.brands.joinbazaar = rejoindre le bazar
 
 solpbc.site.brands.lightergreendarkbackgrounds = le vert plus clair — sur fond sombre
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = les logos, couleurs et mots de sol pbc et vit, et un lien vers la page de marque de solstone. en libre usage, sans compte ni demande par e-mail. cette page ne charge rien depuis un serveur tiers.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = les logos, couleurs et mots de sol pbc et vit, et un lien vers la page de marque de solstone. en libre usage, sans compte ni demande d’autorisation par e-mail. cette page ne charge rien depuis un serveur tiers.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = les logos, couleurs et mots de sol pbc et vit. ni compte, ni suivi, ni requête vers des tiers. ouvre les outils de développement pour vérifier.
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = les logos, couleurs et mots de sol pbc et vit. solstone a sa propre page de marque sur [1]solstone.app/brand[/1]. prends ce qu’il te faut pour la presse, pour parler de nous ou pour montrer que ton projet fonctionne avec nos outils. ni compte, ni formulaire, ni demande par e-mail.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = les logos, couleurs et mots de sol pbc et vit. solstone a sa propre page de marque sur [1]solstone.app/brand[/1]. prends ce qu’il te faut pour la presse, pour parler de nous ou pour montrer que ton projet fonctionne avec nos outils. ni compte, ni formulaire, ni demande d’autorisation par e-mail.
 
 solpbc.site.brands.logoswordmarks = logos et logos typographiques
 
@@ -146,7 +146,7 @@ solpbc.site.brands.markfullcolorlight = le symbole, en couleurs — sur fond cla
 
 solpbc.site.brands.markissunringnamesetinsideit = le symbole est un anneau solaire qui entoure le nom. l’anneau est ouvert par choix : il respire sur tous les fonds sans cadre. l’orange a deux valeurs, pas une seule. on passe à un orange plus foncé quand le plus vif n’offre pas un contraste accessible, y compris sur notre fond le plus courant. cette règle est obligatoire. notre marque repose sur la confiance, et on la perd dès que la surface de la marque elle-même ne se lit plus pour les gens qui essaient de la lire.
 
-solpbc.site.brands.markisvreadsasoneword = le symbole EST le v — le tout se lit d’un seul mot
+solpbc.site.brands.markisvreadsasoneword = le signe graphique EST le v — le tout se lit comme un seul mot
 
 solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = 16 px minimum (symbole seul). marge d’au moins la largeur du point de chaque côté.
 
@@ -264,7 +264,7 @@ solpbc.site.brands.thatswholestanceitssamestance = tout est là, et le produit s
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = le logo typographique de la société reprend les rayons, l’anneau et la palette de solstone (or [1]#FFCC33[/1], orange [2]#E8913A[/2]). seul l’anneau est plus large, pour loger le glyphe à trois lettres. la palette complète est sur [3]la page de marque de solstone[/3].
 
-solpbc.site.brands.theseassetsarefreeusepresswritingabout = ces éléments sont en libre usage pour la presse, pour parler de nous, pour des intégrations ou pour montrer qu’un projet fonctionne avec solstone ou vit. ni compte, ni formulaire, ni demande par e-mail. prends ce qu’il te faut.
+solpbc.site.brands.theseassetsarefreeusepresswritingabout = ces éléments sont en libre usage pour la presse, pour parler de nous, pour des intégrations ou pour montrer qu’un projet fonctionne avec solstone ou vit. ni compte, ni formulaire, ni demande d’autorisation par e-mail. prends ce qu’il te faut.
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = le symbole de solstone, ses blocs-signatures, l’icône de l’app, les couleurs et les téléchargements sont sur le site de solstone : [1]solstone.app/brand[/1]. l’histoire du symbole s’y trouve aussi : [2]solstone.app/brand/logo[/2].
 

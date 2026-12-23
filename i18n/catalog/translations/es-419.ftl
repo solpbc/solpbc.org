@@ -2,7 +2,7 @@ solpbc.site.brands.badgelabelsbodytext = etiquetas de insignia, texto general
 
 solpbc.site.brands.badgesocialopensource = badge-social-open-source
 
-solpbc.site.brands.badgetextmarkdark = texto de insignia, marca sobre oscuro
+solpbc.site.brands.badgetextmarkdark = texto de insignia, marca sobre fondo oscuro
 
 solpbc.site.brands.badgevitenabled = badge-vit-enabled
 
@@ -30,7 +30,7 @@ solpbc.site.brands.coloreddarkbackgroundsshownvitgreen = para fondos de color / 
 
 solpbc.site.brands.colors = colores
 
-solpbc.site.brands.companymarkfullcolorlight = marca de la empresa, a todo color — sobre claro
+solpbc.site.brands.companymarkfullcolorlight = marca de la empresa, a todo color — sobre fondo claro
 
 solpbc.site.brands.constvitmarkvv = { $tok }
 
@@ -70,7 +70,7 @@ solpbc.site.brands.darkmodehover = modo oscuro / al pasar el cursor
 
 solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = definido en hexadecimal para medios digitales, sin Pantone por decisión de diseño: vit vive en terminales y readmes.
 
-solpbc.site.brands.diecutstickernearblack = calcomanía troquelada — sobre casi negro
+solpbc.site.brands.diecutstickernearblack = calcomanía troquelada — sobre fondo casi negro
 
 solpbc.site.brands.diecutstickeropensourceissocialwhite = calcomanía troquelada — "el código abierto es social", sobre blanco
 
@@ -92,15 +92,15 @@ solpbc.site.brands.dontshadowed = no: con sombra
 
 solpbc.site.brands.dontstretched = no: estirada
 
-solpbc.site.brands.dontuseourmarksornamesimply = no uses nuestras marcas ni nuestros nombres para dar a entender que sol pbc construyó, respaldó o está afiliado a algo que no construimos o de lo que no formamos parte
+solpbc.site.brands.dontuseourmarksornamesimply = no uses nuestras marcas ni nuestros nombres para dar a entender que sol pbc construyó o respaldó algo que no construimos, o que está afiliada a algo de lo que no formamos parte
 
 solpbc.site.brands.dontusethemasyourownproduct = no los uses como identidad de tu producto, app o perfil en redes sociales, ni de forma que alguien razonablemente pueda entender "esto es sol pbc"
 
 solpbc.site.brands.download = descarga
 
-solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]descargar todo sol pbc[/1] — cada variante, escala completa de tamaños, svg + png + pdf.
+solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]descargar todo lo de sol pbc[/1] — cada variante, escala completa de tamaños, svg + png + pdf.
 
-solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]descargar todo vit[/1] — marcas, marca denominativa, insignias, escala completa de tamaños, svg + png + pdf.
+solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]descargar todo lo de vit[/1] — marcas, marca denominativa, insignias, escala completa de tamaños, svg + png + pdf.
 
 solpbc.site.brands.downloadeverything = descargar todo
 
@@ -138,11 +138,11 @@ solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = logos, colores y palab
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = logos, colores y palabras de sol pbc y vit. sin cuenta, sin rastreo, sin solicitudes a terceros. abre las herramientas para desarrolladores y revisa.
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = logos, colores y palabras para sol pbc y vit. solstone tiene su propia página de marca en [1]solstone.app/brand[/1]. toma lo que necesites: para la prensa, para escribir sobre nosotros, para mostrar que tu proyecto funciona con nuestras herramientas. sin cuenta, sin formulario, sin correo de permiso.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = logos, colores y palabras para sol pbc y vit. solstone tiene su propia página de marca en [1]solstone.app/brand[/1]. toma lo que necesites: para la prensa, para escribir sobre nosotros, para mostrar que tu proyecto funciona con nuestras herramientas. sin cuenta, sin formulario, sin pedir permiso por correo.
 
 solpbc.site.brands.logoswordmarks = logos y marcas denominativas
 
-solpbc.site.brands.markfullcolorlight = la marca, a todo color — sobre claro
+solpbc.site.brands.markfullcolorlight = la marca, a todo color — sobre fondo claro
 
 solpbc.site.brands.markissunringnamesetinsideit = la marca es un anillo solar con el nombre dentro. el anillo está abierto a propósito: respira sobre cualquier fondo, sin quedar en un recuadro. el naranja tiene dos tonos. usamos el más oscuro donde el brillante no alcanza el contraste necesario para la accesibilidad, incluso sobre nuestro fondo más habitual. la regla es obligatoria. el valor de la marca es la confianza, y se pierde en cuanto su propio diseño les falla a quienes intentan leerlo.
 
@@ -200,7 +200,7 @@ solpbc.site.brands.png512 = png 512
 
 solpbc.site.brands.primarymarkbadgesaccents = principal — marca, insignias, acentos
 
-solpbc.site.brands.primarymarklight = marca principal — sobre claro
+solpbc.site.brands.primarymarklight = marca principal — sobre fondo claro
 
 solpbc.site.brands.proportionchanged = con otra proporción
 
@@ -264,7 +264,7 @@ solpbc.site.brands.thatswholestanceitssamestance = esa es nuestra postura, la mi
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = la marca denominativa de la empresa comparte los rayos, el anillo y la paleta de solstone (dorado [1]#FFCC33[/1], naranja [2]#E8913A[/2]), con una diferencia: el anillo es más ancho, para contener el glifo de tres letras. la paleta completa está en [3]la página de marca de solstone[/3].
 
-solpbc.site.brands.theseassetsarefreeusepresswritingabout = estos recursos son de uso libre — para la prensa, para escribir sobre nosotros, para integraciones y para mostrar que un proyecto funciona con solstone o vit. sin cuenta, sin formulario, sin correo de permiso. toma lo que necesites.
+solpbc.site.brands.theseassetsarefreeusepresswritingabout = estos recursos son de uso libre — para la prensa, para escribir sobre nosotros, para integraciones y para mostrar que un proyecto funciona con solstone o vit. sin cuenta, sin formulario, sin pedir permiso por correo. toma lo que necesites.
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = la marca de solstone, las composiciones, el ícono de la app, los colores y las descargas están en el sitio propio de solstone: [1]solstone.app/brand[/1]. la historia de diseño de la marca también está ahí: [2]solstone.app/brand/logo[/2].
 
@@ -318,7 +318,7 @@ solpbc.site.brands.vitmarkdarkbackground = marca de vit, fondo oscuro
 
 solpbc.site.brands.vitmarkdarkbackground2 = vit-mark, fondo oscuro
 
-solpbc.site.brands.vitmarkislowercasevdotaboveit = la marca de vit es una v minúscula con un punto encima. el punto es una persona — un nodo, algo vivo y social, no un glifo corporativo. las formas de las letras son redondeadas a propósito: amigables, no precisas. vit usa las fuentes de tu sistema en todas partes, sin una tipografía propia — debería sentirse nativo de tu máquina, no un producto que te están comercializando. también hay una versión de texto de la marca, { $mark1 }, para terminales y readmes, porque vit vive donde trabaja quien desarrolla.
+solpbc.site.brands.vitmarkislowercasevdotaboveit = la marca de vit es una v minúscula con un punto encima. el punto es una persona — un nodo, algo vivo y social, no un glifo corporativo. las formas de las letras son redondeadas a propósito: amigables, no precisas. vit usa las fuentes de tu sistema en todas partes, sin una tipografía propia — debería sentirse como parte de tu computadora, no como un producto que te quieren promocionar. también hay una versión de texto de la marca, { $mark1 }, para terminales y readmes, porque vit vive donde trabaja quien desarrolla.
 
 solpbc.site.brands.vitmarkwhite = marca de vit, blanco
 
@@ -370,7 +370,7 @@ solpbc.site.contact.aiisusedscreenyourmessage = Se usa IA para revisar tu mensaj
 
 solpbc.site.contact.backsolpbcorg = ← volver a { $dom1 }
 
-solpbc.site.contact.checkthatyourehumandidntgo = no se pudo verificar que eres una persona. por favor, completa la verificación de arriba y vuelve a enviar el mensaje.
+solpbc.site.contact.checkthatyourehumandidntgo = no se pudo verificar que seas una persona. por favor, completa la verificación de arriba y vuelve a enviar el mensaje.
 
 solpbc.site.contact.contactsolpbc = contacto — sol pbc
 
@@ -417,7 +417,7 @@ solpbc.site.home.foundedjeremiemiller = fundada por jeremie miller
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = fundada y operada únicamente por [1]jeremie miller[/1]
 
-solpbc.site.home.founderstewardship = custodia del fundador
+solpbc.site.home.founderstewardship = mandato del fundador
 
 solpbc.site.home.governancecommitments = compromisos de gobernanza
 
