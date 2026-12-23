@@ -18,6 +18,7 @@ const LOCALES = {
   "hi": { bundleLocale: "hi", cardinal: "one-zero" },
   "zh-Hans": { bundleLocale: "zh", cardinal: "other" },
   "fr": { bundleLocale: "fr", cardinal: "one-zero-many" },
+  "pt-BR": { bundleLocale: "pt-BR", cardinal: "one-zero-many" },
 };
 
 const CATEGORIES = {
@@ -1767,6 +1768,13 @@ function matchSingleLocale(rawTag, compiled, state) {
   if (sibling) {
     const target = compiled.byLower.get(sibling);
     if (target) return target;
+  }
+
+  // Brazilian Portuguese is the only Portuguese we write, so every Latin-script
+  // Portuguese preference reads it unless a closer catalog is packaged.
+  if (lang === "pt" && maxScript === "latn") {
+    const brazilian = compiled.byLower.get("pt-br");
+    if (brazilian) return brazilian;
   }
 
   if (lang === "en" && maxScript === "latn") {

@@ -11,6 +11,7 @@ const AUTONYMS = {
   hi: 'हिन्दी',
   it: 'italiano',
   my: 'မြန်မာ',
+  'pt-BR': 'português (Brasil)',
   te: 'తెలుగు',
   th: 'ไทย',
   'zh-Hans': '中文（简体）',
@@ -29,6 +30,8 @@ export function htmlLang(locale) {
 export function hreflangFor(locale) {
   if (locale === SOURCE_LOCALE) return 'en';
   if (locale === 'es-419') return 'es';
+  // The one Portuguese edition serves Portuguese searches from any region.
+  if (locale === 'pt-BR') return 'pt';
   return locale;
 }
 

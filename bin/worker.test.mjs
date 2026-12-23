@@ -103,8 +103,10 @@ test('shared negotiator handles site Accept-Language cases', () => {
   }
 
   // No unapproved sibling fallback for future region-qualified catalogs.
-  assert.equal(negotiateAcceptLanguage('pt-PT', ['en-US', 'pt-BR']), 'en-US');
-  assert.equal(negotiateAcceptLanguage('pt', ['en-US', 'pt-BR']), 'en-US');
+  for (const tag of ['pt', 'pt-PT', 'pt-AO', 'pt-PT,en;q=0.8']) {
+    assert.equal(negotiateAcceptLanguage(tag, ['en-US', 'pt-BR']), 'pt-BR', tag);
+  }
+  assert.equal(negotiateAcceptLanguage('pt-Cyrl', ['en-US', 'pt-BR']), 'en-US');
   assert.equal(negotiateAcceptLanguage('pt-BR', ['en-US', 'pt-BR']), 'pt-BR');
 
   // Even if literal 'zh' were packaged, Traditional Chinese blocks trailing bare 'zh'.
@@ -123,6 +125,7 @@ test('locale metadata mappings follow URL, HTML and hreflang rules', () => {
   assert.equal(htmlLang('es-419'), 'es-419');
   assert.equal(hreflangFor('en-US'), 'en');
   assert.equal(hreflangFor('es-419'), 'es');
+  assert.equal(hreflangFor('pt-BR'), 'pt');
   assert.equal(hreflangFor('zh-Hans'), 'zh-Hans');
   assert.equal(dirFor('en-US'), 'ltr');
   assert.equal(dirFor('th'), 'ltr');
