@@ -2,7 +2,7 @@ solpbc.site.brands.badgelabelsbodytext = rótulos de badge, corpo do texto
 
 solpbc.site.brands.badgesocialopensource = badge-social-open-source
 
-solpbc.site.brands.badgetextmarkdark = texto do badge, marca no escuro
+solpbc.site.brands.badgetextmarkdark = texto do badge, marca em fundo escuro
 
 solpbc.site.brands.badgevitenabled = badge-vit-enabled
 
@@ -18,7 +18,7 @@ solpbc.site.brands.brands = marcas
 
 solpbc.site.brands.brandsolpbc = marca — sol pbc
 
-solpbc.site.brands.callaction = chamada
+solpbc.site.brands.callaction = chamada para ação
 
 solpbc.site.brands.clearspace8 = área de respiro 8%
 
@@ -26,11 +26,11 @@ solpbc.site.brands.clearspacedotwidth = área de respiro = largura do ponto
 
 solpbc.site.brands.clearspaceminimumsize = área de respiro e tamanho mínimo
 
-solpbc.site.brands.coloreddarkbackgroundsshownvitgreen = para fundos coloridos / escuros — mostrado no verde vit
+solpbc.site.brands.coloreddarkbackgroundsshownvitgreen = para fundos coloridos / escuros — mostrado sobre verde vit
 
 solpbc.site.brands.colors = cores
 
-solpbc.site.brands.companymarkfullcolorlight = marca da empresa, cor cheia — no claro
+solpbc.site.brands.companymarkfullcolorlight = marca da empresa, colorida — em fundo claro
 
 solpbc.site.brands.constvitmarkvv = { $tok }
 
@@ -56,7 +56,7 @@ solpbc.site.brands.copysvg = { $state ->
     [manual] selecionar e copiar
 }
 
-solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = copiar { $mark1 } copia a cadeia literal de dois pontos de código { $mark1 } (U+0076 U+0307). copiar constante copia o texto literal: [1]const VIT_MARK = '{ $mark1 }';[/1]
+solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = copiar { $mark1 } copia a string literal de dois pontos de código { $mark1 } (U+0076 U+0307). copiar constante copia o texto literal: [1]const VIT_MARK = '{ $mark1 }';[/1]
 
 solpbc.site.brands.copyvitmark = { $state ->
    *[idle] copiar { $mark }
@@ -68,17 +68,17 @@ solpbc.site.brands.darkbackgrounds = para fundos escuros
 
 solpbc.site.brands.darkmodehover = modo escuro / hover
 
-solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = definido em hexadecimal, digital primeiro — sem Pantone, de propósito (vit vive em terminais e readmes).
+solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = definido em hexadecimal, pensado primeiro para o digital — sem Pantone, de propósito (vit vive em terminais e readmes).
 
-solpbc.site.brands.diecutstickernearblack = adesivo recortado — no quase preto
+solpbc.site.brands.diecutstickernearblack = adesivo recortado — sobre fundo quase preto
 
-solpbc.site.brands.diecutstickeropensourceissocialwhite = adesivo recortado — “open source é social”, no branco
+solpbc.site.brands.diecutstickeropensourceissocialwhite = adesivo recortado — “open source é social”, sobre fundo branco
 
 solpbc.site.brands.dodont = faça · não faça
 
 solpbc.site.brands.dontboxed = não faça: em caixa
 
-solpbc.site.brands.donteffected = não faça: com efeito
+solpbc.site.brands.donteffected = não faça: com efeitos
 
 solpbc.site.brands.dontmodifymarksnorecoloringexceptaccessibilit = não modifique as marcas — sem recolorir (exceto a regra de acessibilidade acima), sem esticar, sem girar e sem acrescentar efeitos
 
@@ -100,13 +100,13 @@ solpbc.site.brands.download = baixar
 
 solpbc.site.brands.downloadallsolpbceveryvariantfullsize = [1]baixar tudo de sol pbc[/1] — cada variante, a escala inteira de tamanhos, svg + png + pdf.
 
-solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]baixar tudo de vit[/1] — marcas, wordmark, badges, a escala inteira de tamanhos, svg + png + pdf.
+solpbc.site.brands.downloadallvitmarkswordmarkbadgesfullsize = [1]baixar tudo do vit[/1] — marcas, wordmark, badges, a escala inteira de tamanhos, svg + png + pdf.
 
 solpbc.site.brands.downloadeverything = baixar tudo
 
-solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]baixar tudo[/1]: cada elemento gráfico de sol pbc e de vit num zip só. os do solstone estão em [2]solstone.app/brand[/2].
+solpbc.site.brands.downloadeverythingeverysolpbcandvitasset = [1]baixar tudo[/1]: cada recurso gráfico de sol pbc e do vit num zip só. os do solstone estão em [2]solstone.app/brand[/2].
 
-solpbc.site.brands.effected = com efeito
+solpbc.site.brands.effected = com efeitos
 
 solpbc.site.brands.enabled = ativado
 
@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = degradê
 
 solpbc.site.brands.hex = hexadecimal
 
-solpbc.site.brands.highcontrasttextwhite = alto contraste / texto no branco
+solpbc.site.brands.highcontrasttextwhite = alto contraste / texto em fundo branco
 
 solpbc.site.brands.iconbadge = badge de ícone
 
@@ -136,17 +136,17 @@ solpbc.site.brands.lightergreendarkbackgrounds = o verde mais claro — para fun
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = logotipos, cores e palavras para sol pbc e vit, e um link para a página de marca do solstone. pode usar, sem conta e sem e-mail pedindo permissão. esta página não carrega nada do servidor de mais ninguém.
 
-solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = logotipos, cores e palavras para sol pbc e vit. sem conta, sem rastreamento, sem pedidos a terceiros. abra as ferramentas de desenvolvedor e confira.
+solpbc.site.brands.logoscolorsandwordsforsolpbcandvitno = logotipos, cores e palavras para sol pbc e vit. sem conta, sem rastreamento, sem solicitações a terceiros. abra as ferramentas de desenvolvedor e confira.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitso = logotipos, cores e palavras para sol pbc e vit. o solstone tem a própria página de marca em [1]solstone.app/brand[/1]. leve o que precisar: para a imprensa, para escrever sobre nós, para mostrar que o seu projeto funciona com as nossas ferramentas. sem conta, sem formulário, sem e-mail pedindo permissão.
 
 solpbc.site.brands.logoswordmarks = logotipos e wordmarks
 
-solpbc.site.brands.markfullcolorlight = a marca, cor cheia — no claro
+solpbc.site.brands.markfullcolorlight = a marca, colorida — em fundo claro
 
 solpbc.site.brands.markissunringnamesetinsideit = a marca é um anel de sol com o nome dentro. o anel é aberto de propósito — respira em qualquer fundo em vez de ficar numa caixa. o laranja tem dois valores, não um: passamos para um laranja mais escuro sempre que o mais claro ficaria abaixo do contraste de acessibilidade, inclusive no nosso fundo mais comum. essa regra não é opcional. o valor da marca é a confiança, e a confiança cai no momento em que a própria superfície da marca falha com quem tenta lê-la.
 
-solpbc.site.brands.markisvreadsasoneword = a marca É o v — lê-se como uma palavra
+solpbc.site.brands.markisvreadsasoneword = a marca É o v — lê-se como uma palavra só
 
 solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = mínimo de 16 px (só a marca). área de respiro: pelo menos a largura do ponto em todos os lados.
 
@@ -200,7 +200,7 @@ solpbc.site.brands.png512 = png 512
 
 solpbc.site.brands.primarymarkbadgesaccents = primária — marca, badges, acentos
 
-solpbc.site.brands.primarymarklight = marca primária — no claro
+solpbc.site.brands.primarymarklight = marca primária — em fundo claro
 
 solpbc.site.brands.proportionchanged = proportion-changed
 
@@ -258,25 +258,25 @@ solpbc.site.brands.svg = svg
 
 solpbc.site.brands.tagline = slogan
 
-solpbc.site.brands.textwhiteusevitgreendeep059669brighter = para texto no branco, use o verde vit profundo ({ $hex1 }) — os verdes mais claros são para marcas e preenchimentos, não para o corpo do texto.
+solpbc.site.brands.textwhiteusevitgreendeep059669brighter = para texto em fundo branco, use o verde vit profundo ({ $hex1 }) — os verdes mais claros são para marcas e preenchimentos, não para o corpo do texto.
 
-solpbc.site.brands.thatswholestanceitssamestance = é essa a postura inteira, e é a mesma postura do produto: uma página de marca em que você pode abrir as ferramentas de desenvolvedor e não encontrar nada. sem conta, sem rastreamento, sem cookies, sem analytics, sem nada de terceiros. preferimos merecer isso a medir.
+solpbc.site.brands.thatswholestanceitssamestance = é essa a postura inteira, e é a mesma postura do produto: uma página de marca em que você pode abrir as ferramentas de desenvolvedor e não encontrar nada. sem conta, sem rastreamento, sem cookies, sem estatísticas de visita, sem nada de terceiros. preferimos merecer isso a medir.
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = o wordmark da empresa compartilha os feixes, o anel e a paleta do solstone (dourado [1]#FFCC33[/1], laranja [2]#E8913A[/2]), com uma diferença: o anel é mais largo, para caber o glifo de três letras. a paleta completa está na [3]página de marca do solstone[/3].
 
-solpbc.site.brands.theseassetsarefreeusepresswritingabout = estes elementos gráficos podem ser usados — para a imprensa, para escrever sobre nós, para integrações e para mostrar que um projeto funciona com o solstone ou com o vit. sem conta, sem formulário, sem e-mail pedindo permissão. leve o que precisar.
+solpbc.site.brands.theseassetsarefreeusepresswritingabout = estes elementos gráficos são de uso livre — para a imprensa, para escrever sobre nós, para integrações e para mostrar que um projeto funciona com o solstone ou com o vit. sem conta, sem formulário, sem e-mail pedindo permissão. leve o que precisar.
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = a marca do solstone, as composições da marca, o ícone do app, as cores e os arquivos para baixar estão no próprio site do solstone: [1]solstone.app/brand[/1]. a história do desenho da marca também está lá: [2]solstone.app/brand/logo[/2].
 
-solpbc.site.brands.thispageloadsnothinganyoneelsesserver = esta página não carrega nada do servidor de mais ninguém: sem fontes de terceiros, sem analytics, sem rastreamento, sem cookies. abra as ferramentas de desenvolvedor e confira. é esse o ponto.
+solpbc.site.brands.thispageloadsnothinganyoneelsesserver = esta página não carrega nada do servidor de mais ninguém: sem fontes de terceiros, sem estatísticas de visita, sem rastreamento, sem cookies. abra as ferramentas de desenvolvedor e confira. é esse o ponto.
 
-solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = dois tipos: [1]comfortaa[/1] para destaque, [2]inter[/2] para texto. os dois são open source e auto-hospedados — esta página os serve a partir de { $dom1 }, e não de uma CDN de fontes. sem complexidade de licença, sem pedido a terceiros, nada entra em contato com o fabricante quando você carrega a página.
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = duas fontes tipográficas: [1]comfortaa[/1] para destaque, [2]inter[/2] para texto. as duas são open source e auto-hospedadas — esta página as serve a partir de { $dom1 }, e não de uma CDN de fontes. sem complexidade de licença, sem solicitações a terceiros, nada entra em contato com o fabricante quando você carrega a página.
 
 solpbc.site.brands.use = uso
 
-solpbc.site.brands.using = usando
+solpbc.site.brands.using = uso
 
-solpbc.site.brands.usingthese = usando estes
+solpbc.site.brands.usingthese = como usar estes elementos
 
 solpbc.site.brands.v = { $tok }
 
@@ -318,13 +318,13 @@ solpbc.site.brands.vitmarkdarkbackground = marca vit, fundo escuro
 
 solpbc.site.brands.vitmarkdarkbackground2 = vit-mark, fundo escuro
 
-solpbc.site.brands.vitmarkislowercasevdotaboveit = a marca vit é um v minúsculo com um ponto acima. o ponto é uma pessoa — um nó, algo vivo e social, não um glifo de empresa. as formas das letras são arredondadas de propósito: amigáveis, não precisas. vit usa as fontes do seu sistema em todo lugar, sem um tipo próprio — deve parecer parte da sua máquina, não um produto anunciado para você. também existe uma versão em texto da marca, { $mark1 }, para terminais e readmes, porque vit vive onde quem desenvolve trabalha.
+solpbc.site.brands.vitmarkislowercasevdotaboveit = a marca vit é um v minúsculo com um ponto acima. o ponto é uma pessoa — um nó, algo vivo e social, não um glifo de empresa. as formas das letras são arredondadas de propósito: amigáveis, não precisas. vit usa as fontes do seu sistema em todo lugar, sem fonte tipográfica própria — deve parecer parte da sua máquina, não um produto anunciado para você. também existe uma versão em texto da marca, { $mark1 }, para terminais e readmes, porque vit vive onde quem desenvolve trabalha.
 
 solpbc.site.brands.vitmarkwhite = marca vit, branco
 
 solpbc.site.brands.vitmarkwhite2 = vit-mark, branco
 
-solpbc.site.brands.vitmarkwhitevitgreen = vit-mark, branco — no verde vit
+solpbc.site.brands.vitmarkwhitevitgreen = vit-mark, branco — sobre verde vit
 
 solpbc.site.brands.vitopensourceissocial = vit — open source é social
 
@@ -346,7 +346,7 @@ solpbc.site.brands.white = branco
 
 solpbc.site.brands.why = o porquê
 
-solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = o wordmark sobre o slogan, num adesivo recortado quadrado — cantos arredondados, transparente fora do corte, para brindes e notebooks. duas variações de cor, mostradas num xadrez para o recorte aparecer.
+solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = o wordmark sobre o slogan, num adesivo recortado quadrado — cantos arredondados, transparente fora do corte, para brindes e notebooks. duas variações de cor, mostradas sobre um fundo quadriculado para o recorte aparecer.
 
 solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = na escrita: [1]extro[/1] é sempre minúsculo, também em títulos e no começo de uma frase; nunca Extro ou EXTRO.
 
@@ -401,9 +401,9 @@ solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc não rastreia você, n�
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = obrigado por escrever. jer vai responder a você.
 
-solpbc.site.contact.thatdidntsendpleasetryagainor = não foi possível enviar. tente novamente, ou escreva para jer em solpbc dot org.
+solpbc.site.contact.thatdidntsendpleasetryagainor = não foi possível enviar. tente novamente, ou escreva para jer arroba solpbc ponto org.
 
-solpbc.site.contact.whatsyourmind = o que você quer dizer? [1]*[/1]
+solpbc.site.contact.whatsyourmind = no que você está pensando? [1]*[/1]
 
 solpbc.site.contact.youremail = seu e-mail [1]*[/1]
 
@@ -437,7 +437,7 @@ solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · 
 
 solpbc.site.home.publicbenefitcorporationbindingchartercovenants = uma public benefit corporation (forma societária de benefício público no Colorado) com compromissos vinculantes da carta: os seus dados nunca são vendidos; qualquer aquisição é condicional a que o sucessor preserve estas proteções. ferramentas de IA open source, que põem a privacidade na frente.
 
-solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]ler os articles of incorporation (documento constitutivo da sociedade no Colorado)[/1] · [2]ler os bylaws (regimento interno da sociedade)[/2] · [3]articles alterados e consolidados (PDF, 2026-05-01)[/3] · [4]protocolo original de constituição (PDF, 2026-01-01)[/4]
+solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]ler os articles of incorporation (documento constitutivo da sociedade no Colorado)[/1] · [2]ler os bylaws (regimento interno da sociedade)[/2] · [3]articles alterados e consolidados (PDF, 2026-05-01)[/3] · [4]registro original de constituição (PDF, 2026-01-01)[/4]
 
 solpbc.site.home.readourblog = ler o nosso blog →
 
