@@ -405,13 +405,13 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = il tuo messaggio è stato inv
 
 solpbc.site.contact.yourname = il tuo nome
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = dopo che jer cessa di ricoprire la carica di direttore, i patti si possono modificare solo per rafforzare queste protezioni. gli emendamenti che indeboliscono sono preclusi per sempre.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = dopo che jer avrà cessato di ricoprire la carica di amministratore, i patti si potranno modificare solo per rafforzare queste protezioni. le modifiche che le indeboliscono saranno precluse per sempre.
 
 solpbc.site.home.anymergeracquisitionortransfercontroliscondit = qualsiasi fusione, acquisizione o trasferimento del controllo ha una condizione: il successore deve essere legalmente vincolato a preservare uno scopo di beneficio sostanzialmente equivalente e deve assumere patti non meno protettivi di quelli in article 8 degli articles of incorporation (documento di costituzione in Colorado) di sol pbc. l'acquisizione da parte di un soggetto che non sia vincolato da queste protezioni non è consentita.
 
 solpbc.site.home.continuitybeyondfounder = continuità oltre il fondatore
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = durante la custodia di jer come direttore, i patti dell'azienda non si possono modificare senza il consenso personale e scritto di jer — un diritto che non può essere delegato.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = durante il mandato di jer come amministratore, i patti dell'azienda non si possono modificare senza il consenso personale e scritto di jer — un diritto che non può essere delegato.
 
 solpbc.site.home.foundedjeremiemiller = fondata da jeremie miller
 
@@ -421,7 +421,7 @@ solpbc.site.home.founderstewardship = custodia del fondatore
 
 solpbc.site.home.governancecommitments = impegni di governance
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer cessa di ricoprire la carica di direttore, il posto vacante che ne risulta nel consiglio viene coperto da un designatore del successore indicato negli articles of incorporation (documento di costituzione di sol pbc in Colorado) (inizialmente il nostro consulente esterno, ramon rhymes), che sceglie un direttore impegnato verso lo stesso scopo di beneficio e gli stessi patti vincolanti.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer cessa di ricoprire la carica di amministratore, la persona incaricata di designare il suo successore, indicata negli articles of incorporation (documento di costituzione di sol pbc in Colorado) e che inizialmente è il nostro legale esterno, ramon rhymes, assegna il posto rimasto vacante nel consiglio di amministrazione scegliendo un amministratore impegnato a perseguire lo stesso scopo di beneficio pubblico e a rispettare gli stessi patti vincolanti.
 
 solpbc.site.home.missionalignedsuccessorsonly = solo successori allineati alla missione
 

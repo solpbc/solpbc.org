@@ -428,7 +428,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = Gründ
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = Governance-Zusagen
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = wenn jer nicht mehr als Direktor amtiert, wird die dadurch entstehende Vakanz im Vorstand von einem successor designator besetzt, der in den articles of incorporation benannt ist (zunächst unser externer Anwalt, ramon rhymes) und der einen Direktor auswählt, der demselben Nutzenzweck und denselben bindenden Verpflichtungen verpflichtet ist.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = wenn jer nicht mehr als Direktor amtiert, wählt die Person, die in den articles of incorporation (Gründungsurkunde) für die Bestimmung seiner Nachfolge benannt ist (zunächst unser externer Anwalt, ramon rhymes), für den frei gewordenen Sitz im Verwaltungsrat einen Direktor aus, der sich demselben öffentlichen Nutzenzweck und denselben bindenden Verpflichtungen verschrieben hat.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = nur an der Mission ausgerichtete Rechtsnachfolger
 
@@ -448,7 +448,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = sol pbc-Logo
 
 m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc — eine public benefit corporation, die digitale Selbstbestimmung voranbringt. bindende Verpflichtungen der Unternehmensverfassung schützen deine Daten. quelloffene KI-Werkzeuge, Datenschutz zuerst. gegründet von jeremie miller, Urheber von XMPP.
 
-m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc wird deine Daten nie verkaufen, lizenzieren, unterlizenzieren oder vermieten, einschließlich anonymisierter, zusammengefasster oder de-identifizierter Daten. Punkt.
+m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc wird deine Daten nie verkaufen, lizenzieren, unterlizenzieren oder vermieten, einschließlich anonymisierter, aggregierter oder de-identifizierter Daten. Punkt.
 
 m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] ist eine persönliche Journal-Plattform. die solstone-App nimmt entgegen, was du mit ihr teilst, deine E-Mails eingeschlossen, und alles davon geht in dein Journal, ein quelloffenes Gedächtnis, lokal zuerst, von dem aus die Agenten, die du nutzt, arbeiten können. dein Journal ist immer privat, nur deins.
 

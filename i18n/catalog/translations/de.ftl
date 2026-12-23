@@ -421,7 +421,7 @@ solpbc.site.home.founderstewardship = Gründer-Verwaltung
 
 solpbc.site.home.governancecommitments = Governance-Zusagen
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = wenn jer nicht mehr als Direktor amtiert, wird die dadurch entstehende Vakanz im Vorstand von einem successor designator besetzt, der in den articles of incorporation benannt ist (zunächst unser externer Anwalt, ramon rhymes) und der einen Direktor auswählt, der demselben Nutzenzweck und denselben bindenden Verpflichtungen verpflichtet ist.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = wenn jer nicht mehr als Direktor amtiert, wählt die Person, die in den articles of incorporation (Gründungsurkunde) für die Bestimmung seiner Nachfolge benannt ist (zunächst unser externer Anwalt, ramon rhymes), für den frei gewordenen Sitz im Verwaltungsrat einen Direktor aus, der sich demselben öffentlichen Nutzenzweck und denselben bindenden Verpflichtungen verschrieben hat.
 
 solpbc.site.home.missionalignedsuccessorsonly = nur an der Mission ausgerichtete Rechtsnachfolger
 
@@ -441,7 +441,7 @@ solpbc.site.home.solpbclogo = sol pbc-Logo
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — eine public benefit corporation, die digitale Selbstbestimmung voranbringt. bindende Verpflichtungen der Unternehmensverfassung schützen deine Daten. quelloffene KI-Werkzeuge, Datenschutz zuerst. gegründet von jeremie miller, Urheber von XMPP.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc wird deine Daten nie verkaufen, lizenzieren, unterlizenzieren oder vermieten, einschließlich anonymisierter, zusammengefasster oder de-identifizierter Daten. Punkt.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc wird deine Daten nie verkaufen, lizenzieren, unterlizenzieren oder vermieten, einschließlich anonymisierter, aggregierter oder de-identifizierter Daten. Punkt.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] ist eine persönliche Journal-Plattform. die solstone-App nimmt entgegen, was du mit ihr teilst, deine E-Mails eingeschlossen, und alles davon geht in dein Journal, ein quelloffenes Gedächtnis, lokal zuerst, von dem aus die Agenten, die du nutzt, arbeiten können. dein Journal ist immer privat, nur deins.
 

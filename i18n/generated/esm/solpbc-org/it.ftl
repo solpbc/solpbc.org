@@ -412,13 +412,13 @@ m736f6c7062632e736974652e636f6e746163742e796f75726d6573736167656861736265656e736
 
 m736f6c7062632e736974652e636f6e746163742e796f75726e616d65 = il tuo nome
 
-m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = dopo che jer cessa di ricoprire la carica di direttore, i patti si possono modificare solo per rafforzare queste protezioni. gli emendamenti che indeboliscono sono preclusi per sempre.
+m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = dopo che jer avrà cessato di ricoprire la carica di amministratore, i patti si potranno modificare solo per rafforzare queste protezioni. le modifiche che le indeboliscono saranno precluse per sempre.
 
 m736f6c7062632e736974652e686f6d652e616e796d65726765726163717569736974696f6e6f727472616e73666572636f6e74726f6c6973636f6e646974 = qualsiasi fusione, acquisizione o trasferimento del controllo ha una condizione: il successore deve essere legalmente vincolato a preservare uno scopo di beneficio sostanzialmente equivalente e deve assumere patti non meno protettivi di quelli in article 8 degli articles of incorporation (documento di costituzione in Colorado) di sol pbc. l'acquisizione da parte di un soggetto che non sia vincolato da queste protezioni non è consentita.
 
 m736f6c7062632e736974652e686f6d652e636f6e74696e756974796265796f6e64666f756e646572 = continuità oltre il fondatore
 
-m736f6c7062632e736974652e686f6d652e647572696e676a657273737465776172647368697061736469726563746f72636f6d70616e7973 = durante la custodia di jer come direttore, i patti dell'azienda non si possono modificare senza il consenso personale e scritto di jer — un diritto che non può essere delegato.
+m736f6c7062632e736974652e686f6d652e647572696e676a657273737465776172647368697061736469726563746f72636f6d70616e7973 = durante il mandato di jer come amministratore, i patti dell'azienda non si possono modificare senza il consenso personale e scritto di jer — un diritto che non può essere delegato.
 
 m736f6c7062632e736974652e686f6d652e666f756e6465646a6572656d69656d696c6c6572 = fondata da jeremie miller
 
@@ -428,7 +428,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = custod
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = impegni di governance
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = se jer cessa di ricoprire la carica di direttore, il posto vacante che ne risulta nel consiglio viene coperto da un designatore del successore indicato negli articles of incorporation (documento di costituzione di sol pbc in Colorado) (inizialmente il nostro consulente esterno, ramon rhymes), che sceglie un direttore impegnato verso lo stesso scopo di beneficio e gli stessi patti vincolanti.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = se jer cessa di ricoprire la carica di amministratore, la persona incaricata di designare il suo successore, indicata negli articles of incorporation (documento di costituzione di sol pbc in Colorado) e che inizialmente è il nostro legale esterno, ramon rhymes, assegna il posto rimasto vacante nel consiglio di amministrazione scegliendo un amministratore impegnato a perseguire lo stesso scopo di beneficio pubblico e a rispettare gli stessi patti vincolanti.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = solo successori allineati alla missione
 

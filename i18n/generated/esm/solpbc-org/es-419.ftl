@@ -428,7 +428,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = custod
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = compromisos de gobernanza
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = si jer deja de ser director, la vacante en la junta directiva la cubre un designador del sucesor nombrado en los articles of incorporation (documento constitutivo en Colorado) (al inicio, nuestro abogado externo, ramon rhymes), que elige a quien dirija con el compromiso de mantener el mismo propósito de beneficio y los mismos convenios vinculantes.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = si jer deja de ser director, la persona encargada de designar a su sucesor, nombrada en los articles of incorporation (documento constitutivo en Colorado) y que al inicio es nuestro abogado externo, ramon rhymes, cubre la vacante en la junta directiva eligiendo a un director comprometido con el mismo propósito de beneficio público y los mismos convenios vinculantes.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = solo sucesores alineados con la misión
 

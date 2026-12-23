@@ -421,7 +421,7 @@ solpbc.site.home.founderstewardship = custodia del fundador
 
 solpbc.site.home.governancecommitments = compromisos de gobernanza
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = si jer deja de ser director, la vacante en la junta directiva la cubre un designador del sucesor nombrado en los articles of incorporation (documento constitutivo en Colorado) (al inicio, nuestro abogado externo, ramon rhymes), que elige a quien dirija con el compromiso de mantener el mismo propósito de beneficio y los mismos convenios vinculantes.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = si jer deja de ser director, la persona encargada de designar a su sucesor, nombrada en los articles of incorporation (documento constitutivo en Colorado) y que al inicio es nuestro abogado externo, ramon rhymes, cubre la vacante en la junta directiva eligiendo a un director comprometido con el mismo propósito de beneficio público y los mismos convenios vinculantes.
 
 solpbc.site.home.missionalignedsuccessorsonly = solo sucesores alineados con la misión
 
