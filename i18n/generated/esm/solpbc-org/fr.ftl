@@ -146,7 +146,7 @@ m736f6c7062632e736974652e6272616e64732e6d61726b66756c6c636f6c6f726c69676874 = le
 
 m736f6c7062632e736974652e6272616e64732e6d61726b697373756e72696e676e616d65736574696e736964656974 = le symbole est un anneau solaire qui entoure le nom. l’anneau est ouvert par choix : il respire sur tous les fonds sans cadre. l’orange a deux valeurs, pas une seule. on passe à un orange plus foncé quand le plus vif n’offre pas un contraste accessible, y compris sur notre fond le plus courant. cette règle est obligatoire. notre marque repose sur la confiance, et on la perd dès que la surface de la marque elle-même ne se lit plus pour les gens qui essaient de la lire.
 
-m736f6c7062632e736974652e6272616e64732e6d61726b697376726561647361736f6e65776f7264 = le signe graphique EST le v — le tout se lit comme un seul mot
+m736f6c7062632e736974652e6272616e64732e6d61726b697376726561647361736f6e65776f7264 = le symbole EST le v — le tout se lit comme un seul mot
 
 m736f6c7062632e736974652e6272616e64732e6d696e696d756d313670786d61726b6f6e6c79636c65617273706163656c656173747769647468 = 16 px minimum (symbole seul). marge d’au moins la largeur du point de chaque côté.
 

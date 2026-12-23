@@ -146,7 +146,7 @@ solpbc.site.brands.markfullcolorlight = le symbole, en couleurs — sur fond cla
 
 solpbc.site.brands.markissunringnamesetinsideit = le symbole est un anneau solaire qui entoure le nom. l’anneau est ouvert par choix : il respire sur tous les fonds sans cadre. l’orange a deux valeurs, pas une seule. on passe à un orange plus foncé quand le plus vif n’offre pas un contraste accessible, y compris sur notre fond le plus courant. cette règle est obligatoire. notre marque repose sur la confiance, et on la perd dès que la surface de la marque elle-même ne se lit plus pour les gens qui essaient de la lire.
 
-solpbc.site.brands.markisvreadsasoneword = le signe graphique EST le v — le tout se lit comme un seul mot
+solpbc.site.brands.markisvreadsasoneword = le symbole EST le v — le tout se lit comme un seul mot
 
 solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = 16 px minimum (symbole seul). marge d’au moins la largeur du point de chaque côté.
 

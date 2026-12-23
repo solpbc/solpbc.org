@@ -450,7 +450,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f727
 
 m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc nunca venderá, licenciará, sublicenciará ni arrendará tus datos, incluidos los datos anonimizados, agregados o desidentificados. punto.
 
-m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] es una plataforma de diario personal. la app de solstone recibe lo que compartes con ella, incluidos tus correos, y todo eso va a tu diario, una memoria de código abierto y local primero con la que pueden trabajar los agentes que usas. tu diario es siempre privado, solo tuyo.
+m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] es una plataforma de diario personal. la app de solstone recibe lo que compartes con ella, incluidos tus correos, y todo eso va a tu diario, una memoria de código abierto que funciona principalmente en tu dispositivo, con la que pueden trabajar los agentes que usas. tu diario es siempre privado, solo tuyo.
 
 m736f6c7062632e736974652e686f6d652e73706563696669637075626c696362656e65666974707572706f7365636f72706f726174696f6e6973616476616e = el propósito específico de beneficio público de la corporación es avanzar la [1]autodeterminación digital[/1] al proporcionar herramientas y servicios de [2]código abierto[/2] que [3]respetan la privacidad[/3] y que permiten a las personas recoger directamente sus [4]datos personales[/4] y obtener información de ellos.
 
