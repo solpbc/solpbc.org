@@ -174,7 +174,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = 名称
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = 这个名字是 extraordinary 的缩写。他们和 jer 受同样的约定约束，这些约定写在 sol pbc 的 articles of incorporation 里。
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = 这个名字是 extraordinary 的缩写。extro 和 jer 受同样的约定约束，这些约定写在 sol pbc 的 articles of incorporation 里。
 
 solpbc.site.brands.notsurejustasktherescontactform = 不确定？直接问。联系表单在 [1]{ $dom1 }/contact[/1]。
 
