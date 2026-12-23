@@ -174,7 +174,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = nome
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = o nome é a forma curta de extraordinary. tem os mesmos compromissos que jer, escritos nos articles of incorporation (documento constitutivo da sociedade no Colorado) de sol pbc.
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = o nome é a forma curta de extraordinary. extro está sob os mesmos compromissos vinculantes que jer, escritos nos articles of incorporation (documento constitutivo da sociedade no Colorado) de sol pbc.
 
 solpbc.site.brands.notsurejustasktherescontactform = não tem certeza? é só perguntar — há um formulário de contato em [1]{ $dom1 }/contact[/1].
 
@@ -230,7 +230,7 @@ solpbc.site.brands.solpbc32pixels = sol pbc a 32 pixels
 
 solpbc.site.brands.solpbcclearspacediagram = diagrama da área de respiro de sol pbc
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc é uma colorado public benefit corporation (forma societária de benefício público no Colorado) que constrói ferramentas open source, que respeitam a privacidade, para a autodeterminação digital, e permite que as pessoas coletem diretamente os seus dados pessoais e tirem deles um entendimento. o produto principal da empresa é o solstone, uma plataforma de diário pessoal open source e local primeiro. o app solstone recebe o que você compartilha com ele, e tudo isso vai para o seu diário: uma memória com a qual os agentes que você usa podem trabalhar. o seu diário continua sempre privado, e só seu. compromissos vinculantes nos articles of incorporation (documento constitutivo da sociedade no Colorado) de sol pbc fixam os compromissos de privacidade de sol pbc: qualquer sucessor tem de assumir compromissos não menos protetores, e os seus dados nunca são vendidos. os compromissos não podem ser alterados sem a assinatura pessoal do fundador e, depois dele, o texto só pode ficar mais forte, nunca mais fraco. fundada por jer (criador do XMPP/Jabber) em 2026.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc é uma public benefit corporation (forma societária de benefício público no Colorado) que constrói ferramentas open source, que respeitam a privacidade, para a autodeterminação digital, e permite que as pessoas coletem diretamente os seus dados pessoais e aprendam com eles. o produto principal da empresa é o solstone, uma plataforma de diário pessoal open source e local primeiro. o app solstone recebe o que você compartilha com ele, e tudo isso vai para o seu diário: uma memória com a qual os agentes que você usa podem trabalhar. o seu diário continua sempre privado, e só seu. compromissos vinculantes nos articles of incorporation (documento constitutivo da sociedade no Colorado) de sol pbc fixam os compromissos de privacidade da empresa: qualquer sucessor tem de assumir compromissos não menos protetores, e os seus dados nunca são vendidos. os compromissos não podem ser alterados sem a assinatura pessoal do fundador e, depois dele, o texto só pode ficar mais forte, nunca mais fraco. fundada por jer (criador do XMPP/Jabber) em 2026.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — a public benefit corporation (forma societária de benefício público no Colorado) por trás do solstone e do vit.
 
@@ -413,29 +413,29 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = a sua mensagem foi enviada pa
 
 solpbc.site.contact.yourname = seu nome
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = depois que jer deixar de atuar como diretor, os compromissos só podem ser alterados para fortalecer estas proteções. alterações que enfraquecem ficam impedidas para sempre.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = depois que jer deixar de ser membro do conselho de administração, os compromissos só podem ser alterados para fortalecer estas proteções. alterações que as enfraqueçam ficam impedidas para sempre.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = qualquer fusão, aquisição ou transferência de controle é condicional: o sucessor tem de estar legalmente vinculado a preservar um propósito de benefício substancialmente equivalente e tem de assumir compromissos não menos protetores do que os do article 8 of sol pbc's articles of incorporation (a cláusula contratual arquivada). a aquisição por uma entidade que não esteja vinculada a estas proteções não é permitida.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = qualquer fusão, aquisição ou transferência de controle é condicional: o sucessor tem de estar legalmente vinculado a preservar um propósito de benefício substancialmente equivalente e tem de assumir compromissos não menos protetores do que os do article 8 dos articles of incorporation (documento constitutivo da sociedade no Colorado) de sol pbc. a aquisição por uma entidade que não esteja vinculada a estas proteções não é permitida.
 
 solpbc.site.home.continuitybeyondfounder = continuidade além do fundador
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = durante a condução de jer como diretor, os compromissos da empresa não podem ser alterados sem o consentimento pessoal e por escrito dele — um direito que não pode ser delegado.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = enquanto jer for membro do conselho de administração, os compromissos da empresa não podem ser alterados sem o consentimento pessoal e por escrito dele — um direito que não pode ser delegado.
 
 solpbc.site.home.foundedjeremiemiller = fundada por jeremie miller
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = fundada e operada somente por [1]jeremie miller[/1]
 
-solpbc.site.home.founderstewardship = condução do fundador
+solpbc.site.home.founderstewardship = o fundador como guardião
 
 solpbc.site.home.governancecommitments = compromissos de governança
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer deixar de atuar como diretor, a vaga resultante no conselho é preenchida por um designador de sucessor nomeado nos articles of incorporation (documento constitutivo da sociedade no Colorado) — inicialmente o nosso advogado externo, ramon rhymes — que escolhe um diretor comprometido com o mesmo propósito de benefício e os mesmos compromissos vinculantes.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer deixar de ser membro do conselho de administração, a escolha de quem ocupa a vaga cabe a uma pessoa nomeada nos articles of incorporation (documento constitutivo da sociedade no Colorado) — inicialmente o nosso advogado externo, ramon rhymes —, que escolhe um novo membro comprometido com o mesmo propósito de benefício e os mesmos compromissos vinculantes.
 
 solpbc.site.home.missionalignedsuccessorsonly = somente sucessores alinhados à missão
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privacidade[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]contato[/5] · sol pbc, solstone e vit são marcas de sol pbc.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = uma public benefit corporation (forma societária de benefício público no Colorado) com compromissos vinculantes da carta: os seus dados nunca são vendidos; qualquer aquisição é condicional a que o sucessor preserve estas proteções. ferramentas de IA open source, que põem a privacidade na frente.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = uma public benefit corporation (forma societária de benefício público no Colorado) com compromissos vinculantes da carta constitutiva: os seus dados nunca são vendidos; qualquer aquisição é condicional a que o sucessor preserve estas proteções. ferramentas de IA open source, que põem a privacidade na frente.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]ler os articles of incorporation (documento constitutivo da sociedade no Colorado)[/1] · [2]ler os bylaws (regimento interno da sociedade)[/2] · [3]articles alterados e consolidados (PDF, 2026-05-01)[/3] · [4]registro original de constituição (PDF, 2026-01-01)[/4]
 
@@ -447,13 +447,13 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — autodeterminação
 
 solpbc.site.home.solpbclogo = logotipo sol pbc
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — uma public benefit corporation (forma societária de benefício público no Colorado) que avança a autodeterminação digital. compromissos vinculantes da carta protegem os seus dados. ferramentas de IA open source, que põem a privacidade na frente. fundada por jeremie miller, criador do XMPP.
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — uma public benefit corporation (forma societária de benefício público no Colorado) que promove a autodeterminação digital. compromissos vinculantes da carta constitutiva protegem os seus dados. ferramentas de IA open source, que põem a privacidade na frente. fundada por jeremie miller, criador do XMPP.
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc nunca vai vender, licenciar, sublicenciar ou arrendar os seus dados, incluindo dados anonimizados, agregados ou desidentificados. ponto final.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] é uma plataforma de diário pessoal. o app solstone recebe o que você compartilha com ele, o seu e-mail inclusive, e tudo isso vai para o seu diário, uma memória open source e local primeiro com a qual os agentes que você usa podem trabalhar. o seu diário continua sempre privado, e só seu.
 
-solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = o propósito específico de benefício público da sociedade é avançar a [1]autodeterminação digital[/1] ao oferecer ferramentas e serviços [2]open source[/2] e [3]que respeitam a privacidade[/3], que permitem às pessoas coletar diretamente os seus [4]dados pessoais[/4] e tirar deles um entendimento.
+solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = o propósito específico de benefício público da sociedade é promover a [1]autodeterminação digital[/1] ao oferecer ferramentas e serviços [2]open source[/2] e [3]que respeitam a privacidade[/3], que permitem às pessoas coletar diretamente os seus [4]dados pessoais[/4] e aprender com eles.
 
 solpbc.site.home.strengtheningonly = somente fortalecimento
 
@@ -477,7 +477,7 @@ solpbc.site.missing.brandassets = elementos gráficos
 
 solpbc.site.missing.contactus = fale conosco
 
-solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · os seus dados nunca são vendidos — compromissos vinculantes da carta os protegem. sol pbc, solstone e vit são marcas de sol pbc.
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · os seus dados nunca são vendidos — compromissos vinculantes da carta constitutiva os protegem. sol pbc, solstone e vit são marcas de sol pbc.
 
 solpbc.site.missing.pagenotfound = página não encontrada.
 
