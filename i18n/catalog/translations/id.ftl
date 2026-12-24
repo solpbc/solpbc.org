@@ -182,7 +182,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = nama
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = nama itu adalah kependekan dari extraordinary. extro terikat pada komitmen yang sama dengan jer, yang tertulis di articles of incorporation (dokumen pendirian perusahaan di Colorado) milik sol pbc.
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = nama itu adalah kependekan dari extraordinary. extro terikat pada komitmen yang sama dengan jer. komitmen itu tertulis di articles of incorporation (dokumen pendirian perusahaan di Colorado) milik sol pbc.
 
 solpbc.site.brands.notsurejustasktherescontactform = tidak yakin? tanyakan saja — ada formulir kontak di [1]{ $dom1 }/contact[/1].
 
@@ -238,7 +238,7 @@ solpbc.site.brands.solpbc32pixels = sol pbc pada 32 piksel
 
 solpbc.site.brands.solpbcclearspacediagram = diagram ruang bebas sol pbc
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc adalah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) yang membangun alat sumber terbuka yang menghormati privasi untuk hak menentukan sendiri urusan digital, sehingga setiap orang dapat mengumpulkan dan memperoleh wawasan dari data pribadi mereka secara langsung. produk unggulan perusahaan ini adalah solstone, platform jurnal pribadi sumber terbuka yang mengutamakan lokal. aplikasi solstone menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda: ingatan yang dapat digunakan oleh agen yang Anda pakai, selalu pribadi, hanya milik Anda. komitmen yang mengikat di articles of incorporation (dokumen pendirian perusahaan di Colorado) milik sol pbc mengunci komitmen privasinya: penerus mana pun harus menerima komitmen yang tidak kalah melindunginya, dan data Anda tidak pernah dijual. komitmen ini tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelahnya, bahasanya hanya dapat diperkuat, tidak pernah diperlemah. didirikan oleh jer (pencipta XMPP/Jabber) pada tahun 2026.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc adalah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) yang membangun alat sumber terbuka yang menghormati privasi untuk hak menentukan sendiri urusan digital, sehingga setiap orang dapat secara langsung mengumpulkan data pribadi mereka dan memperoleh wawasan darinya. produk unggulan perusahaan ini adalah solstone, platform jurnal pribadi sumber terbuka yang mengutamakan perangkat lokal (local-first). aplikasi solstone menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda: ingatan yang dapat digunakan oleh agen yang Anda pakai, selalu pribadi, hanya milik Anda. komitmen yang mengikat di articles of incorporation (dokumen pendirian perusahaan di Colorado) milik sol pbc mengunci janji privasinya: penerus mana pun harus mengambil alih komitmen yang perlindungannya tidak kurang dari perlindungan yang diberikan komitmen sol pbc, dan data Anda tidak pernah dijual. komitmen ini tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelah beliau, rumusannya hanya dapat diperkuat, tidak pernah diperlemah. didirikan oleh jer (pencipta XMPP/Jabber) pada tahun 2026.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) di balik solstone dan vit.
 
@@ -405,7 +405,7 @@ solpbc.site.contact.send = { $state ->
     [sending] mengirim…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc tidak melacak Anda, tidak menggunakan analitik, dan mendaftarkan komitmen privasinya ke negara bagian. email Anda sampai kepada kami agar kami dapat membalas Anda. [1]baca kebijakan privasi kami[/1].
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc tidak melacak Anda, tidak menggunakan analitik, dan mencatatkan komitmen privasinya secara resmi pada negara bagian. email Anda sampai kepada kami agar kami dapat membalas Anda. [1]baca kebijakan privasi kami[/1].
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = terima kasih telah menghubungi kami. jer akan membalas Anda.
 
@@ -421,29 +421,29 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = pesan Anda telah dikirim ke s
 
 solpbc.site.contact.yourname = nama Anda
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = setelah jer berhenti menjabat sebagai anggota dewan (board of directors), komitmen tersebut hanya dapat diubah untuk memperkuat perlindungan ini. perubahan yang melemahkan ditutup untuk selamanya.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = setelah jer berhenti menjabat sebagai anggota dewan (board of directors), komitmen tersebut hanya dapat diubah untuk memperkuat perlindungan ini. kemungkinan perubahan yang melemahkan tertutup selamanya.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = setiap merger, akuisisi, atau pengalihan kendali bersifat bersyarat: penerus wajib secara hukum mempertahankan tujuan manfaat yang secara substansial setara dan harus menerima komitmen yang tidak kalah melindunginya dibandingkan komitmen dalam article 8 di articles of incorporation (dokumen pendirian perusahaan di Colorado) milik sol pbc. akuisisi oleh entitas yang tidak terikat oleh perlindungan ini tidak diizinkan.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = setiap merger, akuisisi, atau pengalihan kendali bersifat bersyarat: penerus wajib secara hukum mempertahankan tujuan manfaat yang secara substansial setara dan harus mengambil alih komitmen yang memberikan perlindungan setidaknya setara dengan komitmen dalam article 8 di articles of incorporation (dokumen pendirian perusahaan di Colorado) milik sol pbc. akuisisi oleh entitas yang tidak terikat oleh perlindungan ini tidak diizinkan.
 
 solpbc.site.home.continuitybeyondfounder = keberlanjutan melampaui pendiri
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = selama pengelolaan jer sebagai anggota dewan, komitmen perusahaan tidak dapat diubah tanpa persetujuan tertulis pribadinya — hak yang tidak dapat didelegasikan.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = selama masa jer mengemban amanah sebagai anggota dewan (board of directors), komitmen perusahaan tidak dapat diubah tanpa persetujuan tertulis pribadinya — hak yang tidak dapat didelegasikan.
 
 solpbc.site.home.foundedjeremiemiller = didirikan oleh jeremie miller
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = didirikan dan dioperasikan seorang diri oleh [1]jeremie miller[/1]
 
-solpbc.site.home.founderstewardship = pengelolaan pendiri
+solpbc.site.home.founderstewardship = pendiri sebagai pengemban amanah
 
 solpbc.site.home.governancecommitments = komitmen tata kelola
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jika jer berhenti menjabat sebagai anggota dewan, kekosongan kursi dewan yang timbul diisi oleh penunjuk penerus yang disebutkan dalam articles of incorporation (awalnya penasihat hukum eksternal kami, ramon rhymes), yang memilih anggota dewan yang berkomitmen pada tujuan manfaat yang sama dan komitmen mengikat yang sama.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jika jer berhenti menjabat sebagai anggota dewan, kekosongan kursi dewan yang timbul diisi oleh anggota dewan pilihan pihak yang berwenang menunjuk pengganti. pihak itu disebutkan dalam articles of incorporation (awalnya penasihat hukum eksternal kami, ramon rhymes), dan anggota dewan yang dipilihnya berkomitmen pada tujuan manfaat yang sama dan komitmen mengikat yang sama.
 
 solpbc.site.home.missionalignedsuccessorsonly = hanya penerus yang sejalan dengan misi
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privasi[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]kontak[/5] · sol pbc, solstone, dan vit adalah merek dagang sol pbc.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) dengan komitmen piagam perusahaan yang mengikat: data Anda tidak pernah dijual; setiap akuisisi bersyarat pada penerus yang mempertahankan perlindungan ini. alat AI sumber terbuka yang mengutamakan privasi.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) dengan komitmen mengikat dalam piagam perusahaan: data Anda tidak pernah dijual; setiap akuisisi bersifat bersyarat, yaitu penerus harus mempertahankan seluruh perlindungan ini. alat AI sumber terbuka yang mengutamakan privasi.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]baca articles of incorporation[/1] · [2]baca bylaws (peraturan internal perusahaan)[/2] · [3]amended and restated articles (PDF, 2026-05-01)[/3] · [4]dokumen pendirian awal (PDF, 2026-01-01)[/4]
 
@@ -461,11 +461,11 @@ solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc tidak akan per
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] adalah platform jurnal pribadi. aplikasi solstone menerima apa yang Anda bagikan dengannya, termasuk email Anda, dan semuanya masuk ke jurnal Anda, ingatan sumber terbuka yang mengutamakan lokal dan dapat digunakan oleh agen yang Anda pakai. jurnal Anda selalu pribadi, hanya milik Anda.
 
-solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = tujuan manfaat publik khusus perusahaan ini adalah memajukan [1]hak menentukan sendiri urusan digital[/1] dengan menyediakan alat dan layanan [2]sumber terbuka[/2] [3]yang menghormati privasi[/3] yang memungkinkan setiap orang mengumpulkan dan memperoleh wawasan dari [4]data pribadi[/4] mereka secara langsung.
+solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = tujuan manfaat publik khusus perusahaan ini adalah memajukan [1]hak menentukan sendiri urusan digital[/1] dengan menyediakan alat dan layanan [2]sumber terbuka[/2] [3]yang menghormati privasi[/3] yang memungkinkan setiap orang secara langsung mengumpulkan [4]data pribadi[/4] mereka dan memperoleh wawasan darinya.
 
 solpbc.site.home.strengtheningonly = hanya untuk memperkuat
 
-solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = komitmen ini mengikat secara hukum dan didaftarkan di Secretary of State Colorado.
+solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = komitmen ini mengikat secara hukum dan telah dicatatkan secara resmi pada Secretary of State Colorado.
 
 solpbc.site.home.trysolstone = coba solstone →
 
