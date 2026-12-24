@@ -120,7 +120,7 @@ solpbc.site.brands.ffffff = { $tok }
 
 solpbc.site.brands.flatnogradient = datar (tanpa gradien)
 
-solpbc.site.brands.foundations = dasar merek
+solpbc.site.brands.foundations = fondasi
 
 solpbc.site.brands.gradient = gradien
 
@@ -274,11 +274,11 @@ solpbc.site.brands.theseassetsarefreeusepresswritingabout = aset-aset ini bebas 
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = logo, susunan logo, ikon aplikasi, warna, dan unduhan solstone ada di situs solstone sendiri: [1]solstone.app/brand[/1]. cerita desain logo tersebut juga ada di sana: [2]solstone.app/brand/logo[/2].
 
-solpbc.site.brands.thispageloadsnothinganyoneelsesserver = halaman ini tidak memuat apa pun dari server pihak lain: tanpa font pihak ketiga, tanpa analitik, tanpa pelacakan, tanpa cookie. buka alat pengembang dan periksa sendiri. itulah inti utamanya.
+solpbc.site.brands.thispageloadsnothinganyoneelsesserver = halaman ini tidak memuat apa pun dari server pihak lain: tanpa font pihak ketiga, tanpa analitik, tanpa pelacakan, tanpa cookie. buka alat pengembang dan periksa. itulah inti dari semuanya.
 
 solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = dua font: [1]Comfortaa[/1] untuk judul, [2]Inter[/2] untuk teks. keduanya bersumber terbuka dan di-host sendiri — halaman ini menyajikannya dari { $dom1 }, bukan dari CDN font. tanpa kerumitan lisensi, tanpa permintaan pihak ketiga, tidak ada yang menghubungi pembuatnya saat Anda memuat halaman.
 
-solpbc.site.brands.use = kegunaan
+solpbc.site.brands.use = penggunaan
 
 solpbc.site.brands.using = penggunaan
 
@@ -358,7 +358,7 @@ solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = wordmark di atas t
 
 solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = dalam tulisan: [1]extro[/1] selalu huruf kecil, di judul dan di awal kalimat juga; jangan pernah Extro atau EXTRO.
 
-solpbc.site.chrome.articles = articles
+solpbc.site.chrome.articles = artikel
 
 solpbc.site.chrome.blog = blog
 
