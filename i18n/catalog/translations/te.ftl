@@ -178,7 +178,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = పేరు
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = పేరు extraordinaryకు సంక్షిప్తం. వారు jerతో అదే ఒప్పందాలకు బద్ధంగా ఉంటారు, అవి sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లో రాయబడ్డాయి.
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = పేరు extraordinaryకు సంక్షిప్తం. jer ఏ ఒడంబడికలకు కట్టుబడి ఉన్నారో, వారూ వాటికే కట్టుబడి ఉన్నారు. అవి sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లో రాయబడ్డాయి.
 
 solpbc.site.brands.notsurejustasktherescontactform = తెలియదా? అడగండి — సంప్రదింపు ఫారమ్ [1]{ $dom1 }/contact[/1] వద్ద ఉంది.
 
@@ -234,7 +234,7 @@ solpbc.site.brands.solpbc32pixels = 32 పిక్సెల్‌ల వద్�
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbc క్లియర్‌స్పేస్ డయాగ్రామ్
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ఒక colorado public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). ఇది డిజిటల్ స్వీయ-నిర్ణయం కోసం ఓపెన్ సోర్స్, గోప్యతను గౌరవించే సాధనాలను నిర్మిస్తుంది, వ్యక్తులు తమ వ్యక్తిగత డేటాను నేరుగా సేకరించి, దాని నుండి అవగాహన పొందేలా చేస్తుంది. కంపెనీ ప్రధాన ఉత్పత్తి solstone, ఒక ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. solstone యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది: మీరు వాడే ఏజెంట్‌లు పని చేయగల ఒక జ్ఞాపకం, ఎప్పుడూ ప్రైవేట్, మీదే. sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లోని బైండింగ్ ఒప్పందాలు దాని గోప్యతా నిబద్ధతలను నిర్ధారిస్తాయి: ఏ సక్సెసర్ అయినా తక్కువ రక్షణ లేని ఒప్పందాలను స్వీకరించాలి, మరియు మీ డేటా ఎప్పుడూ అమ్మబడదు. వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా ఒప్పందాలను సవరించడం సాధ్యం కాదు, మరియు ఆయన తర్వాత ఈ భాష మరింత బలపడగలదు మాత్రమే, ఎప్పటికీ బలహీనపడజాలదు. 2026లో jer (XMPP/Jabber సృష్టికర్త) స్థాపించారు.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc ఒక colorado public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). ఇది డిజిటల్ స్వీయ-నిర్ణయం కోసం ఓపెన్ సోర్స్, గోప్యతను గౌరవించే సాధనాలను నిర్మిస్తుంది, వ్యక్తులు తమ వ్యక్తిగత డేటాను నేరుగా సేకరించి, దాని నుండి అవగాహన పొందేలా చేస్తుంది. కంపెనీ ప్రధాన ఉత్పత్తి solstone, ఒక ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. solstone యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది: మీరు వాడే ఏజెంట్‌లు పని చేయగల ఒక జ్ఞాపకం, ఎప్పుడూ ప్రైవేట్, మీదే. sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లోని చట్టపరంగా కట్టుబడేలా చేసే ఒడంబడికలు దాని గోప్యతా నిబద్ధతలను పటిష్ఠంగా స్థిరపరుస్తాయి: కంపెనీని తర్వాత చేపట్టే సంస్థ (సక్సెసర్) ఏదైనా, వీటి కంటే తక్కువ రక్షణ ఇవ్వని ఒడంబడికలను స్వీకరించాలి, మరియు మీ డేటా ఎప్పుడూ అమ్మబడదు. వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా ఒడంబడికలను సవరించడం సాధ్యం కాదు, మరియు ఆయన తర్వాత ఈ ఒడంబడికల భాషను మరింత బలపరచడం మాత్రమే సాధ్యం, బలహీనపరచడం ఎప్పటికీ సాధ్యం కాదు. 2026లో jer (XMPP/Jabber సృష్టికర్త) స్థాపించారు.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc — solstone మరియు vit వెనుక ఉన్న public benefit corporation.
 
@@ -393,7 +393,7 @@ solpbc.site.contact.send = { $state ->
     [sending] పంపుతోంది…
     }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc మిమ్మల్ని ట్రాక్ చేయదు, అనలిటిక్స్ వాడదు, మరియు తన గోప్యత ఒప్పందాలను రాష్ట్రం వద్ద దాఖలు చేస్తుంది. మీ ఈమెయిల్ మాకు చేరుతుంది, మేము మీకు సమాధానం ఇవ్వడానికి. [1]మా privacy policy చదవండి[/1].
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc మిమ్మల్ని ట్రాక్ చేయదు, అనలిటిక్స్ వాడదు, మరియు తన గోప్యత ఒడంబడికలను రాష్ట్రం వద్ద దాఖలు చేస్తుంది. మీ ఈమెయిల్ మాకు చేరుతుంది, మేము మీకు సమాధానం ఇవ్వడానికి. [1]మా privacy policy చదవండి[/1].
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = సంప్రదించినందుకు ధన్యవాదాలు. jer మీకు సమాధానం ఇస్తారు.
 
@@ -409,29 +409,29 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = మీ సందేశాన�
 
 solpbc.site.contact.yourname = మీ పేరు
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = jer డైరెక్టర్‌గా ఉండడం ఆగిన తర్వాత, ఈ రక్షణలను బలపరచడానికి మాత్రమే ఒప్పందాలను సవరించవచ్చు. బలహీనపరిచే సవరణలు శాశ్వతంగా మూసివేయబడ్డాయి.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = jer డైరెక్టర్‌గా ఉండడం ఆగిన తర్వాత, ఈ రక్షణలను బలపరచడానికి మాత్రమే ఒడంబడికలను సవరించవచ్చు. ఈ రక్షణలను బలహీనపరిచే సవరణలకు ఎప్పటికీ అనుమతి లేదు.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = ఏ విలీనమైనా, కొనుగోలైనా, లేదా నియంత్రణ బదిలీ అయినా షరతుతో కూడుకున్నది: సక్సెసర్ సారాంశంలో సమానమైన ప్రయోజన లక్ష్యాన్ని కాపాడేందుకు చట్టబద్ధంగా బద్ధంగా ఉండాలి, మరియు sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లో ఉన్న article 8 లోని వాటికంటే తక్కువ రక్షణ లేని ఒప్పందాలను స్వీకరించాలి. ఈ రక్షణలకు బద్ధంగా లేని సంస్థ ద్వారా కొనుగోలుకు అనుమతి లేదు.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = కంపెనీ విలీనమైనా, దాన్ని ఎవరు స్వాధీనం చేసుకున్నా, దానిపై నియంత్రణ బదిలీ అయినా, అది షరతులకు లోబడే జరుగుతుంది: కంపెనీని తర్వాత చేపట్టే సంస్థ (సక్సెసర్) ముఖ్య అంశాల్లో సమానమైన ప్రజా ప్రయోజన లక్ష్యాన్ని కాపాడేందుకు చట్టపరంగా కట్టుబడి ఉండాలి, మరియు sol pbc యొక్క articles of incorporation (Colorado స్థాపన పత్రాలు)లోని article 8లో ఉన్న వాటి కంటే తక్కువ రక్షణ ఇవ్వని ఒడంబడికలను స్వీకరించాలి. ఈ రక్షణలకు చట్టపరంగా కట్టుబడి లేని సంస్థకు కంపెనీని స్వాధీనం చేసుకునే అనుమతి లేదు.
 
 solpbc.site.home.continuitybeyondfounder = వ్యవస్థాపకుడి తర్వాత కొనసాగింపు
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = jer డైరెక్టర్‌గా స్టీవార్డ్‌షిప్ నిర్వహించే కాలంలో, ఆయన వ్యక్తిగత, వ్రాతపూర్వక అనుమతి లేకుండా కంపెనీ ఒప్పందాలను సవరించడం సాధ్యం కాదు — అది ఇతరులకు అప్పగించడానికి వీలు లేని హక్కు.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = jer డైరెక్టర్‌గా బాధ్యతలు నిర్వహించే కాలంలో, ఆయన వ్యక్తిగత, వ్రాతపూర్వక అనుమతి లేకుండా కంపెనీ ఒడంబడికలను సవరించడం సాధ్యం కాదు — అది ఇతరులకు అప్పగించడానికి వీలు లేని హక్కు.
 
 solpbc.site.home.foundedjeremiemiller = jeremie miller స్థాపించారు
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = [1]jeremie miller[/1] స్థాపించి, ఒక్కరే నడుపుతున్నారు
 
-solpbc.site.home.founderstewardship = వ్యవస్థాపకుడి స్టీవార్డ్‌షిప్
+solpbc.site.home.founderstewardship = వ్యవస్థాపకుడి ఆధ్వర్యంలో బాధ్యతాయుత నిర్వహణ
 
 solpbc.site.home.governancecommitments = గవర్నెన్స్ నిబద్ధతలు
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer డైరెక్టర్‌గా ఉండడం ఆగితే, ఏర్పడిన బోర్డు ఖాళీని articles of incorporation (Colorado స్థాపన పత్రాలు)లో పేర్కొన్న సక్సెసర్ డిజిగ్నేటర్ నింపుతారు (మొదట మా బయటి న్యాయవాది, ramon rhymes). ఆయన అదే ప్రయోజన లక్ష్యానికి మరియు అదే బంధించే ఒప్పందాలకు కట్టుబడిన డైరెక్టర్‌ను ఎంచుకుంటారు.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer డైరెక్టర్‌గా ఉండడం ఆగితే, బోర్డులో ఆయన స్థానాన్ని భర్తీ చేసే బాధ్యత articles of incorporation (Colorado స్థాపన పత్రాలు)లో పేర్కొన్న వ్యక్తిది (మొదట మా బయటి న్యాయవాది, ramon rhymes). ఆ వ్యక్తి అదే ప్రజా ప్రయోజన లక్ష్యానికి, చట్టపరంగా పాటించాల్సిన అవే ఒడంబడికలకు కట్టుబడిన డైరెక్టర్‌ను ఎంచుకుంటారు.
 
-solpbc.site.home.missionalignedsuccessorsonly = లక్ష్యానికి అనుగుణమైన సక్సెసర్‌లు మాత్రమే
+solpbc.site.home.missionalignedsuccessorsonly = మా లక్ష్యానికి అనుగుణమైన వారస సంస్థలు (సక్సెసర్‌లు) మాత్రమే
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]గోప్యత[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]బ్లాగ్[/4] · [5]సంప్రదింపు[/5] · sol pbc, solstone, మరియు vit sol pbc యొక్క ట్రేడ్‌మార్క్‌లు.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = బంధించే చార్టర్ ఒప్పందాలున్న public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం): మీ డేటా ఎప్పుడూ అమ్మబడదు; ఏ కొనుగోలైనా సక్సెసర్ ఈ రక్షణలను కాపాడితేనే. ఓపెన్ సోర్స్, గోప్యత ముందు AI సాధనాలు.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = చార్టర్‌లో చట్టపరంగా పాటించాల్సిన ఒడంబడికలున్న public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం): మీ డేటా ఎప్పుడూ అమ్మబడదు; కంపెనీని ఎవరు స్వాధీనం చేసుకోవాలన్నా, దాని వారస సంస్థ (సక్సెసర్) ఈ రక్షణలను కొనసాగించాలన్నది తప్పనిసరి షరతు. గోప్యతకు మొదటి స్థానం ఇచ్చే ఓపెన్ సోర్స్ AI సాధనాలు.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]articles of incorporation చదవండి[/1] · [2]bylaws చదవండి[/2] · [3]సవరించి మళ్ళీ రాసిన articles (PDF, 2026-05-01)[/3] · [4]అసలు ఇన్‌కార్పొరేషన్ దాఖలు (PDF, 2026-01-01)[/4]
 
@@ -443,7 +443,7 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — డిజిటల
 
 solpbc.site.home.solpbclogo = sol pbc లోగో
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — డిజిటల్ స్వీయ-నిర్ణయాన్ని ముందుకు తెచ్చే public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). బంధించే చార్టర్ ఒప్పందాలు మీ డేటాను కాపాడతాయి. ఓపెన్ సోర్స్, గోప్యత ముందు AI సాధనాలు. XMPP సృష్టికర్త jeremie miller స్థాపించారు.
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — డిజిటల్ స్వీయ-నిర్ణయాన్ని ముందుకు తెచ్చే public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). చట్టపరంగా కట్టుబడేలా చేసే చార్టర్ ఒడంబడికలు మీ డేటాను కాపాడతాయి. గోప్యతకు మొదటి స్థానం ఇచ్చే ఓపెన్ సోర్స్ AI సాధనాలు. XMPP సృష్టికర్త jeremie miller స్థాపించారు.
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc మీ డేటాను ఎప్పుడూ అమ్మదు, లైసెన్స్ ఇవ్వదు, సబ్‌లైసెన్స్ ఇవ్వదు, లేదా లీజుకు ఇవ్వదు, అనామకీకరించిన, సమూహీకరించిన, లేదా గుర్తింపు తీసివేసిన డేటాతో సహా. అంతే.
 
@@ -473,7 +473,7 @@ solpbc.site.missing.brandassets = బ్రాండ్ అసెట్‌లు
 
 solpbc.site.missing.contactus = మమ్మల్ని సంప్రదించండి
 
-solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · మీ డేటా ఎప్పుడూ అమ్మబడదు — బంధించే చార్టర్ ఒప్పందాలు దాన్ని కాపాడతాయి. sol pbc, solstone, మరియు vit sol pbc యొక్క ట్రేడ్‌మార్క్‌లు.
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · మీ డేటా ఎప్పుడూ అమ్మబడదు — చట్టపరంగా కట్టుబడేలా చేసే చార్టర్ ఒడంబడికలు దాన్ని కాపాడతాయి. sol pbc, solstone, vit అనేవి sol pbc యొక్క ట్రేడ్‌మార్క్‌లు.
 
 solpbc.site.missing.pagenotfound = పేజీ దొరకలేదు.
 

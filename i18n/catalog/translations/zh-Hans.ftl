@@ -234,7 +234,7 @@ solpbc.site.brands.solpbc32pixels = 32 像素的 sol pbc 标志
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbc 安全空间示意图
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc 是一家 colorado public benefit corporation（美国公司形式），致力于打造开源、尊重隐私的数字自决工具，使个人能够直接收集自己的个人数据并从中获得洞察。公司的主力产品是 solstone，一个开源、本地优先的个人 journal 平台。solstone 应用接收你分享给它的内容，全部存入你的 journal：一份你使用的智能体可以据此工作的记忆，始终私密，只属于你。sol pbc 的 articles of incorporation（Colorado 公司设立章程）中具有约束力的约定锁定了其隐私承诺：任何继任者都必须承担保护力度不低于此的约定，而且你的数据绝不出售。没有创始人的亲笔签名，这些约定不得修改；在他之后，这些文字只能变得更强，绝不能更弱。由 jer（XMPP/Jabber 的创建者）创立于 2026 年。
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc 是一家 colorado public benefit corporation（美国公司形式），致力于打造开源、尊重隐私的数字自决工具，使个人能够直接收集自己的个人数据并从中获得洞察。公司的主力产品是 solstone，一个开源、本地优先的个人 journal 平台。solstone 应用接收你分享给它的内容，全部存入你的 journal：一份你使用的智能体可以据此工作的记忆，始终私密，只属于你。sol pbc 的 articles of incorporation（Colorado 公司设立章程）中具有约束力的约定锁定了其隐私承诺：任何承继方都必须承担保护力度不低于此的约定，而且你的数据绝不出售。没有创始人本人的签名，这些约定不得修改；在他之后，这些文字只能变得更强，绝不能变得更弱。由 jer（XMPP/Jabber 的创建者）创立于 2026 年。
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc：solstone 和 vit 背后的 public benefit corporation。
 
@@ -393,7 +393,7 @@ solpbc.site.contact.send = { $state ->
     [sending] 正在发送…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc 不跟踪你，不做访问统计，并把隐私约定向州政府备案。我们会收到你的电子邮件地址，用它回复你。[1]阅读我们的隐私政策[/1]。
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc 不跟踪你，不做数据统计分析（analytics），并把自己具有法律约束力的隐私承诺提交州政府备案。你发来的邮件会送到我们这里，以便我们回复你。[1]阅读我们的隐私政策[/1]。
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = 谢谢你联系。jer 会回复你。
 
@@ -411,7 +411,7 @@ solpbc.site.contact.yourname = 你的名字
 
 solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = 在 jer 不再担任董事之后，这些约定只能为加强这些保护而修改。削弱性的修改被永久排除。
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 任何合并、收购或控制权转移都是有条件的：继任者必须在法律上有义务保留实质相当的 benefit purpose，并且必须承担保护不低于 sol pbc 的 articles of incorporation（Colorado 公司设立章程）中 article 8 的约定。不受这些保护约束的实体不得收购。
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 任何合并、收购或控制权转移都是有条件的：承继方必须在法律上有义务保留实质相当的公益目的（benefit purpose），并且必须承担保护不低于 sol pbc 的 articles of incorporation（Colorado 公司设立章程）中 article 8 的约定。不受这些保护约束的实体，不得收购 sol pbc。
 
 solpbc.site.home.continuitybeyondfounder = 创始人之后的延续
 
@@ -425,13 +425,13 @@ solpbc.site.home.founderstewardship = 创始人照管
 
 solpbc.site.home.governancecommitments = 治理承诺
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = 如果 jer 不再担任董事，由此产生的董事会空缺，由 articles of incorporation 中写明的继任指定人填补（最初是我们的外部法律顾问 ramon rhymes）。这位指定人会选出一位致力于同样的 benefit purpose、以及同样有约束力的约定的董事。
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = 如果 jer 不再担任董事，articles of incorporation 中写明的、负责指定继任董事的人（最初是我们的外部法律顾问 ramon rhymes）会选出一位致力于同一公益目的（benefit purpose）、信守该文件所载同一套有约束力的约定的董事，来填补由此产生的董事会空缺。
 
-solpbc.site.home.missionalignedsuccessorsonly = 仅限与使命一致的继任者
+solpbc.site.home.missionalignedsuccessorsonly = 仅限与使命一致的承继方
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]隐私[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]博客[/4] · [5]联系[/5] · sol pbc、solstone 和 vit 是 sol pbc 的商标。
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = 一家 public benefit corporation，带有有约束力的 charter 约定：你的数据从不出售；任何收购都以继任者保留这些保护为条件。开源、隐私优先的 AI 工具。
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = 一家 public benefit corporation，带有有约束力的 charter 约定：你的数据绝不出售；任何收购都以承继方保留这些保护为条件。开源、隐私优先的 AI 工具。
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]阅读 articles of incorporation[/1] · [2]阅读 bylaws[/2] · [3]经修订并重述的 articles（PDF，2026-05-01）[/3] · [4]最初的设立备案（PDF，2026-01-01）[/4]
 
@@ -465,7 +465,7 @@ solpbc.site.home.whatwemake = 我们做的
 
 solpbc.site.home.wikipediablueskylinkedincontact = [1]wikipedia[/1] · [2]bluesky[/2] · [3]linkedin[/3] · [4]联系[/4]
 
-solpbc.site.home.yourdataisneversold = 你的数据从不出售
+solpbc.site.home.yourdataisneversold = 你的数据绝不出售
 
 solpbc.site.missing.backsolpbcorg = 返回 { $dom1 }
 
@@ -473,7 +473,7 @@ solpbc.site.missing.brandassets = 品牌资产文件
 
 solpbc.site.missing.contactus = 联系我们
 
-solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · 你的数据从不出售，有约束力的 charter 约定保护它。sol pbc、solstone 和 vit 是 sol pbc 的商标。
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · 你的数据绝不出售，有约束力的 charter 约定保护它。sol pbc、solstone 和 vit 是 sol pbc 的商标。
 
 solpbc.site.missing.pagenotfound = 找不到页面。
 

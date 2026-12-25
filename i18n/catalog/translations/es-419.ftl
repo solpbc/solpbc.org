@@ -178,7 +178,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = nombre
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = el nombre es la forma corta de extraordinary. se le aplican los mismos convenios que a jer, escritos en los articles of incorporation (documento constitutivo en Colorado) de sol pbc.
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = el nombre es la forma corta de extraordinary. quien lo lleva está obligado por los mismos pactos que jer, escritos en los articles of incorporation (documento constitutivo en Colorado) de sol pbc.
 
 solpbc.site.brands.notsurejustasktherescontactform = ¿tienes dudas? solo pregunta — hay un formulario de contacto en [1]{ $dom1 }/contact[/1].
 
@@ -393,7 +393,7 @@ solpbc.site.contact.send = { $state ->
     [sending] enviando…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc no te rastrea, no usa analítica y presenta sus convenios de privacidad ante el estado. tu correo llega hasta nosotros para que podamos responderte. [1]lee nuestra política de privacidad[/1].
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc no te rastrea, no usa analítica y presenta sus pactos de privacidad ante el estado. tu correo llega hasta nosotros para que podamos responderte. [1]lee nuestra política de privacidad[/1].
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = gracias por escribir. jer te responderá.
 
@@ -409,13 +409,13 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = tu mensaje se envió a sol pb
 
 solpbc.site.contact.yourname = tu nombre
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = después de que jer deje de ser director, los convenios solo se pueden enmendar para fortalecer estas protecciones. las enmiendas que las debiliten quedan vedadas para siempre.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = después de que jer deje de ser director, los pactos solo se pueden enmendar para fortalecer estas protecciones. las enmiendas que las debiliten quedan vedadas para siempre.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = cualquier fusión, adquisición o transferencia de control es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y tiene que asumir convenios no menos protectores que los de article 8 de los articles of incorporation (documento constitutivo en Colorado) de sol pbc. no se permite la adquisición por una entidad que no esté obligada por estas protecciones.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = cualquier fusión, adquisición o transferencia de control es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y tiene que asumir pactos no menos protectores que los de article 8 de los articles of incorporation (documento constitutivo en Colorado) de sol pbc. no se permite la adquisición por una entidad que no esté obligada por estas protecciones.
 
 solpbc.site.home.continuitybeyondfounder = continuidad más allá del fundador
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = durante la administración de jer como director, los convenios de la empresa no se pueden enmendar sin su consentimiento personal y por escrito, un derecho que no se puede delegar.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = durante la administración de jer como director, los pactos de la empresa no se pueden enmendar sin su consentimiento personal y por escrito, un derecho que no se puede delegar.
 
 solpbc.site.home.foundedjeremiemiller = fundada por jeremie miller
 
@@ -425,13 +425,13 @@ solpbc.site.home.founderstewardship = mandato del fundador
 
 solpbc.site.home.governancecommitments = compromisos de gobernanza
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = si jer deja de ser director, la persona encargada de designar a su sucesor, nombrada en los articles of incorporation (documento constitutivo en Colorado) y que al inicio es nuestro abogado externo, ramon rhymes, cubre la vacante en la junta directiva eligiendo a un director comprometido con el mismo propósito de beneficio público y los mismos convenios vinculantes.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = si jer deja de ser director, la persona encargada de designar a su sucesor, nombrada en los articles of incorporation (documento constitutivo en Colorado) y que al inicio es nuestro abogado externo, ramon rhymes, cubre la vacante en la junta directiva eligiendo a un director comprometido con el mismo propósito de beneficio público y los mismos pactos vinculantes.
 
 solpbc.site.home.missionalignedsuccessorsonly = solo sucesores alineados con la misión
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]privacidad[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]contacto[/5] · sol pbc, solstone y vit son marcas comerciales de sol pbc.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = una public benefit corporation (forma societaria en Colorado) con convenios vinculantes de la carta constitutiva: tus datos nunca se venden; cualquier adquisición es condicional a que el sucesor preserve estas protecciones. herramientas de IA de código abierto, con la privacidad primero.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = una public benefit corporation (forma societaria en Colorado) con pactos vinculantes de la carta constitutiva: tus datos nunca se venden; cualquier adquisición es condicional a que el sucesor preserve estas protecciones. herramientas de IA de código abierto, con la privacidad primero.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]leer los articles of incorporation[/1] · [2]leer los bylaws[/2] · [3]articles modificados y refundidos (PDF, 2026-05-01)[/3] · [4]presentación original de incorporación (PDF, 2026-01-01)[/4]
 
@@ -443,7 +443,7 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — autodeterminación
 
 solpbc.site.home.solpbclogo = logo de sol pbc
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — una public benefit corporation (forma societaria en Colorado) que avanza la autodeterminación digital. unos convenios vinculantes de la carta constitutiva protegen tus datos. herramientas de IA de código abierto, con la privacidad primero. la fundó jeremie miller, creador de XMPP.
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — una public benefit corporation (forma societaria en Colorado) que avanza la autodeterminación digital. los pactos vinculantes de la carta constitutiva protegen tus datos. herramientas de IA de código abierto, con la privacidad primero. la fundó jeremie miller, creador de XMPP.
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc nunca venderá, licenciará, sublicenciará ni arrendará tus datos, incluidos los datos anonimizados, agregados o desidentificados. punto.
 
@@ -473,7 +473,7 @@ solpbc.site.missing.brandassets = recursos de marca
 
 solpbc.site.missing.contactus = contáctanos
 
-solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · tus datos nunca se venden — unos convenios vinculantes de la carta constitutiva los protegen. sol pbc, solstone y vit son marcas comerciales de sol pbc.
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · tus datos nunca se venden — los pactos vinculantes de la carta constitutiva los protegen. sol pbc, solstone y vit son marcas comerciales de sol pbc.
 
 solpbc.site.missing.pagenotfound = página no encontrada.
 

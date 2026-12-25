@@ -178,7 +178,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = नाम
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = यह नाम extraordinary का छोटा रूप है। sol pbc के articles of incorporation में दर्ज जो बाध्यकारी शर्तें jer पर लागू हैं, वही extro पर भी लागू हैं।
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = यह नाम extraordinary का छोटा रूप है। extro भी उन्हीं बाध्यकारी वचनों से बँधे हैं जिनसे jer बँधे हैं। ये वचन sol pbc के articles of incorporation में दर्ज हैं।
 
 solpbc.site.brands.notsurejustasktherescontactform = कोई सवाल है? [1]{ $dom1 }/contact[/1] पर संपर्क फ़ॉर्म में पूछें।
 
@@ -234,7 +234,7 @@ solpbc.site.brands.solpbc32pixels = 32 पिक्सेल में sol pbc
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbc चिह्न के चारों ओर खाली जगह का चित्र
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc colorado की एक public benefit corporation (कंपनी का कॉरपोरेट रूप) है जो अपने डिजिटल जीवन पर अपना अधिकार बढ़ाने के लिए निजता का सम्मान करने वाले ओपन सोर्स टूल बनाती है, ताकि लोग अपना व्यक्तिगत डेटा सीधे जुटा सकें और उससे नई बातें समझ सकें। कंपनी का मुख्य उत्पाद solstone है, एक ओपन सोर्स, लोकल-फ़र्स्ट व्यक्तिगत जर्नल प्लेटफ़ॉर्म। आप जो साझा करें, solstone ऐप उसे लेता है और वह सब आपके जर्नल में जाता है: एक स्मृति जिससे आपके एजेंट काम कर सकते हैं, हमेशा निजी, सिर्फ़ आपकी। sol pbc के articles of incorporation (Colorado में कंपनी के निगमन दस्तावेज़) की बाध्यकारी शर्तें इसकी निजता प्रतिबद्धताओं को पक्का करती हैं: हर उत्तराधिकारी को कम से कम उतनी ही सुरक्षा देने वाली शर्तें स्वीकार करनी होंगी, और आपका डेटा कभी बेचा नहीं जाता। संस्थापक के निजी हस्ताक्षर के बिना इन शर्तों में संशोधन नहीं हो सकता, और उनके बाद शर्तों की भाषा सिर्फ़ मज़बूत हो सकती है, कभी कमज़ोर नहीं। XMPP/Jabber बनाने वाले jer ने 2026 में इसकी स्थापना की।
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc colorado की एक public benefit corporation (Colorado का कॉरपोरेट रूप) है जो लोगों का उनके डिजिटल जीवन पर अधिकार बढ़ाने के लिए निजता का सम्मान करने वाले ओपन सोर्स टूल बनाती है, ताकि लोग अपना व्यक्तिगत डेटा सीधे जुटा सकें और उससे नई बातें समझ सकें। कंपनी का मुख्य उत्पाद solstone है, एक ओपन सोर्स, लोकल-फ़र्स्ट व्यक्तिगत जर्नल प्लेटफ़ॉर्म। आप solstone ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है: एक स्मृति जिससे आपके एजेंट काम कर सकते हैं, हमेशा निजी, सिर्फ़ आपकी। sol pbc के articles of incorporation (Colorado में कंपनी के निगमन दस्तावेज़) के बाध्यकारी वचन इसकी निजता प्रतिबद्धताओं को पक्का करते हैं: sol pbc की हर उत्तराधिकारी संस्था को ऐसे बाध्यकारी वचनों से बँधना होगा जो कम से कम उतनी ही सुरक्षा दें, और आपका डेटा कभी बेचा नहीं जाता। संस्थापक के निजी हस्ताक्षर के बिना इन वचनों में संशोधन नहीं हो सकता, और उनके बाद इन वचनों की भाषा और मज़बूत ही हो सकती है, कभी कमज़ोर नहीं। XMPP/Jabber बनाने वाले jer ने 2026 में इसकी स्थापना की।
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = solstone और vit के पीछे की public benefit corporation, sol pbc
 
@@ -393,7 +393,7 @@ solpbc.site.contact.send = { $state ->
     [sending] भेजा जा रहा है…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc आपको ट्रैक नहीं करता और ऐनालिटिक्स का इस्तेमाल नहीं करता। वह निजता से जुड़ी अपनी बाध्यकारी शर्तें राज्य के पास दर्ज करता है। आपका ईमेल हमारे पास आता है, ताकि हम आपको जवाब दे सकें। [1]हमारी निजता नीति पढ़ें[/1]।
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc आपको ट्रैक नहीं करता और ऐनालिटिक्स का इस्तेमाल नहीं करता। वह निजता से जुड़े अपने बाध्यकारी वचन राज्य के पास दर्ज करता है। आपका ईमेल हमारे पास आता है, ताकि हम आपको जवाब दे सकें। [1]हमारी निजता नीति पढ़ें[/1]।
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = संपर्क करने के लिए धन्यवाद। jer आपको जवाब देंगे।
 
@@ -409,13 +409,13 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = आपका संदेश 
 
 solpbc.site.contact.yourname = आपका नाम
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = जब jer निदेशक नहीं रहेंगे, तब इन शर्तों में संशोधन सिर्फ़ सुरक्षा मज़बूत करने के लिए हो सकेगा। इन्हें कमज़ोर करने वाले संशोधनों पर हमेशा के लिए रोक है।
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = जब jer निदेशक नहीं रहेंगे, तब इन बाध्यकारी वचनों में संशोधन सिर्फ़ इन सुरक्षाओं को मज़बूत करने के लिए हो सकेगा। इन्हें कमज़ोर करने वाले संशोधनों पर हमेशा के लिए रोक है।
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = हर विलय, अधिग्रहण या नियंत्रण के हस्तांतरण पर यह शर्त लागू है: उत्तराधिकारी को सारभूत रूप से समकक्ष लोकहित उद्देश्य बनाए रखने के लिए कानूनी रूप से बाध्य होना होगा और ऐसी शर्तें स्वीकार करनी होंगी जो sol pbc के articles of incorporation (Colorado में कंपनी के निगमन दस्तावेज़) के article 8 की शर्तों से कम सुरक्षा न दें। जो संस्था इन सुरक्षाओं से बाध्य नहीं है, उसे अधिग्रहण की अनुमति नहीं है।
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = हर विलय, अधिग्रहण या नियंत्रण के हस्तांतरण पर यह शर्त लागू है: उत्तराधिकारी को सारभूत रूप से समकक्ष लोकहित उद्देश्य बनाए रखने के लिए कानूनी रूप से बाध्य होना होगा और ऐसे बाध्यकारी वचन देने होंगे जो sol pbc के articles of incorporation (Colorado में कंपनी के निगमन दस्तावेज़) के article 8 के वचनों से कम सुरक्षा न दें। जो संस्था इन सुरक्षाओं से बाध्य नहीं है, उसे अधिग्रहण की अनुमति नहीं है।
 
 solpbc.site.home.continuitybeyondfounder = संस्थापक के बाद भी निरंतरता
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = जब तक jer निदेशक के रूप में कंपनी की ज़िम्मेदारी सँभालते हैं, उनकी व्यक्तिगत लिखित सहमति के बिना कंपनी की बाध्यकारी शर्तों में संशोधन नहीं हो सकता। यह अधिकार किसी और को नहीं सौंपा जा सकता।
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = जब तक jer निदेशक के रूप में कंपनी की ज़िम्मेदारी सँभालते हैं, उनकी व्यक्तिगत लिखित सहमति के बिना कंपनी के बाध्यकारी वचनों में संशोधन नहीं हो सकता। यह अधिकार किसी और को नहीं सौंपा जा सकता।
 
 solpbc.site.home.foundedjeremiemiller = jeremie miller ने स्थापना की
 
@@ -425,13 +425,13 @@ solpbc.site.home.founderstewardship = संस्थापक की देख�
 
 solpbc.site.home.governancecommitments = कंपनी के संचालन की प्रतिबद्धताएँ
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = अगर jer निदेशक नहीं रहते, तो बोर्ड में उनकी जगह भरने के लिए articles of incorporation में नामित व्यक्ति नया निदेशक चुनता है। शुरुआत में यह ज़िम्मेदारी हमारे बाहरी कानूनी सलाहकार ramon rhymes के पास है। चुना गया निदेशक उसी लोकहित उद्देश्य और उन्हीं बाध्यकारी शर्तों के प्रति प्रतिबद्ध होगा।
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = अगर jer निदेशक नहीं रहते, तो बोर्ड में उनकी जगह नया निदेशक चुनने की ज़िम्मेदारी उस व्यक्ति की होती है जिसे articles of incorporation में इस काम के लिए नामित किया गया है (शुरुआत में हमारे बाहरी कानूनी सलाहकार ramon rhymes)। नामित व्यक्ति ऐसे निदेशक को चुनता है जो उसी लोकहित उद्देश्य और उन्हीं बाध्यकारी वचनों के प्रति प्रतिबद्ध हो।
 
 solpbc.site.home.missionalignedsuccessorsonly = उत्तराधिकारी वही, जो उद्देश्य के प्रति प्रतिबद्ध हो
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]निजता[/1] · [2]bylaws[/2] · [3]articles of incorporation[/3] · [4]ब्लॉग[/4] · [5]संपर्क[/5] · sol pbc, solstone और vit, sol pbc के ट्रेडमार्क हैं।
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = बाध्यकारी चार्टर शर्तों वाली public benefit corporation। आपका डेटा कभी बेचा नहीं जाता। किसी अधिग्रहण में उत्तराधिकारी के लिए इन सुरक्षाओं को बनाए रखना ज़रूरी है। निजता को प्राथमिकता देने वाले ओपन सोर्स AI टूल।
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = चार्टर के बाध्यकारी वचनों वाली public benefit corporation। आपका डेटा कभी बेचा नहीं जाता। कंपनी का कोई भी अधिग्रहण सिर्फ़ इस शर्त पर हो सकता है कि उत्तराधिकारी इन सुरक्षाओं को बनाए रखे। निजता को प्राथमिकता देने वाले ओपन सोर्स AI टूल।
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]articles of incorporation पढ़ें[/1] · [2]bylaws पढ़ें[/2] · [3]articles of incorporation का संशोधित और समेकित रूप (PDF, 2026-05-01)[/3] · [4]निगमन के समय दाखिल मूल दस्तावेज़ (PDF, 2026-01-01)[/4]
 
@@ -443,11 +443,11 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc · अपने डि
 
 solpbc.site.home.solpbclogo = sol pbc का लोगो
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc एक public benefit corporation है जो अपने डिजिटल जीवन पर अपना अधिकार बढ़ाने के लिए काम करती है। चार्टर की बाध्यकारी शर्तें आपके डेटा की रक्षा करती हैं। निजता को प्राथमिकता देने वाले ओपन सोर्स AI टूल। XMPP बनाने वाले jeremie miller ने इसकी स्थापना की।
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc एक public benefit corporation है जो लोगों का उनके डिजिटल जीवन पर अधिकार बढ़ाने के लिए काम करती है। चार्टर के बाध्यकारी वचन आपके डेटा की रक्षा करते हैं। निजता को प्राथमिकता देने वाले ओपन सोर्स AI टूल। XMPP बनाने वाले jeremie miller ने इसकी स्थापना की।
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc आपका डेटा कभी न बेचेगा, न उसका लाइसेंस या सबलाइसेंस देगा, न उसे लीज़ पर देगा। यह उस डेटा पर भी लागू है जिसे इस तरह बदला गया है कि पहचान न हो सके, जिसे मिलाकर तैयार किया गया है या जिससे पहचान बताने वाली जानकारी हटाई गई है। बस।
 
-solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] एक व्यक्तिगत जर्नल प्लेटफ़ॉर्म है। आप जो साझा करें, जिसमें आपके ईमेल भी शामिल हैं, solstone ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। यह एक ओपन सोर्स स्मृति है जो मुख्य रूप से डिवाइस पर काम करती है और जिससे आपके एजेंट काम कर सकते हैं। आपका जर्नल हमेशा निजी है, सिर्फ़ आपका।
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] एक व्यक्तिगत जर्नल प्लेटफ़ॉर्म है। आप solstone ऐप के साथ जो साझा करते हैं, जिसमें आपके ईमेल भी शामिल हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। यह एक ओपन सोर्स स्मृति है जो मुख्य रूप से डिवाइस पर काम करती है और जिससे आपके एजेंट काम कर सकते हैं। आपका जर्नल हमेशा निजी है, सिर्फ़ आपका।
 
 solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = कंपनी का विशिष्ट लोकहित उद्देश्य [1]अपने डिजिटल जीवन पर अपना अधिकार[/1] बढ़ाना है। इसके लिए कंपनी ऐसे [2]ओपन सोर्स[/2] टूल और सेवाएँ देती है जो [3]निजता का सम्मान करते हैं[/3] और लोगों को अपना [4]व्यक्तिगत डेटा[/4] सीधे जुटाने और उससे नई बातें समझने में मदद करते हैं।
 
@@ -473,7 +473,7 @@ solpbc.site.missing.brandassets = ब्रांड सामग्री
 
 solpbc.site.missing.contactus = हमसे संपर्क करें
 
-solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · आपका डेटा कभी बेचा नहीं जाता। चार्टर की बाध्यकारी शर्तें उसकी रक्षा करती हैं। sol pbc, solstone और vit, sol pbc के ट्रेडमार्क हैं।
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · आपका डेटा कभी बेचा नहीं जाता। चार्टर के बाध्यकारी वचन उसकी रक्षा करते हैं। sol pbc, solstone और vit, sol pbc के ट्रेडमार्क हैं।
 
 solpbc.site.missing.pagenotfound = पेज नहीं मिला।
 

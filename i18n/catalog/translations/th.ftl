@@ -393,7 +393,7 @@ solpbc.site.contact.send = { $state ->
     [sending] กำลังส่ง…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc ไม่ติดตามคุณ ไม่ใช้เครื่องมือวิเคราะห์ และยื่นข้อผูกพันด้านความเป็นส่วนตัวไว้กับรัฐ เราได้รับอีเมลของคุณเพื่อใช้ตอบกลับ [1]อ่านนโยบายความเป็นส่วนตัว[/1]
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc ไม่ติดตามคุณ ไม่มีการวิเคราะห์ข้อมูล (analytics) และยื่นข้อผูกพันด้านความเป็นส่วนตัวไว้กับรัฐ อีเมลที่คุณส่งจะมาถึงเรา เพื่อให้เราตอบกลับคุณได้ [1]อ่านนโยบายความเป็นส่วนตัว[/1]
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = ขอบคุณที่ติดต่อมา jer จะตอบกลับ
 

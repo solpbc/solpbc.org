@@ -404,7 +404,7 @@ m736f6c7062632e736974652e636f6e746163742e73656e64_v69646c65 = envoyer le message
 
 m736f6c7062632e736974652e636f6e746163742e73656e64_v73656e64696e67 = envoi en cours…
 
-m736f6c7062632e736974652e636f6e746163742e736f6c706263646f65736e74747261636b796f75646f65736e74 = sol pbc ne te suit pas, ne fait pas de mesure d’audience et dépose ses engagements de confidentialité auprès de l’État. ton adresse e-mail nous parvient pour qu’on puisse te répondre. [1]lire notre politique de confidentialité[/1].
+m736f6c7062632e736974652e636f6e746163742e736f6c706263646f65736e74747261636b796f75646f65736e74 = sol pbc ne te suit pas, n’utilise pas d’analytics et dépose ses engagements de confidentialité auprès de l’État. ton e-mail nous parvient pour qu’on puisse te répondre. [1]lire notre politique de confidentialité[/1].
 
 m736f6c7062632e736974652e636f6e746163742e7468616e6b737265616368696e676f75746a657277696c6c6765746261636b796f75 = merci pour ton message. jer te répondra.
 

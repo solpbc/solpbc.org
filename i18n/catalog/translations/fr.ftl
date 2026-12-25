@@ -393,7 +393,7 @@ solpbc.site.contact.send = { $state ->
     [sending] envoi en cours…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc ne te suit pas, ne fait pas de mesure d’audience et dépose ses engagements de confidentialité auprès de l’État. ton adresse e-mail nous parvient pour qu’on puisse te répondre. [1]lire notre politique de confidentialité[/1].
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc ne te suit pas, n’utilise pas d’analytics et dépose ses engagements de confidentialité auprès de l’État. ton e-mail nous parvient pour qu’on puisse te répondre. [1]lire notre politique de confidentialité[/1].
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = merci pour ton message. jer te répondra.
 

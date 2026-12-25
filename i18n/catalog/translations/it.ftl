@@ -445,7 +445,7 @@ solpbc.site.home.solpbclogo = logo di sol pbc
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc — una public benefit corporation (forma societaria in Colorado) che promuove l'autodeterminazione digitale. patti vincolanti della carta costitutiva proteggono i tuoi dati. strumenti di IA open source, privacy al primo posto. fondata da jeremie miller, creatore di XMPP.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc non venderà mai, né licenzierà, né sublicenzierà, né darà in locazione i tuoi dati, compresi i dati anonimizzati, aggregati o de-identificati. punto.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc non venderà mai i tuoi dati, né li darà in licenza, in sublicenza o in locazione, compresi i dati anonimizzati, aggregati o de-identificati. punto.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] è una piattaforma di diario personale. l'app di solstone prende ciò che condividi con lei, comprese le tue email, e tutto va nel tuo diario, una memoria open source e local-first su cui possono lavorare gli agenti che usi. il tuo diario è sempre privato, solo tuo.
 

@@ -456,7 +456,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = logo di sol pbc
 
 m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc — una public benefit corporation (forma societaria in Colorado) che promuove l'autodeterminazione digitale. patti vincolanti della carta costitutiva proteggono i tuoi dati. strumenti di IA open source, privacy al primo posto. fondata da jeremie miller, creatore di XMPP.
 
-m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc non venderà mai, né licenzierà, né sublicenzierà, né darà in locazione i tuoi dati, compresi i dati anonimizzati, aggregati o de-identificati. punto.
+m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc non venderà mai i tuoi dati, né li darà in licenza, in sublicenza o in locazione, compresi i dati anonimizzati, aggregati o de-identificati. punto.
 
 m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] è una piattaforma di diario personale. l'app di solstone prende ciò che condividi con lei, comprese le tue email, e tutto va nel tuo diario, una memoria open source e local-first su cui possono lavorare gli agenti che usi. il tuo diario è sempre privato, solo tuo.
 

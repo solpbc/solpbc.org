@@ -182,7 +182,7 @@ m736f6c7062632e736974652e6272616e64732e6e36323134313630 = { "6, 214, 160" }
 
 m736f6c7062632e736974652e6272616e64732e6e616d65 = nombre
 
-m736f6c7062632e736974652e6272616e64732e6e616d656973696e74656e74696f6e616c6f70706f73697465696e74726f657874726f69736f757477617264 = el nombre es la forma corta de extraordinary. se le aplican los mismos convenios que a jer, escritos en los articles of incorporation (documento constitutivo en Colorado) de sol pbc.
+m736f6c7062632e736974652e6272616e64732e6e616d656973696e74656e74696f6e616c6f70706f73697465696e74726f657874726f69736f757477617264 = el nombre es la forma corta de extraordinary. quien lo lleva está obligado por los mismos pactos que jer, escritos en los articles of incorporation (documento constitutivo en Colorado) de sol pbc.
 
 m736f6c7062632e736974652e6272616e64732e6e6f74737572656a75737461736b746865726573636f6e74616374666f726d = ¿tienes dudas? solo pregunta — hay un formulario de contacto en [1]{ "solpbc.org" }/contact[/1].
 
@@ -404,7 +404,7 @@ m736f6c7062632e736974652e636f6e746163742e73656e64_v69646c65 = enviar mensaje
 
 m736f6c7062632e736974652e636f6e746163742e73656e64_v73656e64696e67 = enviando…
 
-m736f6c7062632e736974652e636f6e746163742e736f6c706263646f65736e74747261636b796f75646f65736e74 = sol pbc no te rastrea, no usa analítica y presenta sus convenios de privacidad ante el estado. tu correo llega hasta nosotros para que podamos responderte. [1]lee nuestra política de privacidad[/1].
+m736f6c7062632e736974652e636f6e746163742e736f6c706263646f65736e74747261636b796f75646f65736e74 = sol pbc no te rastrea, no usa analítica y presenta sus pactos de privacidad ante el estado. tu correo llega hasta nosotros para que podamos responderte. [1]lee nuestra política de privacidad[/1].
 
 m736f6c7062632e736974652e636f6e746163742e7468616e6b737265616368696e676f75746a657277696c6c6765746261636b796f75 = gracias por escribir. jer te responderá.
 
@@ -420,13 +420,13 @@ m736f6c7062632e736974652e636f6e746163742e796f75726d6573736167656861736265656e736
 
 m736f6c7062632e736974652e636f6e746163742e796f75726e616d65 = tu nombre
 
-m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = después de que jer deje de ser director, los convenios solo se pueden enmendar para fortalecer estas protecciones. las enmiendas que las debiliten quedan vedadas para siempre.
+m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = después de que jer deje de ser director, los pactos solo se pueden enmendar para fortalecer estas protecciones. las enmiendas que las debiliten quedan vedadas para siempre.
 
-m736f6c7062632e736974652e686f6d652e616e796d65726765726163717569736974696f6e6f727472616e73666572636f6e74726f6c6973636f6e646974 = cualquier fusión, adquisición o transferencia de control es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y tiene que asumir convenios no menos protectores que los de article 8 de los articles of incorporation (documento constitutivo en Colorado) de sol pbc. no se permite la adquisición por una entidad que no esté obligada por estas protecciones.
+m736f6c7062632e736974652e686f6d652e616e796d65726765726163717569736974696f6e6f727472616e73666572636f6e74726f6c6973636f6e646974 = cualquier fusión, adquisición o transferencia de control es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y tiene que asumir pactos no menos protectores que los de article 8 de los articles of incorporation (documento constitutivo en Colorado) de sol pbc. no se permite la adquisición por una entidad que no esté obligada por estas protecciones.
 
 m736f6c7062632e736974652e686f6d652e636f6e74696e756974796265796f6e64666f756e646572 = continuidad más allá del fundador
 
-m736f6c7062632e736974652e686f6d652e647572696e676a657273737465776172647368697061736469726563746f72636f6d70616e7973 = durante la administración de jer como director, los convenios de la empresa no se pueden enmendar sin su consentimiento personal y por escrito, un derecho que no se puede delegar.
+m736f6c7062632e736974652e686f6d652e647572696e676a657273737465776172647368697061736469726563746f72636f6d70616e7973 = durante la administración de jer como director, los pactos de la empresa no se pueden enmendar sin su consentimiento personal y por escrito, un derecho que no se puede delegar.
 
 m736f6c7062632e736974652e686f6d652e666f756e6465646a6572656d69656d696c6c6572 = fundada por jeremie miller
 
@@ -436,13 +436,13 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = mandat
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = compromisos de gobernanza
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = si jer deja de ser director, la persona encargada de designar a su sucesor, nombrada en los articles of incorporation (documento constitutivo en Colorado) y que al inicio es nuestro abogado externo, ramon rhymes, cubre la vacante en la junta directiva eligiendo a un director comprometido con el mismo propósito de beneficio público y los mismos convenios vinculantes.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = si jer deja de ser director, la persona encargada de designar a su sucesor, nombrada en los articles of incorporation (documento constitutivo en Colorado) y que al inicio es nuestro abogado externo, ramon rhymes, cubre la vacante en la junta directiva eligiendo a un director comprometido con el mismo propósito de beneficio público y los mismos pactos vinculantes.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = solo sucesores alineados con la misión
 
 m736f6c7062632e736974652e686f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573 = © 2026 sol pbc · solpbc.org · [1]privacidad[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]contacto[/5] · sol pbc, solstone y vit son marcas comerciales de sol pbc.
 
-m736f6c7062632e736974652e686f6d652e7075626c696362656e65666974636f72706f726174696f6e62696e64696e6763686172746572636f76656e616e7473 = una public benefit corporation (forma societaria en Colorado) con convenios vinculantes de la carta constitutiva: tus datos nunca se venden; cualquier adquisición es condicional a que el sucesor preserve estas protecciones. herramientas de IA de código abierto, con la privacidad primero.
+m736f6c7062632e736974652e686f6d652e7075626c696362656e65666974636f72706f726174696f6e62696e64696e6763686172746572636f76656e616e7473 = una public benefit corporation (forma societaria en Colorado) con pactos vinculantes de la carta constitutiva: tus datos nunca se venden; cualquier adquisición es condicional a que el sucesor preserve estas protecciones. herramientas de IA de código abierto, con la privacidad primero.
 
 m736f6c7062632e736974652e686f6d652e7265616461727469636c6573696e636f72706f726174696f6e7265616462796c617773616d656e64656472657374 = [1]leer los articles of incorporation[/1] · [2]leer los bylaws[/2] · [3]articles modificados y refundidos (PDF, 2026-05-01)[/3] · [4]presentación original de incorporación (PDF, 2026-01-01)[/4]
 
@@ -454,7 +454,7 @@ m736f6c7062632e736974652e686f6d652e736f6c7062636469676974616c73656c6664657465726
 
 m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = logo de sol pbc
 
-m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc — una public benefit corporation (forma societaria en Colorado) que avanza la autodeterminación digital. unos convenios vinculantes de la carta constitutiva protegen tus datos. herramientas de IA de código abierto, con la privacidad primero. la fundó jeremie miller, creador de XMPP.
+m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc — una public benefit corporation (forma societaria en Colorado) que avanza la autodeterminación digital. los pactos vinculantes de la carta constitutiva protegen tus datos. herramientas de IA de código abierto, con la privacidad primero. la fundó jeremie miller, creador de XMPP.
 
 m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc nunca venderá, licenciará, sublicenciará ni arrendará tus datos, incluidos los datos anonimizados, agregados o desidentificados. punto.
 
@@ -484,7 +484,7 @@ m736f6c7062632e736974652e6d697373696e672e6272616e64617373657473 = recursos de ma
 
 m736f6c7062632e736974652e6d697373696e672e636f6e746163747573 = contáctanos
 
-m736f6c7062632e736974652e6d697373696e672e6e32303236736f6c706263796f75726461746169736e65766572736f6c64 = © 2026 [1]sol pbc[/1] · tus datos nunca se venden — unos convenios vinculantes de la carta constitutiva los protegen. sol pbc, solstone y vit son marcas comerciales de sol pbc.
+m736f6c7062632e736974652e6d697373696e672e6e32303236736f6c706263796f75726461746169736e65766572736f6c64 = © 2026 [1]sol pbc[/1] · tus datos nunca se venden — los pactos vinculantes de la carta constitutiva los protegen. sol pbc, solstone y vit son marcas comerciales de sol pbc.
 
 m736f6c7062632e736974652e6d697373696e672e706167656e6f74666f756e64 = página no encontrada.
 
