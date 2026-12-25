@@ -26,7 +26,7 @@ if (dev) {
     const targetsOut = join(temp, 'targets');
     const result = spawnSync(
       compiler,
-      ['targets', join(root, 'i18n/catalog'), '--channel', 'development', '--fallback-stale', '--locale', locale, '--target', 'esm', '--out', targetsOut],
+      ['targets', join(root, 'i18n/catalog'), '--channel', 'development', '--fallback-stale', '--target', 'esm', '--out', targetsOut],
       { encoding: 'utf8' },
     );
     if (result.status !== 0) throw new Error(`Catalog compiler failed: ${result.error || result.stderr || result.stdout}`);
