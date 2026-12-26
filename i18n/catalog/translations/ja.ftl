@@ -407,7 +407,7 @@ solpbc.site.contact.send = { $state ->
 
 solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbcはトラッキングをせず、アナリティクスを使わず、プライバシーについての誓約を州に正式に届け出ています。メールアドレスは、返信できるようにsol pbcに届きます。[1]プライバシーポリシーを読む[/1]。
 
-solpbc.site.contact.thanksreachingoutjerwillgetbackyou = メッセージを受け取りました。jerが返信します。
+solpbc.site.contact.thanksreachingoutjerwillgetbackyou = お問い合わせありがとうございます。jerが返信します。
 
 solpbc.site.contact.thatdidntsendpleasetryagainor = 送信できませんでした。もう一度試すか、jer at solpbc dot orgにメールを送ってください。
 
