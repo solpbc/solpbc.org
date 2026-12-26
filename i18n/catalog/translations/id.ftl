@@ -366,7 +366,7 @@ solpbc.site.chrome.bylaws = bylaws
 
 solpbc.site.chrome.contact = kontak
 
-solpbc.site.chrome.english.notice = kebijakan privasi tersedia dalam bahasa Inggris. jika Anda memiliki pertanyaan, tanyakan di support.solstone.app.
+solpbc.site.chrome.english.notice = kebijakan privasi menggunakan bahasa Inggris. jika Anda memiliki pertanyaan, tanyakan di support.solstone.app.
 
 solpbc.site.chrome.language = bahasa
 

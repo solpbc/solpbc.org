@@ -366,7 +366,7 @@ m736f6c7062632e736974652e6368726f6d652e62796c617773 = bylaws
 
 m736f6c7062632e736974652e6368726f6d652e636f6e74616374 = kontak
 
-m736f6c7062632e736974652e6368726f6d652e656e676c6973682e6e6f74696365 = kebijakan privasi tersedia dalam bahasa Inggris. jika Anda memiliki pertanyaan, tanyakan di support.solstone.app.
+m736f6c7062632e736974652e6368726f6d652e656e676c6973682e6e6f74696365 = kebijakan privasi menggunakan bahasa Inggris. jika Anda memiliki pertanyaan, tanyakan di support.solstone.app.
 
 m736f6c7062632e736974652e6368726f6d652e6c616e6775616765 = bahasa
 
