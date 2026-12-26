@@ -114,7 +114,7 @@ solpbc.site.brands.extro = extro
 
 solpbc.site.brands.extroissolpbcsaicofounder = extro는 jer가 전략, 법무, 재무, 운영 전반에 걸쳐 sol pbc를 날마다 운영하도록 돕는 AI 에이전트예요. 제품도 아니고 챗봇도 아니에요.
 
-solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = 이 이름들을 신뢰하는 사람들을 보호하기 위한 몇 가지예요:
+solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = 이 이름을 신뢰하는 사람들을 보호하기 위한 몇 가지:
 
 solpbc.site.brands.ffffff = { $tok }
 
@@ -184,7 +184,7 @@ solpbc.site.brands.name = 이름
 
 solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = 이 이름은 extraordinary를 줄인 말이에요. extro는 jer와 똑같은 확약에 구속되고, 그 확약은 sol pbc의 articles of incorporation(콜로라도주법에 따른 기본정관)에 적혀 있어요.
 
-solpbc.site.brands.notsurejustasktherescontactform = 잘 모르겠나요? 그냥 물어 보세요. 문의 양식은 [1]{ $dom1 }/contact[/1]에 있어요.
+solpbc.site.brands.notsurejustasktherescontactform = 잘 모르겠나요? 그냥 물어보세요. 문의 양식은 [1]{ $dom1 }/contact[/1]에 있어요.
 
 solpbc.site.brands.onesentence = 한 문장
 
@@ -268,7 +268,7 @@ solpbc.site.brands.tagline = 태그라인
 
 solpbc.site.brands.thatswholestanceitssamestance = 이게 저희 입장의 전부이고, 제품의 입장과도 같아요. 개발자 도구를 열어 봐도 아무것도 나오지 않는 브랜드 페이지예요. 계정도, 추적도, 쿠키도, 이용 행태 분석도, 제3자의 그 무엇도 없어요. 저희는 신뢰를 측정하기보다 얻고 싶어요.
 
-solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = 회사 wordmark는 solstone의 빛줄기, 고리, 팔레트(금색 [1]#FFCC33[/1], 주황색 [2]#E8913A[/2])를 함께 쓰지만 한 가지가 달라요. 세 글자로 된 글리프를 담을 수 있도록 고리가 더 넓어요. 전체 팔레트는 [3]solstone 브랜드 페이지[/3]에 있어요.
+solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = 회사 wordmark는 solstone의 빛살, 고리, 팔레트(금색 [1]#FFCC33[/1], 주황색 [2]#E8913A[/2])를 함께 쓰지만 한 가지가 달라요. 세 글자로 된 글리프를 담을 수 있도록 고리가 더 넓어요. 전체 팔레트는 [3]solstone 브랜드 페이지[/3]에 있어요.
 
 solpbc.site.brands.theseassetsarefreeusepresswritingabout = 이 자료는 자유롭게 쓸 수 있어요. 보도할 때, 저희에 대한 글을 쓸 때, 연동 기능을 만들 때, 프로젝트가 solstone 또는 vit 도구와 함께 작동한다는 것을 보여 줄 때 쓸 수 있어요. 계정도, 양식도, 허락을 구하는 이메일도 필요 없어요. 필요한 만큼 가져다 쓰세요.
 
@@ -282,7 +282,7 @@ solpbc.site.brands.use = 용도
 
 solpbc.site.brands.using = 사용 방법
 
-solpbc.site.brands.usingthese = 이 자료의 사용 방법
+solpbc.site.brands.usingthese = 자료 사용하기
 
 solpbc.site.brands.v = { $tok }
 
