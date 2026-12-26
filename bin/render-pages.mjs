@@ -373,8 +373,8 @@ const BADGES = {
   vit: { words: [null, 'solpbc.site.brands.enabled'], panels: [38, 70], shown: 160 },
   social: { words: ['solpbc.site.brands.opensource', 'solpbc.site.brands.social'], panels: [88, 68], shown: 188 },
 };
+const FULL_WIDTH = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\u30fc]/u;
 const SCRIPT_UNITS = [
-  [/\p{Script=Han}/u, 11],
   [/\p{Script=Myanmar}/u, 8.6],
   [/\p{Script=Telugu}/u, 8.6],
   [/\p{Script=Devanagari}/u, 6],
@@ -387,9 +387,15 @@ const SCRIPT_UNITS = [
 
 export function badgeTextWidth(text) {
   let width = 0;
-  for (const ch of text.normalize('NFD')) {
-    if (/\p{Mn}/u.test(ch)) continue;
-    width += SCRIPT_UNITS.find(([re]) => re.test(ch))?.[1] ?? 6.8;
+  for (const ch of text.normalize('NFC')) {
+    if (FULL_WIDTH.test(ch)) {
+      width += 11;
+      continue;
+    }
+    for (const part of ch.normalize('NFD')) {
+      if (/\p{Mn}/u.test(part)) continue;
+      width += SCRIPT_UNITS.find(([re]) => re.test(part))?.[1] ?? 6.8;
+    }
   }
   return width;
 }

@@ -153,3 +153,17 @@ test('a readme badge keeps its English artwork and widens for a longer translate
   assert.equal(spanish.total, spanish.left + spanish.right);
   assert.equal(spanish.right, english.right);
 });
+
+test('a readme badge sizes full-width kana and Hangul syllables at full-width metrics', () => {
+  const words = { 'solpbc.site.brands.opensource': 'open source', 'solpbc.site.brands.social': 'social' };
+  const kana = { 'solpbc.site.brands.opensource': 'オープンソース', 'solpbc.site.brands.social': 'ソーシャル' };
+  const hangul = { 'solpbc.site.brands.opensource': '오픈 소스', 'solpbc.site.brands.social': '소셜' };
+  const english = badgeGeometry('social', (id) => words[id]);
+  const ja = badgeGeometry('social', (id, source) => (source ? words : kana)[id]);
+  const ko = badgeGeometry('social', (id, source) => (source ? words : hangul)[id]);
+  // 7 full-width kana + prolonged sound mark exceed English "open source" width.
+  assert.ok(ja.left > english.left, `expected ja.left (${ja.left}) > english.left (${english.left})`);
+  // 4 Hangul syllables + space stay compact rather than expanding into decomposed jamo.
+  assert.ok(ko.left < english.left, `expected ko.left (${ko.left}) < english.left (${english.left})`);
+  assert.ok(ko.left >= 60, `expected ko.left (${ko.left}) to keep panel padding`);
+});
