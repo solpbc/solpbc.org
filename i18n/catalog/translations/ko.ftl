@@ -148,7 +148,7 @@ solpbc.site.brands.logoswordmarks = 로고 및 wordmark
 
 solpbc.site.brands.markfullcolorlight = 로고, 풀 컬러, 밝은 배경
 
-solpbc.site.brands.markissunringnamesetinsideit = 로고는 해 모양 고리 안에 이름을 넣은 모습이에요. 고리는 일부러 열어 두었어요. 상자 안에 들어앉지 않고 어떤 배경에서도 숨을 쉬어요. 주황색 값은 하나가 아니라 둘이에요. 밝은 주황색이 접근성 대비 기준을 통과하지 못하는 곳에서는, 저희가 가장 자주 쓰는 배경에서도, 더 어두운 주황색으로 바꿔요. 이 규칙은 선택 사항이 아니에요. 이 브랜드의 가치는 신뢰이고, 브랜드의 화면이 그것을 읽으려는 사람들을 저버리는 순간 신뢰는 무너져요.
+solpbc.site.brands.markissunringnamesetinsideit = 로고는 해 모양 고리 안에 이름을 넣은 모습이에요. 고리는 일부러 열어 두었어요. 상자 안에 들어앉지 않고 어떤 배경에서도 숨을 쉬어요. 주황색 값은 하나가 아니라 둘이에요. 밝은 주황색이 접근성 대비 기준을 통과하지 못하는 곳에서는, 저희가 가장 자주 쓰는 배경에서도, 더 어두운 주황색으로 바꿔요. 이 규칙은 선택 사항이 아니에요. 이 브랜드의 가치는 신뢰이고, 브랜드 자체의 화면이 읽으려는 사람들에게 제 역할을 하지 못하는 순간 신뢰는 무너져요.
 
 solpbc.site.brands.markisvreadsasoneword = 로고 자체가 v이고, 전체가 한 단어로 읽힘
 
@@ -184,7 +184,7 @@ solpbc.site.brands.name = 이름
 
 solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = 이 이름은 extraordinary를 줄인 말이에요. extro는 jer와 똑같은 확약에 구속되고, 그 확약은 sol pbc의 articles of incorporation(콜로라도주법에 따른 기본정관)에 적혀 있어요.
 
-solpbc.site.brands.notsurejustasktherescontactform = 잘 모르겠나요? 그냥 물어보세요. 문의 양식은 [1]{ $dom1 }/contact[/1]에 있어요.
+solpbc.site.brands.notsurejustasktherescontactform = 잘 모르겠나요? 그냥 물어 보세요. 문의 양식은 [1]{ $dom1 }/contact[/1]에 있어요.
 
 solpbc.site.brands.onesentence = 한 문장
 
@@ -382,7 +382,7 @@ solpbc.site.chrome.solpbc = sol pbc
 
 solpbc.site.chrome.solpbcorg = ← { $dom1 }
 
-solpbc.site.contact.aiisusedscreenyourmessage = 메시지를 거르는 데 AI를 사용해요.
+solpbc.site.contact.aiisusedscreenyourmessage = 메시지를 사전 검토하는 데 AI를 사용해요.
 
 solpbc.site.contact.backsolpbcorg = ← { $dom1 } 사이트로 돌아가기
 
