@@ -56,7 +56,7 @@ solpbc.site.brands.copysvg = { $state ->
     [manual] 選択してコピー
 }
 
-solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = "{ $mark1 }をコピー"は、2つのコードポイントからなる文字列{ $mark1 }（U+0076 U+0307）をそのままコピーします。"定数をコピー"は、次のテキストをそのままコピーします: [1]const VIT_MARK = '{ $mark1 }';[/1]
+solpbc.site.brands.copyvcopiesliteraltwocodepointstringv = 「{ $mark1 }をコピー」は、2つのコードポイントからなる文字列{ $mark1 }（U+0076 U+0307）をそのままコピーします。「定数をコピー」は、次のテキストをそのままコピーします: [1]const VIT_MARK = '{ $mark1 }';[/1]
 
 solpbc.site.brands.copyvitmark = { $state ->
    *[idle] { $mark }をコピー
@@ -72,7 +72,7 @@ solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = 色はHEXで定義
 
 solpbc.site.brands.diecutstickernearblack = ダイカットステッカー（黒に近い背景）
 
-solpbc.site.brands.diecutstickeropensourceissocialwhite = ダイカットステッカー、"オープンソースはソーシャル"（白い背景）
+solpbc.site.brands.diecutstickeropensourceissocialwhite = ダイカットステッカー、「オープンソースはソーシャル」（白い背景）
 
 solpbc.site.brands.dodont = 良い例 · 悪い例
 
@@ -94,7 +94,7 @@ solpbc.site.brands.dontstretched = 悪い例: 引き伸ばす
 
 solpbc.site.brands.dontuseourmarksornamesimply = sol pbcが作っていないものや関わっていないものについて、sol pbcが作った、推奨している、または提携していると思わせる形で、sol pbcのロゴや名前を使わないでください
 
-solpbc.site.brands.dontusethemasyourownproduct = 自分の製品、アプリ、ソーシャルアカウントを表すものとして使わないでください。常識的に見て"これはsol pbcだ"と受け取られる使い方も、しないでください
+solpbc.site.brands.dontusethemasyourownproduct = 自分の製品、アプリ、ソーシャルアカウントを表すものとして使わないでください。常識的に見て「これはsol pbcだ」と受け取られる使い方も、しないでください
 
 solpbc.site.brands.download = ダウンロード
 
@@ -192,7 +192,7 @@ solpbc.site.brands.opensource = オープンソース
 
 solpbc.site.brands.opensourceissocial = オープンソースはソーシャル
 
-solpbc.site.brands.opensourceissocialbadge = "オープンソースはソーシャル"のバッジ
+solpbc.site.brands.opensourceissocialbadge = 「オープンソースはソーシャル」のバッジ
 
 solpbc.site.brands.pbcwordmark = pbc-wordmark
 
