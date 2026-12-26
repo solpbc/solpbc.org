@@ -84,6 +84,8 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* Korean is written with spaces, so a line ends at one and never inside a word. */
+html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background: var(--bg);

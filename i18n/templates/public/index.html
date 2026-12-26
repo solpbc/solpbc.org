@@ -43,6 +43,8 @@
             padding: 0;
             box-sizing: border-box;
         }
+        /* Korean is written with spaces, so a line ends at one and never inside a word. */
+        html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
         body {
             min-height: 100vh;
             display: flex;

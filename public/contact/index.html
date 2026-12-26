@@ -46,6 +46,8 @@
         U+2C60-2C7F, U+A720-A7FF;
 }
 
+/* Korean is written with spaces, so a line ends at one and never inside a word. */
+html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 body {
     font-family: system-ui, -apple-system, sans-serif;
     background: var(--paper);
