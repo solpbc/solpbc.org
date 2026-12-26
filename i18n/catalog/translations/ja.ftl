@@ -10,7 +10,7 @@ solpbc.site.brands.badgevitenabledflat = badge-vit-enabled-flat
 
 solpbc.site.brands.badgeviticononly = badge-vit-icon-only
 
-solpbc.site.brands.boxed = 枠付き
+solpbc.site.brands.boxed = 枠で囲む
 
 solpbc.site.brands.brand = ブランド
 
@@ -76,7 +76,7 @@ solpbc.site.brands.diecutstickeropensourceissocialwhite = ダイカットステ�
 
 solpbc.site.brands.dodont = 良い例 · 悪い例
 
-solpbc.site.brands.dontboxed = 悪い例: 枠付き
+solpbc.site.brands.dontboxed = 悪い例: 枠で囲む
 
 solpbc.site.brands.donteffected = 悪い例: 効果を付ける
 
@@ -282,7 +282,7 @@ solpbc.site.brands.use = 用途
 
 solpbc.site.brands.using = 使い方
 
-solpbc.site.brands.usingthese = 素材の使い方
+solpbc.site.brands.usingthese = 使い方
 
 solpbc.site.brands.v = { $tok }
 
