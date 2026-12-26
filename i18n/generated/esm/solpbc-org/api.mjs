@@ -20,6 +20,8 @@ const LOCALES = {
   "fr": { bundleLocale: "fr", cardinal: "one-zero-many" },
   "pt-BR": { bundleLocale: "pt-BR", cardinal: "one-zero-many" },
   "id": { bundleLocale: "id", cardinal: "other" },
+  "ja": { bundleLocale: "ja", cardinal: "other" },
+  "ko": { bundleLocale: "ko", cardinal: "other" },
 };
 
 const CATEGORIES = {

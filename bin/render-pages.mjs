@@ -148,6 +148,8 @@ const PICKER_LOCALE_ORDER = [
   'th',
   'my',
   'zh-Hans',
+  'ja',
+  'ko',
 ];
 
 const PICKER_GLOBE_SVG =

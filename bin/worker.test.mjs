@@ -110,6 +110,14 @@ test('shared negotiator handles site Accept-Language cases', () => {
     assert.equal(negotiateAcceptLanguage(tag, ['en-US', 'id']), 'id', tag);
   }
   assert.equal(negotiateAcceptLanguage('ms-MY', ['en-US', 'id']), 'en-US');
+  for (const tag of ['ja', 'ja-JP', 'ja-Jpan-JP', 'vi-VN,ja;q=0.8']) {
+    assert.equal(negotiateAcceptLanguage(tag, ['en-US', 'ja']), 'ja', tag);
+  }
+  assert.equal(negotiateAcceptLanguage('ja-Latn', ['en-US', 'ja']), 'en-US');
+  for (const tag of ['ko', 'ko-KR', 'ko-Kore-KR', 'vi-VN,ko;q=0.8']) {
+    assert.equal(negotiateAcceptLanguage(tag, ['en-US', 'ko']), 'ko', tag);
+  }
+  assert.equal(negotiateAcceptLanguage('ko-Latn', ['en-US', 'ko']), 'en-US');
   assert.equal(negotiateAcceptLanguage('pt-Cyrl', ['en-US', 'pt-BR']), 'en-US');
   assert.equal(negotiateAcceptLanguage('pt-BR', ['en-US', 'pt-BR']), 'pt-BR');
 
