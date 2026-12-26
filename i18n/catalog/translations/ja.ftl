@@ -238,7 +238,7 @@ solpbc.site.brands.solpbc32pixels = 32ピクセルのsol pbc
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbcの余白の図
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbcは、コロラド州のpublic benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。オープンソースで、プライバシーを尊重する、デジタルにおける自己決定のためのツールを作り、一人ひとりが自分の個人データを直接集めて、そこから気づきを得られるようにしています。主力製品のsolstoneは、オープンソースでローカルファーストの、個人のためのジャーナルプラットフォームです。共有したものをsolstoneアプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルは、使っているエージェントが作業に生かせる記憶です。いつも非公開で、あなただけのものです。sol pbcのarticles of incorporation（基本定款）にある拘束力のある誓約が、プライバシーについての約束を固定しています。どの承継者も、保護の水準がこれを下回らない誓約を引き受けなければなりません。また、データを販売することは決してありません。この誓約は、創業者本人の署名なしには改正できません。創業者の後は、文言を強めることだけができ、弱めることは決してできません。2026年に、jer（XMPP/Jabberの作者）が設立しました。
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbcは、public benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。オープンソースで、プライバシーを尊重する、デジタルにおける自己決定のためのツールを作り、一人ひとりが自分の個人データを直接集めて、そこから気づきを得られるようにしています。主力製品のsolstoneは、オープンソースでローカルファーストの、個人のためのジャーナルプラットフォームです。共有したものをsolstoneアプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルは、使っているエージェントが作業に生かせる記憶です。いつも非公開で、あなただけのものです。sol pbcのarticles of incorporation（基本定款）にある拘束力のある誓約が、プライバシーについての約束を守るよう同社に義務付けています。どの承継者も、保護の水準がこれを下回らない誓約を引き受けなければなりません。また、あなたのデータが販売されることは決してありません。この誓約は、創業者本人の署名なしには改正できません。創業者の後は、文言を強めることだけができ、弱めることは決してできません。2026年に、jer（XMPP/Jabberの作者）が設立しました。
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbcは、solstoneとvitを手がけるpublic benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。
 
@@ -423,7 +423,7 @@ solpbc.site.contact.yourname = 名前
 
 solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = jerが取締役でなくなった後は、これらの保護を強める場合にのみ、誓約を改正できます。弱める改正は、永久に排除されています。
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 合併、買収、支配権の移転には、すべて条件があります。承継者は、実質的に同等のbenefit purposeを維持するよう法的に拘束されなければならず、sol pbcのarticles of incorporationのarticle 8にある誓約を下回らない保護を定めた誓約を引き受けなければなりません。これらの保護に拘束されない主体による買収は、認められません。
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 合併、買収、支配権の移転には、すべて条件があります。承継者は、実質的に同等のbenefit purposeを維持するよう法的に拘束されなければならず、保護の水準がsol pbcのarticles of incorporationのarticle 8にある誓約の保護水準を下回らない誓約を引き受けなければなりません。これらの保護に拘束されない主体による買収は、認められません。
 
 solpbc.site.home.continuitybeyondfounder = 創業者の後の継続性
 
@@ -437,13 +437,13 @@ solpbc.site.home.founderstewardship = 創業者が会社を預かり守ること
 
 solpbc.site.home.governancecommitments = ガバナンスについての約束
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jerが取締役でなくなった場合、それによって生じる取締役会の欠員は、articles of incorporation（基本定款）で指名された承継者指名人（当初は社外の弁護士、ramon rhymes）が補充します。承継者指名人は、同じbenefit purposeと、同じ拘束力のある誓約に取り組む取締役を選びます。
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jerが取締役でなくなった場合、それによって生じる取締役会の欠員は、articles of incorporation（基本定款）で指名された承継者指名人（当初は社外の弁護士、ramon rhymes）が補充します。承継者指名人は、同じbenefit purposeの実現に尽力し、法的拘束力のある同じ誓約を守る意志のある取締役を選びます。
 
 solpbc.site.home.missionalignedsuccessorsonly = 使命を共有する承継者のみ
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]プライバシー[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]ブログ[/4] · [5]お問い合わせ[/5] · sol pbc、solstone、vitは、sol pbcの商標です。
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = 会社の設立文書に拘束力のある誓約を定めた、public benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。データを販売することは決してありません。どの買収も、承継者がこれらの保護を維持することが条件です。オープンソースで、プライバシーを最優先にするAIツールを作っています。
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = 会社の設立文書に拘束力のある誓約を定めた、public benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。あなたのデータが販売されることは決してありません。どの買収も、承継者がこれらの保護を維持することが条件です。オープンソースで、プライバシーを最優先にするAIツールを作っています。
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]articles of incorporationを読む[/1] · [2]bylaws（附属定款）を読む[/2] · [3]amended and restated articles（改正後の全文、PDF、2026-05-01）[/3] · [4]設立時の届け出の原本（PDF、2026-01-01）[/4]
 
@@ -455,9 +455,9 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc: デジタルにおけ
 
 solpbc.site.home.solpbclogo = sol pbcのロゴ
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbcは、デジタルにおける自己決定を推進するpublic benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。会社の設立文書にある拘束力のある誓約が、データを守ります。オープンソースで、プライバシーを最優先にするAIツールを作っています。XMPPの作者であるjeremie millerが設立しました。
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbcは、デジタルにおける自己決定を推進するpublic benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。会社の設立文書にある拘束力のある誓約が、あなたのデータを守ります。オープンソースで、プライバシーを最優先にするAIツールを作っています。XMPPの作者であるjeremie millerが設立しました。
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbcがデータを販売、ライセンス供与、サブライセンス供与、リースすることは決してありません。匿名化されたデータ、集計されたデータ、個人を特定できる情報を取り除いたデータも同じです。例外はありません。
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbcがあなたのデータを販売、ライセンス供与、サブライセンス供与、リースすることは決してありません。匿名化されたデータ、集計されたデータ、個人を特定できる情報を取り除いたデータも同じです。例外はありません。
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1]は、個人のためのジャーナルプラットフォームです。メールも含めて、共有したものをsolstoneアプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルは、使っているエージェントが作業に生かせる、オープンソースでローカルファーストの記憶です。いつも非公開で、あなただけのものです。
 
@@ -477,7 +477,7 @@ solpbc.site.home.whatwemake = 作っているもの
 
 solpbc.site.home.wikipediablueskylinkedincontact = [1]wikipedia[/1] · [2]bluesky[/2] · [3]linkedin[/3] · [4]お問い合わせ[/4]
 
-solpbc.site.home.yourdataisneversold = データを販売することは決してありません
+solpbc.site.home.yourdataisneversold = あなたのデータが販売されることは決してありません
 
 solpbc.site.missing.backsolpbcorg = { $dom1 }に戻る
 
@@ -485,7 +485,7 @@ solpbc.site.missing.brandassets = ブランド素材
 
 solpbc.site.missing.contactus = お問い合わせ
 
-solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · データを販売することは決してありません。会社の設立文書にある拘束力のある誓約が、データを守っています。sol pbc、solstone、vitは、sol pbcの商標です。
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · あなたのデータが販売されることは決してありません。会社の設立文書にある拘束力のある誓約が、あなたのデータを守っています。sol pbc、solstone、vitは、sol pbcの商標です。
 
 solpbc.site.missing.pagenotfound = ページが見つかりません。
 

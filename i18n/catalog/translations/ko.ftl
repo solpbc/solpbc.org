@@ -238,7 +238,7 @@ solpbc.site.brands.solpbc32pixels = 32픽셀 크기의 sol pbc
 
 solpbc.site.brands.solpbcclearspacediagram = sol pbc 여백 다이어그램
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc는 디지털 자기결정을 위해 오픈 소스이며 프라이버시를 존중하는 도구를 만드는 콜로라도주의 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 이 도구로 개인은 자신의 개인 데이터를 직접 모으고 그 데이터에서 통찰을 얻을 수 있어요. 회사의 대표 제품은 오픈 소스이며 로컬 우선인 개인 저널 플랫폼 solstone이에요. solstone 앱은 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 내 저널은 내가 쓰는 에이전트가 바탕으로 삼아 일할 수 있는 기억이고, 언제나 비공개이며, 오직 나만의 것이에요. sol pbc의 articles of incorporation(콜로라도주법에 따른 기본정관)에 담긴 구속력 있는 확약이 프라이버시 약속을 고정해 두고 있어요. 어떤 승계인이든 보호 수준이 이보다 낮지 않은 확약을 의무로 져야 하고, 내 데이터는 결코 판매되지 않아요. 이 확약은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요. XMPP/Jabber를 만든 jer가 2026년에 설립했어요.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc는 디지털 자기결정을 위해 오픈 소스이며 프라이버시를 존중하는 도구를 만드는 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 이 도구로 개인은 자신의 개인 데이터를 직접 모으고 그 데이터에서 통찰을 얻을 수 있어요. 회사의 대표 제품은 오픈 소스이며 로컬 우선인 개인 저널 플랫폼 solstone이에요. solstone 앱은 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 내 저널은 내가 쓰는 에이전트가 바탕으로 삼아 일할 수 있는 기억이고, 언제나 비공개이며, 오직 나만의 것이에요. sol pbc의 articles of incorporation(콜로라도주법에 따른 기본정관)에 담긴 구속력 있는 확약에 따라 회사는 프라이버시 약속을 지킬 의무가 있어요. 어떤 승계인이든 보호 수준이 이보다 낮지 않은 확약을 승계해야 하고, 내 데이터는 결코 판매되지 않아요. 이 확약은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요. XMPP/Jabber를 만든 jer가 2026년에 설립했어요.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc는 solstone과 vit의 제작사인 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요.
 
@@ -405,7 +405,7 @@ solpbc.site.contact.send = { $state ->
     [sending] 보내는 중…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc는 나를 추적하지 않고, 이용 행태 분석을 사용하지 않으며, 프라이버시 확약을 콜로라도주 정부에 제출해요. 이메일은 저희가 답장할 수 있도록 저희에게 전달돼요. [1]저희 개인정보 처리방침을 읽어 보세요[/1].
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc는 나를 추적하지 않고, 이용 행태 분석을 사용하지 않으며, 프라이버시 확약을 주 정부에 정식으로 제출해요. 이메일은 저희가 답장할 수 있도록 저희에게 전달돼요. [1]저희 개인정보 처리방침을 읽어 보세요[/1].
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = 연락 감사해요. jer가 답장할 거예요.
 
@@ -423,7 +423,7 @@ solpbc.site.contact.yourname = 이름
 
 solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = jer가 이사로 재임하지 않게 된 뒤에는, 이러한 보호를 강화하기 위해서만 확약을 개정할 수 있어요. 보호를 약화하는 개정은 영원히 막혀 있어요.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 합병, 인수 또는 지배권 이전에는 모두 조건이 붙어요. 승계인은 실질적으로 동등한 공익 목적을 보존할 법적 의무를 져야 하고, sol pbc의 articles of incorporation 중 article 8에 있는 확약보다 보호 수준이 낮지 않은 확약을 의무로 져야 해요. 이러한 보호에 구속되지 않는 주체의 인수는 허용되지 않아요.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = 합병, 인수 또는 지배권 이전에는 모두 조건이 붙어요. 승계인은 실질적으로 동등한 공익 목적을 보존할 법적 의무를 져야 하고, sol pbc의 articles of incorporation 중 article 8에 있는 확약보다 보호 수준이 낮지 않은 확약을 승계해야 해요. 이러한 보호에 구속되지 않는 주체가 회사를 인수하는 것은 허용되지 않아요.
 
 solpbc.site.home.continuitybeyondfounder = 창업자 이후의 연속성
 
@@ -437,13 +437,13 @@ solpbc.site.home.founderstewardship = 창업자가 책임지고 돌봄
 
 solpbc.site.home.governancecommitments = 지배구조에 관한 약속
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer가 이사로 재임하지 않게 되면, 그로 인해 생긴 이사회 공석은 articles of incorporation(콜로라도주법에 따른 기본정관)에 명시된 후임자 지명인(처음에는 저희 외부 법률 고문 ramon rhymes)이 채워요. 후임자 지명인은 같은 공익 목적과 구속력 있는 같은 확약을 지키기로 한 이사를 선정해요.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer가 이사로 재임하지 않게 되면, 그로 인해 생긴 이사회 공석은 articles of incorporation(콜로라도주법에 따른 기본정관)에 명시된 후임자 지명인(처음에는 저희 외부 법률 고문 ramon rhymes)이 채워요. 후임자 지명인은 같은 공익 목적에 헌신하고 같은 구속력 있는 확약을 지킬 이사를 선정해요.
 
 solpbc.site.home.missionalignedsuccessorsonly = 사명을 같이하는 승계인만
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]개인정보 보호[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]블로그[/4] · [5]문의[/5] · sol pbc, solstone, vit 명칭은 sol pbc의 상표예요.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = 회사의 설립 문서에 구속력 있는 확약을 담은 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 내 데이터는 결코 판매되지 않아요. 모든 인수에는 승계인이 이러한 보호를 보존해야 한다는 조건이 붙어요. 오픈 소스이며 개인정보 보호를 우선하는 AI 도구예요.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = 회사의 설립 문서에 구속력 있는 확약을 담은 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 내 데이터는 결코 판매되지 않아요. 모든 인수에는 승계인이 이러한 보호를 보존해야 한다는 조건이 붙어요. 개인정보 보호를 우선하는 오픈 소스 AI 도구를 만들어요.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]articles of incorporation 읽기[/1] · [2]bylaws(부속정관) 읽기[/2] · [3]개정하고 전문을 다시 작성한 articles(PDF, 2026-05-01)[/3] · [4]최초 설립 신고 서류(PDF, 2026-01-01)[/4]
 
@@ -455,9 +455,9 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc — 디지털 자기�
 
 solpbc.site.home.solpbclogo = sol pbc 로고
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc는 디지털 자기결정을 증진하는 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 회사의 설립 문서에 담긴 구속력 있는 확약이 내 데이터를 보호해요. 오픈 소스이며 개인정보 보호를 우선하는 AI 도구예요. XMPP를 만든 jeremie miller가 설립했어요.
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc는 디지털 자기결정을 증진하는 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 회사의 설립 문서에 담긴 구속력 있는 확약이 내 데이터를 보호해요. 개인정보 보호를 우선하는 오픈 소스 AI 도구를 만들어요. XMPP를 만든 jeremie miller가 설립했어요.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc는 익명 처리된 데이터, 집계된 데이터, 비식별 처리된 데이터를 포함해 내 데이터를 결코 판매하거나, 이용 허락하거나, 재이용 허락하거나, 임대하지 않아요. 예외는 없어요.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc는 익명 처리된 데이터, 집계된 데이터, 비식별 처리된 데이터를 포함해 내 데이터를 결코 판매하거나, 이용 허락하거나, 이용을 재허락하거나, 임대하지 않아요. 예외는 없어요.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1]은 개인 저널 플랫폼이에요. solstone 앱은 이메일을 포함해 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 내 저널은 내가 쓰는 에이전트가 바탕으로 삼아 일할 수 있는, 오픈 소스이며 로컬 우선인 기억이에요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요.
 
@@ -465,7 +465,7 @@ solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = 이 회사의 
 
 solpbc.site.home.strengtheningonly = 강화만 가능
 
-solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = 이 약속들은 법적 구속력이 있으며, 콜로라도주 국무장관에게 제출되어 있어요.
+solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = 이 약속들은 법적 구속력이 있으며, 콜로라도주 국무장관에게 정식으로 제출되어 있어요.
 
 solpbc.site.home.trysolstone = solstone 사용해 보기 →
 
