@@ -14,7 +14,7 @@ import {
 } from './bin/locale.mjs';
 import { negotiateAcceptLanguage } from './i18n/generated/esm/solpbc-org/api.mjs';
 
-const PACKAGED_LOCALES = ["en-US","de","es-419","fr","hi","it","my","pt-BR","te","th","zh-Hans"];
+const PACKAGED_LOCALES = ["en-US","de","es-419","fr","hi","id","it","my","pt-BR","te","th","zh-Hans"];
 const MULTI_LOCALE = PACKAGED_LOCALES.length > 1;
 const PACKAGED_SLUGS = new Set(PACKAGED_LOCALES.map(localeSlug));
 

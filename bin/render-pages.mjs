@@ -137,6 +137,7 @@ function rewriteAnchorHrefs(html, slug) {
 
 const PICKER_LOCALE_ORDER = [
   'en-US',
+  'id',
   'de',
   'es-419',
   'fr',

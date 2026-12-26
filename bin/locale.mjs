@@ -9,6 +9,7 @@ const AUTONYMS = {
   'es-419': 'español (Latinoamérica)',
   fr: 'français',
   hi: 'हिन्दी',
+  id: 'Bahasa Indonesia',
   it: 'italiano',
   my: 'မြန်မာ',
   'pt-BR': 'português (Brasil)',
