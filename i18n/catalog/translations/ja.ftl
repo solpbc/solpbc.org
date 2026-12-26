@@ -10,7 +10,7 @@ solpbc.site.brands.badgevitenabledflat = badge-vit-enabled-flat
 
 solpbc.site.brands.badgeviticononly = badge-vit-icon-only
 
-solpbc.site.brands.boxed = 枠で囲む
+solpbc.site.brands.boxed = 枠付き
 
 solpbc.site.brands.brand = ブランド
 
@@ -18,7 +18,7 @@ solpbc.site.brands.brands = ブランド
 
 solpbc.site.brands.brandsolpbc = ブランド - sol pbc
 
-solpbc.site.brands.callaction = 行動の呼びかけ
+solpbc.site.brands.callaction = 行動を促す文言
 
 solpbc.site.brands.clearspace8 = 余白8%
 
@@ -76,7 +76,7 @@ solpbc.site.brands.diecutstickeropensourceissocialwhite = ダイカットステ�
 
 solpbc.site.brands.dodont = 良い例 · 悪い例
 
-solpbc.site.brands.dontboxed = 悪い例: 枠で囲む
+solpbc.site.brands.dontboxed = 悪い例: 枠付き
 
 solpbc.site.brands.donteffected = 悪い例: 効果を付ける
 
@@ -126,7 +126,7 @@ solpbc.site.brands.gradient = グラデーション
 
 solpbc.site.brands.hex = HEX
 
-solpbc.site.brands.highcontrasttextwhite = 白い背景のステッカーのタグライン、文字以外のアクセント（本文には使わない）
+solpbc.site.brands.highcontrasttextwhite = 白い背景のステッカーのタグライン、文字以外のアクセント（本文用ではありません）
 
 solpbc.site.brands.iconbadge = アイコンバッジ
 
@@ -150,7 +150,7 @@ solpbc.site.brands.markfullcolorlight = ロゴ、フルカラー（明るい背�
 
 solpbc.site.brands.markissunringnamesetinsideit = このロゴは太陽の輪で、その中に名前が入っています。輪はあえて閉じていません。箱に収まるのではなく、どんな背景の上でも息づきます。オレンジの値は1つではなく、2つあります。明るいオレンジではアクセシビリティのコントラストを満たせない場所では、どこでも暗いほうのオレンジに切り替えます。sol pbcがいちばんよく使う背景もその1つです。この規則は、守っても守らなくてもよいものではありません。ブランドの価値は信頼です。そのブランド自身の画面が、読もうとしている人の期待を裏切った瞬間に、信頼は崩れます。
 
-solpbc.site.brands.markisvreadsasoneword = ロゴそのものがvで、1つの単語として読める
+solpbc.site.brands.markisvreadsasoneword = ロゴそのものがvで、1つの単語として読めます
 
 solpbc.site.brands.minimum16pxmarkonlyclearspaceleastwidth = 最小16 px（ロゴのみ）。余白: 四方に点の幅以上。
 
@@ -276,7 +276,7 @@ solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = solstoneのロゴ、
 
 solpbc.site.brands.thispageloadsnothinganyoneelsesserver = このページは、他者のサーバーからは何も読み込みません。第三者のフォントも、アナリティクスも、トラッキングも、Cookieもありません。開発者ツールを開いて確かめてください。大事なのは、まさにそこです。
 
-solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = 書体は2つです。見出しには[1]comfortaa[/1]、本文には[2]inter[/2]を使います。どちらもオープンソースで、セルフホストしています。このページのフォントは、フォントCDNではなく、{ $dom1 }から配信しています。ライセンスの複雑さも、第三者へのリクエストもなく、ページを読み込んだときに裏でどこかへ情報を送るものもありません。
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = フォントは2つです。見出しには[1]comfortaa[/1]、本文には[2]inter[/2]を使います。どちらもオープンソースで、セルフホストしています。このページのフォントは、フォントCDNではなく、{ $dom1 }から配信しています。ライセンスの複雑さも、第三者へのリクエストもなく、ページを読み込んだときに裏でどこかへ情報を送るものもありません。
 
 solpbc.site.brands.use = 用途
 
@@ -326,7 +326,7 @@ solpbc.site.brands.vitmarkdarkbackground = vitのロゴ、暗い背景用
 
 solpbc.site.brands.vitmarkdarkbackground2 = vit-mark、暗い背景用
 
-solpbc.site.brands.vitmarkislowercasevdotaboveit = vitのロゴは、上に点が付いた小文字のvです。この点は人です。生きていて、人とつながるノードで、企業の記号ではありません。文字の形はあえて丸くしています。きっちりした印象より、親しみやすさのためです。vitはどこでもシステムフォントを使い、独自の書体はありません。売り込まれている製品ではなく、使っているコンピューターにもともとあるもののように感じられるべきだからです。ターミナルとreadme用に、ロゴのテキスト版{ $mark1 }もあります。vitの居場所は、開発者が作業する場所だからです。
+solpbc.site.brands.vitmarkislowercasevdotaboveit = vitのロゴは、上に点が付いた小文字のvです。この点は人です。生きていて、人とつながるノードで、企業の記号ではありません。文字の形はあえて丸くしています。きっちりした印象より、親しみやすさのためです。vitはどこでもシステムフォントを使い、独自のフォントはありません。売り込まれている製品ではなく、使っているコンピューターにもともとあるもののように感じられるべきだからです。ターミナルとreadme用に、ロゴのテキスト版{ $mark1 }もあります。vitの居場所は、開発者が作業する場所だからです。
 
 solpbc.site.brands.vitmarkwhite = vitのロゴ、白
 
@@ -354,7 +354,7 @@ solpbc.site.brands.white = 白
 
 solpbc.site.brands.why = 理由
 
-solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = ワードマークの下にタグラインを置いた、正方形のダイカットステッカーです。角は丸く、カットの外側は透明で、ノベルティやノート型コンピューターに使えます。配色は2種類で、切り抜きがわかるように市松模様の上に表示しています。
+solpbc.site.brands.wordmarkovertaglineassquarediecutsticker = ワードマークの下にタグラインを置いた、正方形のダイカットステッカーです。角は丸く、カットの外側は透明で、ノベルティやノートPCに使えます。配色は2種類で、切り抜きがわかるように市松模様の上に表示しています。
 
 solpbc.site.brands.writingextrolowercaserunningtexttoolnamesextr = 文章では、[1]extro[/1]はいつも小文字です。見出しでも、文の先頭でも同じです。ExtroやEXTROとは決して書きません。
 
