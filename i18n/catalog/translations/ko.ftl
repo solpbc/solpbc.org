@@ -266,7 +266,7 @@ solpbc.site.brands.svg = SVG
 
 solpbc.site.brands.tagline = 태그라인
 
-solpbc.site.brands.thatswholestanceitssamestance = 이게 저희 입장의 전부이고, 제품의 입장과도 같아요. 개발자 도구를 열어 봐도 아무것도 나오지 않는 브랜드 페이지예요. 계정도, 추적도, 쿠키도, 이용 행태 분석도, 제3자의 그 무엇도 없어요. 저희는 신뢰를 측정하기보다 얻고 싶어요.
+solpbc.site.brands.thatswholestanceitssamestance = 이게 저희 입장의 전부이고, 제품의 입장과도 같아요. 개발자 도구를 열어 봐도 아무것도 나오지 않는 브랜드 페이지예요. 계정도, 추적도, 쿠키도, 분석(analytics)도, 제3자의 그 무엇도 없어요. 저희는 신뢰를 측정하기보다 얻고 싶어요.
 
 solpbc.site.brands.thecompanywordmarksharessolstonesbeamsri = 회사 wordmark는 solstone의 빛살, 고리, 팔레트(금색 [1]#FFCC33[/1], 주황색 [2]#E8913A[/2])를 함께 쓰지만 한 가지가 달라요. 세 글자로 된 글리프를 담을 수 있도록 고리가 더 넓어요. 전체 팔레트는 [3]solstone 브랜드 페이지[/3]에 있어요.
 
@@ -274,7 +274,7 @@ solpbc.site.brands.theseassetsarefreeusepresswritingabout = 이 자료는 자유
 
 solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = solstone의 로고, 로고 조합, 앱 아이콘, 색상, 다운로드는 solstone 자체 사이트에 있어요: [1]solstone.app/brand[/1]. 로고 디자인 이야기도 그곳에 있어요: [2]solstone.app/brand/logo[/2].
 
-solpbc.site.brands.thispageloadsnothinganyoneelsesserver = 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요. 제3자 글꼴도, 이용 행태 분석도, 추적도, 쿠키도 없어요. 개발자 도구를 열어 확인해 보세요. 그게 핵심이에요.
+solpbc.site.brands.thispageloadsnothinganyoneelsesserver = 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요. 제3자 글꼴도, 분석(analytics)도, 추적도, 쿠키도 없어요. 개발자 도구를 열어 확인해 보세요. 그게 핵심이에요.
 
 solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = 글꼴은 두 가지예요. 제목용은 [1]comfortaa[/1], 본문용은 [2]inter[/2]예요. 둘 다 오픈 소스이고 자체 호스팅해요. 이 페이지는 글꼴 CDN이 아니라 { $dom1 }에서 글꼴을 제공해요. 복잡한 라이선스도, 제3자에게 보내는 요청도, 페이지를 불러올 때 뒤에서 어딘가로 신호를 보내는 일도 없어요.
 
