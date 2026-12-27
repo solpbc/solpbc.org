@@ -405,7 +405,7 @@ solpbc.site.contact.send = { $state ->
     [sending] 보내는 중…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc는 나를 추적하지 않고, 이용 행태 분석을 사용하지 않으며, 프라이버시 확약을 주 정부에 정식으로 제출해요. 이메일은 저희가 답장할 수 있도록 저희에게 전달돼요. [1]저희 개인정보 처리방침을 읽어 보세요[/1].
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc는 나를 추적하지 않고, 분석(analytics)을 사용하지 않으며, 프라이버시 확약을 주 정부에 정식으로 제출해요. 이메일은 저희가 답장할 수 있도록 저희에게 전달돼요. [1]저희 개인정보 처리방침을 읽어 보세요[/1].
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = 연락 감사해요. jer가 답장할 거예요.
 
