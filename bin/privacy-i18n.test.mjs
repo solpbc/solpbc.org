@@ -20,6 +20,7 @@ import {
   validatePrivacyManifestAndFiles,
   verifyLiveOrigin,
   verifyPrivacyHtml,
+  writePrivacyLocalesManifest,
 } from './privacy-i18n.mjs';
 import { render } from '../i18n/generated/esm/solpbc-org/api.mjs';
 
@@ -28,8 +29,13 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 function makeTempRepo() {
   const dir = mkdtempSync(join(tmpdir(), 'solpbc-privacy-test-'));
   for (const rel of ['bin', 'public', 'i18n', 'worker.js']) {
-    cpSync(join(ROOT, rel), join(dir, rel), { recursive: true });
+    cpSync(join(ROOT, rel), join(dir, rel), {
+      recursive: true,
+      filter: (src) => src !== join(ROOT, 'i18n/privacy'),
+    });
   }
+  // Each test imports its own locales, regardless of which translations have shipped.
+  writePrivacyLocalesManifest(dir, []);
   return { dir, cleanup: () => rmSync(dir, { recursive: true, force: true }) };
 }
 
@@ -80,7 +86,7 @@ test('extract parses public/privacy.html structurally, excludes dated tbody rows
   }
 
   // Dated tbody rows are not emitted as translatable blocks
-  assert.ok(!doc.blocks.some((b) => b.en === '2026-12-24'));
+  assert.ok(!doc.blocks.some((b) => /^\d{4}-\d{2}-\d{2}$/.test(b.en)));
 
   // Multi-line block + HTML entities normalize cleanly to single-line decoded UTF-8
   const multiFixture = `<!DOCTYPE html>
@@ -261,7 +267,7 @@ test('per-block staleness fallback preserves untouched translations, adds lang="
     // 1. Mutate English: edit <p class="updated">, change ONLY href on fixed-ID <p id="retention">
     //    (keeping id/en/slots identical while tags changes), insert a brand new paragraph,
     //    and delete one <li> bullet under #short-version.
-    let editedHtml = origHtml.replace('last updated: December 24, 2026', 'last updated: December 28, 2026');
+    let editedHtml = origHtml.replace('last updated: ', 'last updated: TEST ');
     const origRetention = origDoc.blocks.find((b) => b.id === 'privacy.retention');
     assert.ok(origRetention);
     editedHtml = editedHtml.replace(
@@ -292,7 +298,7 @@ test('per-block staleness fallback preserves untouched translations, adds lang="
     });
 
     // Changed/added blocks fell back to English with lang="en", preserving class/id attributes
-    assert.ok(rendered.includes('<p class="updated" lang="en"><strong>sol pbc</strong> · solpbc.org · last updated: December 28, 2026</p>'));
+    assert.ok(rendered.includes('<p class="updated" lang="en"><strong>sol pbc</strong> · solpbc.org · last updated: TEST '));
     assert.ok(rendered.includes('<p id="retention" lang="en"><strong>How long we keep each record.</strong>'));
     assert.ok(rendered.includes('<a href="#your-rights">outlasts a deletion</a>'));
     assert.ok(rendered.includes('<p lang="en">Newly added English notice.</p>'));
@@ -451,7 +457,7 @@ test('import, check, check --strict, status, preview, verify, and check-pages (w
     assert.ok(verifyPrivacyHtml(expEsPrivacy.replace('<title>ES:', '<title>WRONG:'), 'es-419', goodRows, doc, { prefixed: true }).length > 0);
     assert.ok(verifyPrivacyHtml(expEsPrivacy.replace('</html>', '\u2068</html>'), 'es-419', goodRows, doc, { prefixed: true }).length > 0);
     assert.ok(verifyPrivacyHtml(expEsPrivacy.replace('<html lang="es-419"', '<html lang="en"'), 'es-419', goodRows, doc, { prefixed: true }).length > 0);
-    assert.ok(verifyPrivacyHtml(expEsPrivacy.replace('2026-12-24', '2026-12-99'), 'es-419', goodRows, doc, { prefixed: true }).length > 0);
+    assert.ok(verifyPrivacyHtml(expEsPrivacy.replace(doc.datedRows[0], doc.datedRows[0].replace(/\d{4}-\d{2}-\d{2}/, '2000-99-99')), 'es-419', goodRows, doc, { prefixed: true }).length > 0);
 
     // Verify live-origin checker against mocked HTTP responses (happy path + header fault)
     const baseCsp = /^\s*Content-Security-Policy:\s*(.+)$/m.exec(readFileSync(join(dir, 'public/_headers'), 'utf8'))[1].trim();
@@ -484,7 +490,7 @@ test('import, check, check --strict, status, preview, verify, and check-pages (w
     // After an English edit: non-strict check exits 0, --strict exits 1, status distinguishes stale vs kept_english
     writeFileSync(
       join(dir, 'public/privacy.html'),
-      html.replace('last updated: December 24, 2026', 'last updated: December 29, 2026')
+      html.replace('last updated: ', 'last updated: TEST ')
     );
     execFileSync(process.execPath, [join(dir, 'bin/privacy-i18n.mjs'), 'check'], { cwd: dir });
     assert.throws(
