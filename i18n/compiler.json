@@ -1,7 +1,7 @@
 {
   "repository": "git@github.com:solpbc/solstone-journal.git",
-  "revision": "edf2f8129da951c6d43e3aa2dd530942f444b7f8",
-  "registry_sha256": "330c6b4ceecaa7f93bb9a4496c6f14f9d7477e24ddf79ea11784f3cd3fe0d0de",
+  "revision": "3376b3930f2f791902e005ab66cc2e0beb8c4276",
+  "registry_sha256": "88453af1bc829d4de09ccf48c69a553684dc0f4611bdae119b32fc7c0dbc1242",
   "targets": [
     "esm"
   ],
