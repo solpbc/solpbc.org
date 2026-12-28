@@ -887,8 +887,8 @@ async function main() {
   const catalogStats = auditCatalogAndSyntheticArgs(pseudo, failures);
   const allowlists = buildAllowlists(packagedLocales, pseudo.stringLiterals);
 
-  const barePages = buildPages(ROOT, pseudo.render, 'en-US', { packagedLocales, prefixed: false });
-  const prefixedPages = buildPages(ROOT, pseudo.render, PREFIXED_PASS_LOCALE, { packagedLocales, prefixed: true });
+  const barePages = buildPages(ROOT, pseudo.render, 'en-US', { packagedLocales, privacyLocales: ['en-US'], prefixed: false });
+  const prefixedPages = buildPages(ROOT, pseudo.render, PREFIXED_PASS_LOCALE, { packagedLocales, privacyLocales: ['en-US'], prefixed: true });
 
   for (const [passName, pages] of [['bare en-US', barePages], [`prefixed ${PREFIXED_PASS_LOCALE}`, prefixedPages]]) {
     for (const file of REQUIRED_FILES) {

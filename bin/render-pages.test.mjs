@@ -34,18 +34,33 @@ test('script strings serialize quotes, newlines and closing script tags', () => 
   assert.ok(pages.get('public/brands/brand.js').includes(JSON.stringify(injected).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028')));
 });
 
-test('non-English pages with a privacy link include the escaped English-policy notice; en-US omits it', () => {
+test('non-English pages with a privacy link include the escaped English-policy notice until privacy is translated; en-US omits it', () => {
   const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-  const enPages=buildPages(root,render,'en-US');
+  const enPages=buildPages(root,render,'en-US',{privacyLocales:['en-US']});
   for(const [name,html] of enPages){
     if(name.endsWith('.html')) assert.ok(!html.includes('english-notice'),`${name} should omit notice in en-US`);
   }
   const sentinel='notice <tag> & support.solstone.app';
-  const nonEn=buildPages(root,(_locale,id,args,options)=>id==='solpbc.site.chrome.english.notice'?sentinel:render('en-US',id,args,options),'de');
-  for(const name of ['public/index.html','public/brands/index.html','public/contact/index.html','public/contact/thanks/index.html']){
-    assert.ok(nonEn.get(name).includes('notice &lt;tag&gt; &amp; support.solstone.app'),`${name} missing notice`);
+  const stubRender=(_locale,id,args,options)=>id==='solpbc.site.chrome.english.notice'?sentinel:render('en-US',id,args,options);
+  for(const prefixed of [false,true]){
+    const nonEn=buildPages(root,stubRender,'de',{privacyLocales:['en-US'],prefixed});
+    for(const name of ['public/index.html','public/brands/index.html','public/contact/index.html','public/contact/thanks/index.html']){
+      assert.ok(nonEn.get(name).includes('notice &lt;tag&gt; &amp; support.solstone.app'),`${name} (prefixed=${prefixed}) missing notice`);
+    }
+    assert.ok(!nonEn.get('public/404.html').includes('english-notice'),'404.html should omit notice');
   }
-  assert.ok(!nonEn.get('public/404.html').includes('english-notice'),'404.html should omit notice');
+  // Once a locale has a privacy translation, english-notice is suppressed on both bare and prefixed pages,
+  // while untranslated locales keep it.
+  for(const prefixed of [false,true]){
+    const deTranslated=buildPages(root,stubRender,'de',{privacyLocales:['en-US','de'],prefixed});
+    for(const name of ['public/index.html','public/brands/index.html','public/contact/index.html','public/contact/thanks/index.html']){
+      assert.ok(!deTranslated.get(name).includes('english-notice'),`${name} (prefixed=${prefixed}) should omit notice once privacy is translated`);
+    }
+    const frUntranslated=buildPages(root,stubRender,'fr',{privacyLocales:['en-US','de'],prefixed});
+    for(const name of ['public/index.html','public/brands/index.html','public/contact/index.html','public/contact/thanks/index.html']){
+      assert.ok(frUntranslated.get(name).includes('notice &lt;tag&gt; &amp; support.solstone.app'),`fr ${name} (prefixed=${prefixed}) should keep notice`);
+    }
+  }
 });
 
 test('single-locale build hides language picker and hreflang tags', () => {
@@ -95,14 +110,16 @@ test('multi-locale build emits canonical, hreflang, picker, and scoped link rewr
   );
 
   // Explicit /en/ escape hatch: canonical -> bare, NO hreflang, prefixed internal links, browser-language reset
-  const expEn = buildPages(root, stubRender, 'en-US', { packagedLocales: ten, prefixed: true });
+  const expEn = buildPages(root, stubRender, 'en-US', { packagedLocales: ten, privacyLocales: ['en-US'], prefixed: true });
   const expEnHome = expEn.get('public/index.html');
   assert.ok(expEnHome.includes('<link rel="canonical" href="https://solpbc.org/">'));
   assert.ok(!expEnHome.includes('rel="alternate" hreflang='));
   assert.ok(expEnHome.includes('class="lang-picker-auto"'));
   assert.ok(expEnHome.includes('href="/en/" lang="en" hreflang="en" aria-current="page"'));
   assert.ok(expEnHome.includes('<a href="/en/contact">'));
-  assert.ok(expEnHome.includes('<a href="/privacy">'));
+  assert.ok(expEnHome.includes('<a href="/en/privacy">'));
+  assert.ok(expEnHome.includes('<a href="/articles">'));
+  assert.ok(expEnHome.includes('<a href="/bylaws">'));
   assert.ok(expEnHome.includes('<a href="/blog/">'));
   assert.ok(expEnHome.includes('href="/static/mark.svg"'));
   assert.ok(expEnHome.includes('src="/static/pbc-wordmark.svg"'));

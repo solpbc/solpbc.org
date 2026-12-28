@@ -13,10 +13,12 @@ import {
   parseLocalePrefix,
 } from './bin/locale.mjs';
 import { negotiateAcceptLanguage } from './i18n/generated/esm/solpbc-org/api.mjs';
+import { PRIVACY_LOCALES } from './i18n/privacy/locales.mjs';
 
 const PACKAGED_LOCALES = /*__PACKAGED_LOCALES__*/['en-US'];
 const MULTI_LOCALE = PACKAGED_LOCALES.length > 1;
 const PACKAGED_SLUGS = new Set(PACKAGED_LOCALES.map(localeSlug));
+const PRIVACY_LOCALE_SET = new Set(PRIVACY_LOCALES);
 
 const TURNSTILE_VERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 const HTML_CACHE_CONTROL = 'public, max-age=0, must-revalidate';
@@ -123,6 +125,8 @@ const CATALOG_INDEX_REDIRECTS = new Map([
   ['/brands/index.html', '/brands/'],
   ['/contact/index.html', '/contact'],
   ['/contact/thanks/index.html', '/contact/thanks'],
+  ['/privacy/', '/privacy'],
+  ['/privacy.html', '/privacy'],
 ]);
 
 // --- helpers ---
@@ -228,8 +232,15 @@ function applySecurityHeaders(response, pathname) {
   return newResponse;
 }
 
-async function serveNegotiated(request, env, bareAssetPath, cspPathname, statusOverride = null) {
-  const locale = negotiateAcceptLanguage(request.headers.get('Accept-Language'), PACKAGED_LOCALES);
+async function serveNegotiated(
+  request,
+  env,
+  bareAssetPath,
+  cspPathname,
+  statusOverride = null,
+  allowedLocales = PACKAGED_LOCALES
+) {
+  const locale = negotiateAcceptLanguage(request.headers.get('Accept-Language'), allowedLocales);
   const slug = localeSlug(locale);
   const targetUrl = new URL(request.url);
   targetUrl.pathname = locale === SOURCE_LOCALE ? bareAssetPath : `/_auto/${slug}${bareAssetPath}`;
@@ -582,6 +593,16 @@ export default {
             htmlRoute.csp
           );
         }
+        if (prefix.rest === '/privacy') {
+          const effectiveLocale = PRIVACY_LOCALE_SET.has(prefix.locale) ? prefix.locale : SOURCE_LOCALE;
+          return serveExplicitHtml(
+            request,
+            env,
+            effectiveLocale,
+            `/${prefix.slug}/privacy`,
+            '/privacy'
+          );
+        }
         if (
           prefix.locale !== SOURCE_LOCALE &&
           (prefix.rest === '/brands/brand.js' || prefix.rest === '/contact/contact.js')
@@ -608,6 +629,11 @@ export default {
       const bareRoute = CATALOG_HTML_ASSETS.get(url.pathname);
       if (bareRoute) {
         return serveNegotiated(request, env, bareRoute.asset, bareRoute.csp);
+      }
+
+      // Bare /privacy negotiates Accept-Language against PRIVACY_LOCALES in place (HTTP 200).
+      if (url.pathname === '/privacy') {
+        return serveNegotiated(request, env, '/privacy', '/privacy', null, PRIVACY_LOCALES);
       }
     }
 

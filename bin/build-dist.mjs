@@ -7,6 +7,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, r
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SOURCE_LOCALE, htmlLang, localeSlug, orderedLocales } from './locale.mjs';
+import { renderPrivacyPage, validatePrivacyManifestAndFiles } from './privacy-i18n.mjs';
 import { buildPages, readPackagedLocales } from './render-pages.mjs';
 
 export async function buildDist(root, outDir = join(root, 'dist/public')) {
@@ -23,6 +24,7 @@ export async function buildDist(root, outDir = join(root, 'dist/public')) {
   }
 
   const { render } = await import(pathToFileURL(join(esmDir, 'api.mjs')).href);
+  const { englishDoc, privacyLocales, rowsByLocale } = validatePrivacyManifestAndFiles(root, { strict: false });
   const publicDir = join(root, 'public');
   const parentDir = dirname(outDir);
   const token = `${process.pid}-${randomBytes(4).toString('hex')}`;
@@ -49,11 +51,26 @@ export async function buildDist(root, outDir = join(root, 'dist/public')) {
         '# Generated per-locale Content-Language headers for directly-served static assets.',
       ];
 
+      // Stage bare English privacy.html (byte-identical to public/privacy.html when 0 translations exist;
+      // adds reciprocal hreflang and language picker once 1+ translation is committed).
+      const bareEnglishPrivacy = renderPrivacyPage(root, render, SOURCE_LOCALE, {
+        englishDoc,
+        privacyLocales,
+        prefixed: false,
+        rowsById: null,
+      });
+      writeFileSync(join(stageDir, 'privacy.html'), bareEnglishPrivacy.html);
+
       for (const locale of orderedLocales(packaged)) {
         const slug = localeSlug(locale);
         const lang = htmlLang(locale);
+        const hasPrivacyTranslation = locale !== SOURCE_LOCALE && privacyLocales.includes(locale);
+        const privacyLang = hasPrivacyTranslation ? lang : htmlLang(SOURCE_LOCALE);
+        const privacyRows = rowsByLocale.get(locale) ?? null;
+
         const prefixed = buildPages(root, render, locale, {
           packagedLocales: packaged,
+          privacyLocales,
           prefixed: true,
         });
 
@@ -64,15 +81,34 @@ export async function buildDist(root, outDir = join(root, 'dist/public')) {
           writeAsset(join(slug, rel), content);
         }
 
+        const prefixedPrivacy = renderPrivacyPage(root, render, locale, {
+          englishDoc,
+          privacyLocales,
+          prefixed: true,
+          rowsById: privacyRows,
+        });
+        writeAsset(join(slug, 'privacy.html'), prefixedPrivacy.html);
+
         if (locale !== SOURCE_LOCALE) {
           const bare = buildPages(root, render, locale, {
             packagedLocales: packaged,
+            privacyLocales,
             prefixed: false,
           });
           for (const [name, content] of bare) {
             if (!name.startsWith('public/') || !name.endsWith('.html')) continue;
             const rel = name.slice('public/'.length);
             writeAsset(join('_auto', slug, rel), content);
+          }
+
+          if (hasPrivacyTranslation) {
+            const autoPrivacy = renderPrivacyPage(root, render, locale, {
+              englishDoc,
+              privacyLocales,
+              prefixed: false,
+              rowsById: privacyRows,
+            });
+            writeAsset(join('_auto', slug, 'privacy.html'), autoPrivacy.html);
           }
         }
 
@@ -81,6 +117,10 @@ export async function buildDist(root, outDir = join(root, 'dist/public')) {
           `  Content-Language: ${lang}`,
           `/${slug}/index.html`,
           `  Content-Language: ${lang}`,
+          `/${slug}/privacy`,
+          `  Content-Language: ${privacyLang}`,
+          `/${slug}/privacy.html`,
+          `  Content-Language: ${privacyLang}`,
           `/${slug}/404`,
           `  Content-Language: ${lang}`,
           `/${slug}/404.html`,

@@ -66,9 +66,12 @@ const LOCALIZED_LINK_TARGETS = new Map([
   ['/contact/', '/contact'],
   ['/contact/thanks', '/contact/thanks'],
   ['/contact/thanks/', '/contact/thanks'],
+  ['/privacy', '/privacy'],
+  ['/privacy/', '/privacy'],
   ['https://solpbc.org', '/'],
   ['https://solpbc.org/', '/'],
   ['https://solpbc.org/contact', '/contact'],
+  ['https://solpbc.org/privacy', '/privacy'],
 ]);
 
 const RELATIVE_ROOT_LINKS = new Map([
@@ -115,11 +118,25 @@ export function readPackagedLocales(root) {
   return orderedLocales(config.locales);
 }
 
+export function readPrivacyLocales(root) {
+  const manifestPath = join(root, 'i18n/privacy/locales.mjs');
+  const source = readFileSync(manifestPath, 'utf8');
+  const match = /^export const PRIVACY_LOCALES = (\[[\s\S]*?\]);$/m.exec(source);
+  if (!match) {
+    throw new Error(`Invalid privacy locales manifest: ${manifestPath}`);
+  }
+  const parsed = JSON.parse(match[1]);
+  if (!Array.isArray(parsed) || !parsed.every((item) => typeof item === 'string')) {
+    throw new Error(`Invalid PRIVACY_LOCALES array in ${manifestPath}`);
+  }
+  return orderedLocales(parsed);
+}
+
 function localizedHref(slug, targetPath) {
   return `/${slug}${targetPath}`;
 }
 
-function rewriteAnchorHrefs(html, slug) {
+export function rewriteAnchorHrefs(html, slug) {
   // Process outside <script>...</script> so inert text/plain SVG islands stay byte-exact.
   return html.replace(/(<script\b[^>]*>[\s\S]*?<\/script>)|(<a\b[^>]*>)/gi, (whole, scriptBlock, openTag) => {
     if (scriptBlock) return scriptBlock;
@@ -164,7 +181,7 @@ function pickerDisplayOrder(packaged) {
   });
 }
 
-function pickerStyles(route) {
+export function pickerStyles(route) {
   const isBrands = route.theme === 'brands';
   const isCentered = route.align === 'center';
   const triggerBg = isBrands ? 'var(--bg)' : 'var(--paper)';
@@ -322,9 +339,10 @@ function pickerStyles(route) {
 `;
 }
 
-function buildPickerHTML(render, locale, packaged, route, prefixed) {
+export function buildPickerHTML(render, locale, packaged, route, prefixed, options = {}) {
   const currentName = autonymFor(locale);
   const currentLang = htmlLang(locale);
+  const currentIsExactPage = options.currentIsExactPage ?? prefixed;
   const navLabel = escapeHTML(render(locale, 'solpbc.site.chrome.language', [], { useIsolating: false }));
   const summaryLabel = escapeHTML(
     render(locale, 'solpbc.site.chrome.language.current', [['language', currentName]], { useIsolating: false })
@@ -342,7 +360,7 @@ function buildPickerHTML(render, locale, packaged, route, prefixed) {
     const slug = localeSlug(tag);
     const href = localizedHref(slug, route.pickerTarget);
     const isCurrent = tag === locale;
-    const ariaCurrent = isCurrent ? (prefixed ? ' aria-current="page"' : ' aria-current="true"') : '';
+    const ariaCurrent = isCurrent ? (currentIsExactPage ? ' aria-current="page"' : ' aria-current="true"') : '';
     items.push(
       `<li><a href="${escapeHTML(href)}" lang="${escapeHTML(htmlLang(tag))}" hreflang="${escapeHTML(hreflangFor(tag))}"${ariaCurrent}>${escapeHTML(autonymFor(tag))}</a></li>`
     );
@@ -355,7 +373,7 @@ function buildPickerHTML(render, locale, packaged, route, prefixed) {
   );
 }
 
-function buildHreflangTags(packaged, canonicalPath, indent) {
+export function buildHreflangTags(packaged, canonicalPath, indent) {
   const tags = [];
   for (const loc of orderedLocales(packaged)) {
     const url = loc === SOURCE_LOCALE
@@ -425,6 +443,7 @@ export function buildPages(root, render, locale = SOURCE_LOCALE, options = {}) {
   const base = join(root, 'i18n/templates');
   const inline = JSON.parse(readFileSync(join(base, 'inline.json'), 'utf8'));
   const packaged = orderedLocales(options.packagedLocales ?? readPackagedLocales(root));
+  const privacyLocales = orderedLocales(options.privacyLocales ?? readPrivacyLocales(root));
   const prefixed = Boolean(options.prefixed);
   const multiLocale = packaged.length > 1;
   const slug = localeSlug(locale);
@@ -467,6 +486,7 @@ export function buildPages(root, render, locale = SOURCE_LOCALE, options = {}) {
       if (name.endsWith('.html')) {
         const route = PAGE_ROUTES[name];
         if (!route) throw new Error(`${name}: missing PAGE_ROUTES entry`);
+        const hasPrivacyLink = source.includes('href="/privacy"');
 
         if (multiLocale || locale !== SOURCE_LOCALE) {
           source = source.replace(
@@ -513,7 +533,7 @@ export function buildPages(root, render, locale = SOURCE_LOCALE, options = {}) {
           );
         }
 
-        if (locale !== SOURCE_LOCALE && source.includes('href="/privacy"') && source.includes('</footer>')) {
+        if (locale !== SOURCE_LOCALE && hasPrivacyLink && !privacyLocales.includes(locale) && source.includes('</footer>')) {
           const notice = escapeHTML(render(locale, 'solpbc.site.chrome.english.notice', [], { useIsolating: false }));
           const noticeMargin = route.align === 'center' ? '8px auto 0' : '8px 0 0';
           source = source.replace('</footer>', `<p class="english-notice" style="margin:${noticeMargin}">${notice}</p></footer>`);

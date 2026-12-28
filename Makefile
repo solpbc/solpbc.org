@@ -24,7 +24,8 @@ dev: build
 
 check:
 	node bin/check-pages.mjs
-	node --test bin/render-pages.test.mjs bin/worker.test.mjs
+	node bin/privacy-i18n.mjs check
+	node --test bin/render-pages.test.mjs bin/worker.test.mjs bin/privacy-i18n.test.mjs
 
 pseudo-locale:
 	node bin/pseudo-locale.mjs --strict

@@ -181,19 +181,25 @@ test('public/_headers base CSP is byte-identical to worker.js SECURITY_HEADERS',
   assert.equal(hMatch[1].trim(), wMatch[1]);
 });
 
-async function loadMultiLocaleWorker() {
+async function loadMultiLocaleWorker(privacyLocales = ['en-US']) {
   const tmp = mkdtempSync(join(tmpdir(), 'solpbc-worker-test-'));
+  const privacyModPath = join(tmp, 'privacy-locales.mjs');
+  writeFileSync(privacyModPath, `export const PRIVACY_LOCALES = ${JSON.stringify(privacyLocales)};\n`);
   const pages = buildPages(
     ROOT,
     (_locale, id, args, options) => render('en-US', id, args, options),
     'en-US',
-    { packagedLocales: TEN_LOCALES, prefixed: false }
+    { packagedLocales: TEN_LOCALES, privacyLocales, prefixed: false }
   );
   const workerCode = pages.get('worker.js')
     .replace("'./bin/locale.mjs'", JSON.stringify(new URL('./locale.mjs', import.meta.url).href))
     .replace(
       "'./i18n/generated/esm/solpbc-org/api.mjs'",
       JSON.stringify(new URL('../i18n/generated/esm/solpbc-org/api.mjs', import.meta.url).href),
+    )
+    .replace(
+      "'./i18n/privacy/locales.mjs'",
+      JSON.stringify(pathToFileURL(privacyModPath).href),
     );
   const workerPath = join(tmp, 'worker.mjs');
   writeFileSync(workerPath, workerCode);
@@ -252,7 +258,10 @@ test('worker negotiates bare routes, serves explicit prefixes, guards _auto, and
         '/de/contact/': { body: '<html lang="de">explicit-contact-de</html>' },
         '/de/contact/contact.js': { body: '/* de */', type: 'application/javascript' },
         '/de/404': { body: '<html lang="de">explicit-404-de</html>' },
-        '/privacy.html': { body: '<html>privacy</html>' },
+        '/privacy': { body: '<html lang="en">privacy-en</html>', etag: '"p-en"' },
+        '/en/privacy': { body: '<html lang="en">explicit-privacy-en</html>' },
+        '/de/privacy': { body: '<html lang="en">explicit-privacy-de-en-fallback</html>' },
+        '/privacy/changelog.html': { body: '<html>privacy-changelog</html>' },
         '/brands/assets/sol-pbc.zip': { body: 'zip', type: 'application/zip' },
       }),
     };
@@ -443,6 +452,181 @@ test('worker negotiates bare routes, serves explicit prefixes, guards _auto, and
     assert.equal(del.headers.get('Allow'), 'GET, HEAD');
   } finally {
     cleanup();
+  }
+});
+
+test('worker negotiates /privacy against PRIVACY_LOCALES, honors fallback headers, and keeps /privacy/changelog in English', async () => {
+  // 1. With PRIVACY_LOCALES = ['en-US'] (no translations yet)
+  {
+    const { worker, cleanup } = await loadMultiLocaleWorker(['en-US']);
+    try {
+      const env = {
+        ASSETS: makeMockAssets({
+          '/privacy': { body: '<html lang="en">privacy-en</html>', etag: '"p-en"' },
+          '/en/privacy': { body: '<html lang="en">privacy-explicit-en</html>' },
+          '/de/privacy': { body: '<html lang="en">privacy-de-fallback-en</html>' },
+          '/de/404': { body: '<html lang="de">404-de</html>' },
+          '/404': { body: '<html lang="en">404-en</html>' },
+          '/_auto/de/404': { body: '<html lang="de">auto-404-de</html>' },
+          '/privacy/changelog.html': { body: '<html>changelog</html>' },
+        }),
+      };
+      const ctx = { waitUntil() {} };
+
+      // Bare /privacy negotiates to en-US even when browser prefers de
+      const bare = await worker.fetch(
+        new Request('https://solpbc.org/privacy', { headers: { 'Accept-Language': 'de,fr;q=0.8' } }),
+        env,
+        ctx
+      );
+      assert.equal(bare.status, 200);
+      assert.equal(bare.headers.get('Content-Language'), 'en');
+      assert.equal(bare.headers.get('Vary'), 'Accept-Language');
+      assert.equal(bare.headers.get('ETag'), '"p-en-en"');
+      assert.equal(bare.headers.get('set-cookie'), null);
+      assert.doesNotMatch(bare.headers.get('Content-Security-Policy'), /script-src/);
+      assert.ok((await bare.text()).includes('privacy-en'));
+
+      // Explicit untranslated /de/privacy serves English with honest Content-Language: en and NO Vary
+      const expUntranslated = await worker.fetch(
+        new Request('https://solpbc.org/de/privacy', { headers: { 'Accept-Language': 'de' } }),
+        env,
+        ctx
+      );
+      assert.equal(expUntranslated.status, 200);
+      assert.equal(expUntranslated.headers.get('Content-Language'), 'en');
+      assert.equal(expUntranslated.headers.get('Vary'), null);
+      assert.ok((await expUntranslated.text()).includes('privacy-de-fallback-en'));
+
+      // Trailing slash, .html, and case/alias redirects preserve query strings
+      for (const [path, status, loc] of [
+        ['/privacy/', 307, '/privacy'],
+        ['/privacy/?x=1', 307, '/privacy?x=1'],
+        ['/privacy.html?x=1', 307, '/privacy?x=1'],
+        ['/de/privacy/?x=1', 307, '/de/privacy?x=1'],
+        ['/de/privacy.html', 307, '/de/privacy'],
+        ['/DE/privacy?a=1', 301, '/de/privacy?a=1'],
+        ['/zh-Hans/privacy', 301, '/zh-hans/privacy'],
+        ['/en-US/privacy?b=2', 301, '/en/privacy?b=2'],
+      ]) {
+        const res = await worker.fetch(new Request(`https://solpbc.org${path}`), env, ctx);
+        assert.equal(res.status, status, path);
+        assert.equal(res.headers.get('Location'), loc, path);
+      }
+
+      // Direct /_auto/*/privacy returns 404
+      const autoProbe = await worker.fetch(
+        new Request('https://solpbc.org/_auto/de/privacy', { headers: { 'Accept-Language': 'de' } }),
+        env,
+        ctx
+      );
+      assert.equal(autoProbe.status, 404);
+      assert.equal(autoProbe.headers.get('Vary'), 'Accept-Language');
+
+      // /privacy/changelog stays unvaried English; /de/privacy/changelog returns localized 404
+      const cl = await worker.fetch(
+        new Request('https://solpbc.org/privacy/changelog', { headers: { 'Accept-Language': 'de' } }),
+        env,
+        ctx
+      );
+      assert.equal(cl.status, 200);
+      assert.equal(cl.headers.get('Vary'), null);
+      assert.ok((await cl.text()).includes('changelog'));
+
+      const locCl = await worker.fetch(
+        new Request('https://solpbc.org/de/privacy/changelog', { headers: { 'Accept-Language': 'de' } }),
+        env,
+        ctx
+      );
+      assert.equal(locCl.status, 404);
+      assert.equal(locCl.headers.get('Content-Language'), 'de');
+      assert.equal(locCl.headers.get('Vary'), null);
+    } finally {
+      cleanup();
+    }
+  }
+
+  // 2. With PRIVACY_LOCALES = ['en-US', 'es-419'] (partial language rollout)
+  {
+    const { worker, cleanup } = await loadMultiLocaleWorker(['en-US', 'es-419']);
+    try {
+      const env = {
+        ASSETS: makeMockAssets({
+          '/privacy': { body: '<html lang="en">privacy-en</html>', etag: '"p-en"' },
+          '/_auto/es-419/privacy': { body: '<html lang="es-419">privacy-es</html>', etag: '"p-es"' },
+          '/es-419/privacy': { body: '<html lang="es-419">explicit-privacy-es</html>' },
+          '/fr/privacy': { body: '<html lang="en">explicit-privacy-fr-en</html>' },
+          '/en/privacy': { body: '<html lang="en">explicit-privacy-en</html>' },
+          '/404': { body: '<html lang="en">404-en</html>' },
+        }),
+      };
+      const ctx = { waitUntil() {} };
+
+      // Primary untranslated (fr) falls back to secondary translated (es) rather than English!
+      const fallbackToSecond = await worker.fetch(
+        new Request('https://solpbc.org/privacy', { headers: { 'Accept-Language': 'fr,es-ES;q=0.8,en;q=0.5' } }),
+        env,
+        ctx
+      );
+      assert.equal(fallbackToSecond.status, 200);
+      assert.equal(fallbackToSecond.headers.get('Content-Language'), 'es-419');
+      assert.equal(fallbackToSecond.headers.get('Vary'), 'Accept-Language');
+      assert.equal(fallbackToSecond.headers.get('ETag'), '"p-es-es-419"');
+      assert.ok((await fallbackToSecond.text()).includes('privacy-es'));
+
+      // HEAD preserves headers and sends empty body
+      const headEs = await worker.fetch(
+        new Request('https://solpbc.org/privacy', { method: 'HEAD', headers: { 'Accept-Language': 'es-MX' } }),
+        env,
+        ctx
+      );
+      assert.equal(headEs.status, 200);
+      assert.equal(headEs.headers.get('Content-Language'), 'es-419');
+      assert.equal(headEs.headers.get('Vary'), 'Accept-Language');
+      assert.equal(await headEs.text(), '');
+
+      // ETag If-None-Match 304 and cross-locale isolation
+      const notMod = await worker.fetch(
+        new Request('https://solpbc.org/privacy', {
+          headers: { 'Accept-Language': 'es-419', 'If-None-Match': '"p-es-es-419"' },
+        }),
+        env,
+        ctx
+      );
+      assert.equal(notMod.status, 304);
+      assert.equal(notMod.headers.get('Vary'), 'Accept-Language');
+
+      const cross = await worker.fetch(
+        new Request('https://solpbc.org/privacy', {
+          headers: { 'Accept-Language': 'es-419', 'If-None-Match': '"p-en-en"' },
+        }),
+        env,
+        ctx
+      );
+      assert.equal(cross.status, 200);
+
+      // Explicit translated /es-419/privacy returns Content-Language: es-419 and NO Vary
+      const expEs = await worker.fetch(
+        new Request('https://solpbc.org/es-419/privacy', { headers: { 'Accept-Language': 'en' } }),
+        env,
+        ctx
+      );
+      assert.equal(expEs.status, 200);
+      assert.equal(expEs.headers.get('Content-Language'), 'es-419');
+      assert.equal(expEs.headers.get('Vary'), null);
+
+      // Explicit untranslated /fr/privacy returns Content-Language: en and NO Vary
+      const expFr = await worker.fetch(
+        new Request('https://solpbc.org/fr/privacy', { headers: { 'Accept-Language': 'es-419' } }),
+        env,
+        ctx
+      );
+      assert.equal(expFr.status, 200);
+      assert.equal(expFr.headers.get('Content-Language'), 'en');
+      assert.equal(expFr.headers.get('Vary'), null);
+    } finally {
+      cleanup();
+    }
   }
 });
 

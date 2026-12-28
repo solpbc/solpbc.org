@@ -3,8 +3,10 @@
 #
 # Rebuilds sitemap.xml deterministically from committed English pages plus
 # the non-English packaged locales declared in i18n/compiler.json for the
-# indexable localized routes (/, /brands/, /contact). Explicit /en/ escape-hatch
-# URLs canonicalize to the bare English URLs and stay out of the sitemap.
+# indexable localized routes (/, /brands/, /contact), and the non-English
+# locales declared in i18n/privacy/locales.mjs for /privacy. Explicit /en/
+# escape-hatch URLs canonicalize to the bare English URLs and stay out of
+# the sitemap.
 #
 # Rules:
 #   - Every non-noindex .html file under public/ becomes one <url>.
@@ -26,6 +28,15 @@ non_source_locales=$(node --input-type=module -e '
   import { readFileSync } from "node:fs";
   const cfg = JSON.parse(readFileSync("i18n/compiler.json", "utf8"));
   const items = [...new Set(cfg.locales)]
+    .filter((tag) => tag !== "en-US")
+    .map((tag) => `${tag} ${tag.toLowerCase()}`)
+    .sort((a, b) => a.localeCompare(b, "en"));
+  for (const line of items) console.log(line);
+')
+
+privacy_locales=$(node --input-type=module -e '
+  import { PRIVACY_LOCALES } from "./i18n/privacy/locales.mjs";
+  const items = [...new Set(PRIVACY_LOCALES)]
     .filter((tag) => tag !== "en-US")
     .map((tag) => `${tag} ${tag.toLowerCase()}`)
     .sort((a, b) => a.localeCompare(b, "en"));
@@ -90,6 +101,22 @@ tmp=$(mktemp)
             printf '  <url>\n    <loc>%s/%s%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n' \
               "$BASE" "$slug" "$route_path" "$loc_mod"
           done
+          ;;
+        public/privacy.html)
+          if [ -n "$privacy_locales" ]; then
+            route_path=${loc#"$BASE"}
+            printf '%s\n' "$privacy_locales" | while IFS=' ' read -r tag slug; do
+              [ -n "$tag" ] || continue
+              jsonl="i18n/privacy/${tag}.jsonl"
+              loc_mod="$lastmod"
+              if [ -f "$jsonl" ]; then
+                jsonl_date=$(git_date "$jsonl")
+                loc_mod=$(max_date "$lastmod" "$jsonl_date")
+              fi
+              printf '  <url>\n    <loc>%s/%s%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n' \
+                "$BASE" "$slug" "$route_path" "$loc_mod"
+            done
+          fi
           ;;
       esac
     fi
