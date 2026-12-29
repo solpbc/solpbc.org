@@ -183,7 +183,11 @@ function pickerDisplayOrder(packaged) {
 }
 
 // Hindi and Marathi letters join along the line above them. Letter spacing breaks that line.
-const headingStyles = (locale) => (['hi', 'mr'].includes(locale) ? 'html[lang] body :is(h1, h2, h3) { letter-spacing: normal; }\n' : '');
+// Vietnamese stacks two marks on a letter. Set tighter than this, a wrapped heading's lines can touch.
+const headingStyles = (locale) => {
+  if (['hi', 'mr'].includes(locale)) return 'html[lang] body :is(h1, h2, h3) { letter-spacing: normal; }\n';
+  return locale === 'vi' ? 'html[lang] body h1 { line-height: 1.3; }\n' : '';
+};
 
 export function pickerStyles(route) {
   const isBrands = route.theme === 'brands';
