@@ -437,7 +437,7 @@ solpbc.site.home.founderstewardship = pendiri sebagai pengemban amanah
 
 solpbc.site.home.governancecommitments = komitmen tata kelola
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jika jer berhenti menjabat sebagai anggota dewan, kekosongan kursi dewan yang timbul diisi oleh anggota dewan pilihan pihak yang berwenang menunjuk pengganti. pihak itu disebutkan dalam articles of incorporation (awalnya penasihat hukum eksternal kami, ramon rhymes), dan anggota dewan yang dipilihnya berkomitmen pada tujuan manfaat yang sama dan komitmen mengikat yang sama.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jika jer berhenti menjabat sebagai anggota dewan, articles of incorporation kami mengatur agar pihak yang berwenang menunjuk pengganti (awalnya penasihat hukum eksternal kami, ramon rhymes) mengisi kekosongan kursi dewan dengan memilih anggota dewan yang diyakini secara wajar oleh pihak tersebut berkomitmen pada tujuan manfaat yang sama dan komitmen mengikat yang sama. jika tidak ada pihak yang berwenang menunjuk pengganti yang bersedia dan mampu bertugas, kekosongan kursi dewan diisi dengan cara biasa menurut hukum Colorado.
 
 solpbc.site.home.missionalignedsuccessorsonly = hanya penerus yang sejalan dengan misi
 

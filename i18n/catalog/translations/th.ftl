@@ -425,7 +425,7 @@ solpbc.site.home.founderstewardship = การดูแลรับผิดช
 
 solpbc.site.home.governancecommitments = ข้อผูกพันด้านการกำกับดูแล
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = หาก jer พ้นจากตำแหน่งกรรมการ ผู้แต่งตั้งกรรมการสืบทอดที่ระบุไว้ใน articles of incorporation (คนแรกคือ ramon rhymes ที่ปรึกษากฎหมายภายนอกของเรา) จะเลือกกรรมการมารับตำแหน่งว่าง โดยกรรมการต้องยึดวัตถุประสงค์เพื่อประโยชน์สาธารณะและข้อผูกพันทางกฎหมายเดิม
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = หาก jer พ้นจากตำแหน่งกรรมการ articles of incorporation ของเรากำหนดให้มีผู้แต่งตั้งกรรมการสืบทอด (เริ่มแรกคือ ramon rhymes ที่ปรึกษากฎหมายภายนอกของเรา) เลือกกรรมการใหม่มารับตำแหน่งว่าง โดยเป็นผู้ที่ผู้แต่งตั้งมีเหตุอันควรเชื่อว่ายึดมั่นในวัตถุประสงค์เพื่อประโยชน์สาธารณะและข้อผูกพันที่มีผลตามกฎหมายเดียวกัน หากไม่มีผู้แต่งตั้งที่เต็มใจและสามารถทำหน้าที่ได้ จะดำเนินการให้มีกรรมการมารับตำแหน่งว่างตามขั้นตอนปกติภายใต้กฎหมายรัฐ colorado
 
 solpbc.site.home.missionalignedsuccessorsonly = เฉพาะผู้สืบทอดที่ยึดพันธกิจเดียวกัน
 

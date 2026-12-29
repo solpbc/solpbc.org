@@ -425,7 +425,7 @@ solpbc.site.home.founderstewardship = 创始人照管
 
 solpbc.site.home.governancecommitments = 治理承诺
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = 如果 jer 不再担任董事，articles of incorporation 中写明的、负责指定继任董事的人（最初是我们的外部法律顾问 ramon rhymes）会选出一位致力于同一公益目的（benefit purpose）、信守该文件所载同一套有约束力的约定的董事，来填补由此产生的董事会空缺。
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = 如果 jer 不再担任董事，我们的 articles of incorporation 规定由一位继任董事指定人（最初是我们的外部法律顾问 ramon rhymes）选出一位该指定人合理认为致力于同一公益目的（benefit purpose）并信守该文件所载同一套有约束力的约定的董事，来填补空缺。如果没有愿意且能够履职的指定人，该空缺按 colorado 法律的通常程序填补。
 
 solpbc.site.home.missionalignedsuccessorsonly = 仅限与使命一致的承继方
 

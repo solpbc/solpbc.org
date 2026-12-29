@@ -425,7 +425,7 @@ solpbc.site.home.founderstewardship = mandato del fondatore
 
 solpbc.site.home.governancecommitments = impegni di governance
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer cessa di ricoprire la carica di amministratore, la persona incaricata di designare il suo successore, indicata negli articles of incorporation (documento di costituzione di sol pbc in Colorado) e che inizialmente è il nostro legale esterno, ramon rhymes, assegna il posto rimasto vacante nel consiglio di amministrazione scegliendo un amministratore impegnato a perseguire lo stesso scopo di beneficio pubblico e a rispettare gli stessi patti vincolanti.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer cessa di ricoprire la carica di amministratore, i nostri articles of incorporation (documento di costituzione di sol pbc in Colorado) prevedono che una persona incaricata di designare il successore (inizialmente il nostro legale esterno, ramon rhymes) assegni il posto rimasto vacante nel consiglio di amministrazione scegliendo un amministratore che essa ritenga ragionevolmente impegnato a perseguire lo stesso scopo di beneficio pubblico e a rispettare gli stessi patti vincolanti. se nessuna persona incaricata è disposta e in grado di svolgere questo ruolo, il posto vacante viene coperto nel modo ordinario previsto dalla legge del Colorado.
 
 solpbc.site.home.missionalignedsuccessorsonly = solo successori allineati alla missione
 

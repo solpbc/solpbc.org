@@ -425,7 +425,7 @@ solpbc.site.home.founderstewardship = వ్యవస్థాపకుడి �
 
 solpbc.site.home.governancecommitments = గవర్నెన్స్ నిబద్ధతలు
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer డైరెక్టర్‌గా ఉండడం ఆగితే, బోర్డులో ఆయన స్థానాన్ని భర్తీ చేసే బాధ్యత articles of incorporation (Colorado స్థాపన పత్రాలు)లో పేర్కొన్న వ్యక్తిది (మొదట మా బయటి న్యాయవాది, ramon rhymes). ఆ వ్యక్తి అదే ప్రజా ప్రయోజన లక్ష్యానికి, చట్టపరంగా పాటించాల్సిన అవే ఒడంబడికలకు కట్టుబడిన డైరెక్టర్‌ను ఎంచుకుంటారు.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer డైరెక్టర్‌గా ఉండడం ఆగితే, మా articles of incorporation (colorado స్థాపన పత్రాలు) ప్రకారం ఒక సక్సెసర్ డిజిగ్నేటర్ (మొదట మా బయటి న్యాయవాది, ramon rhymes) బోర్డు ఖాళీని భర్తీ చేయాలి: అదే ప్రజా ప్రయోజన లక్ష్యానికి, చట్టపరంగా పాటించాల్సిన అవే ఒడంబడికలకు కట్టుబడి ఉన్నారని ఆ డిజిగ్నేటర్ సహేతుకంగా నమ్మే డైరెక్టర్‌ను ఎంచుకుంటారు. ఏ డిజిగ్నేటర్ ఆ బాధ్యత నిర్వహించడానికి సిద్ధంగా లేకపోయినా, నిర్వహించలేకపోయినా, colorado చట్టం ప్రకారం సాధారణ పద్ధతిలో ఖాళీ భర్తీ అవుతుంది.
 
 solpbc.site.home.missionalignedsuccessorsonly = మా లక్ష్యానికి అనుగుణమైన వారస సంస్థలు (సక్సెసర్‌లు) మాత్రమే
 

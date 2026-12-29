@@ -425,7 +425,7 @@ solpbc.site.home.founderstewardship = Gründer-Verwaltung
 
 solpbc.site.home.governancecommitments = Governance-Zusagen
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = wenn jer nicht mehr als Direktor amtiert, wählt die Person, die in den articles of incorporation (Gründungsurkunde) für die Bestimmung seiner Nachfolge benannt ist (zunächst unser externer Anwalt, ramon rhymes), für den frei gewordenen Sitz im Verwaltungsrat einen Direktor aus, der sich demselben öffentlichen Nutzenzweck und denselben bindenden Verpflichtungen verschrieben hat.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = wenn jer nicht mehr als Direktor amtiert, sehen unsere articles of incorporation (Gründungsurkunde) vor, dass eine Person zur Nachfolgebestimmung (zunächst unser externer Anwalt, ramon rhymes) den frei gewordenen Sitz im Verwaltungsrat mit einem Direktor besetzt, von dem sie vernünftigerweise annimmt, dass er sich demselben öffentlichen Nutzenzweck und denselben bindenden Verpflichtungen verschrieben hat. ist keine solche Person bereit und in der Lage, diese Aufgabe zu übernehmen, wird der Sitz auf dem üblichen Weg nach dem Recht von Colorado besetzt.
 
 solpbc.site.home.missionalignedsuccessorsonly = nur an der Mission ausgerichtete Rechtsnachfolger
 

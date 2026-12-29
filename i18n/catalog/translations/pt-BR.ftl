@@ -433,7 +433,7 @@ solpbc.site.home.founderstewardship = o fundador como guardião
 
 solpbc.site.home.governancecommitments = compromissos de governança
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer deixar de ser membro do conselho de administração, a escolha de quem ocupa a vaga cabe a uma pessoa nomeada nos articles of incorporation (documento constitutivo da sociedade no Colorado) — inicialmente o nosso advogado externo, ramon rhymes —, que escolhe um novo membro comprometido com o mesmo propósito de benefício e os mesmos compromissos vinculantes.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = se jer deixar de ser membro do conselho de administração, nossos articles of incorporation (documento constitutivo da sociedade no Colorado) preveem uma pessoa responsável por indicar quem ocupa a vaga (inicialmente o nosso advogado externo, ramon rhymes), escolhendo um novo membro que essa pessoa acredite, de forma razoável, estar comprometido com o mesmo propósito de benefício e os mesmos compromissos vinculantes. se nenhuma pessoa responsável por essa indicação estiver disposta e apta a exercer a função, a vaga é preenchida pelo processo comum previsto na lei do Colorado.
 
 solpbc.site.home.missionalignedsuccessorsonly = somente sucessores alinhados à missão
 
