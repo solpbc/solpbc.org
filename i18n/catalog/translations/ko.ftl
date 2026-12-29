@@ -437,7 +437,7 @@ solpbc.site.home.founderstewardship = 창업자가 책임지고 돌봄
 
 solpbc.site.home.governancecommitments = 지배구조에 관한 약속
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer가 이사로 재임하지 않게 되면, 그로 인해 생긴 이사회 공석은 articles of incorporation(콜로라도주법에 따른 기본정관)에 명시된 후임자 지명인(처음에는 저희 외부 법률 고문 ramon rhymes)이 채워요. 후임자 지명인은 같은 공익 목적에 헌신하고 같은 구속력 있는 확약을 지킬 이사를 선정해요.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer가 이사로 재임하지 않게 되면, 저희 articles of incorporation(콜로라도주법에 따른 기본정관)은 후임자 지명인(처음에는 저희 외부 법률 고문 ramon rhymes)이 공석을 채우도록 정하고 있어요. 지명인은 같은 공익 목적과 같은 구속력 있는 확약에 헌신한다고 합리적으로 믿는 이사로 그 자리를 채우게 되어 있어요. 지명인을 맡을 의사와 능력이 있는 사람이 없으면, 공석은 콜로라도주법에 따른 통상적인 방식으로 채워져요.
 
 solpbc.site.home.missionalignedsuccessorsonly = 사명을 같이하는 승계인만
 
