@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = กา
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = ข้อผูกพันด้านการกำกับดูแล
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = หาก jer พ้นจากตำแหน่งกรรมการ articles of incorporation ของเรากำหนดให้มีผู้แต่งตั้งกรรมการสืบทอด (เริ่มแรกคือ ramon rhymes ที่ปรึกษากฎหมายภายนอกของเรา) เลือกกรรมการใหม่มารับตำแหน่งว่าง โดยเป็นผู้ที่ผู้แต่งตั้งมีเหตุอันควรเชื่อว่ายึดมั่นในวัตถุประสงค์เพื่อประโยชน์สาธารณะและข้อผูกพันที่มีผลตามกฎหมายเดียวกัน หากไม่มีผู้แต่งตั้งที่เต็มใจและสามารถทำหน้าที่ได้ จะดำเนินการให้มีกรรมการมารับตำแหน่งว่างตามขั้นตอนปกติภายใต้กฎหมายรัฐ colorado
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = เฉพาะผู้สืบทอดที่ยึดพันธกิจเดียวกัน
 

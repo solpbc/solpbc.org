@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = o fund
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = compromissos de governança
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = se jer deixar de ser membro do conselho de administração, nossos articles of incorporation (documento constitutivo da sociedade no Colorado) preveem uma pessoa responsável por indicar quem ocupa a vaga (inicialmente o nosso advogado externo, ramon rhymes), escolhendo um novo membro que essa pessoa acredite, de forma razoável, estar comprometido com o mesmo propósito de benefício e os mesmos compromissos vinculantes. se nenhuma pessoa responsável por essa indicação estiver disposta e apta a exercer a função, a vaga é preenchida pelo processo comum previsto na lei do Colorado.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = somente sucessores alinhados à missão
 

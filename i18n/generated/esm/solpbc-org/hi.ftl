@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = सं
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = कंपनी के संचालन की प्रतिबद्धताएँ
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = अगर jer निदेशक नहीं रहते, तो हमारे articles of incorporation में व्यवस्था है कि उत्तराधिकारी निदेशक चुनने वाला व्यक्ति (शुरुआत में हमारे बाहरी कानूनी सलाहकार, ramon rhymes) यह रिक्त पद ऐसे निदेशक से भरे, जिसके बारे में उस चुनने वाले व्यक्ति को उचित रूप से विश्वास हो कि वह उसी लोकहित उद्देश्य और उन्हीं बाध्यकारी वचनों के प्रति प्रतिबद्ध है। अगर ऐसा कोई व्यक्ति यह ज़िम्मेदारी निभाने के लिए तैयार और सक्षम न हो, तो यह रिक्त पद colorado के कानून के तहत सामान्य तरीके से भरा जाता है।
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = उत्तराधिकारी वही, जो उद्देश्य के प्रति प्रतिबद्ध हो
 

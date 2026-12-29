@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = వ్
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = గవర్నెన్స్ నిబద్ధతలు
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = jer డైరెక్టర్‌గా ఉండడం ఆగితే, మా articles of incorporation (colorado స్థాపన పత్రాలు) ప్రకారం ఒక సక్సెసర్ డిజిగ్నేటర్ (మొదట మా బయటి న్యాయవాది, ramon rhymes) బోర్డు ఖాళీని భర్తీ చేయాలి: అదే ప్రజా ప్రయోజన లక్ష్యానికి, చట్టపరంగా పాటించాల్సిన అవే ఒడంబడికలకు కట్టుబడి ఉన్నారని ఆ డిజిగ్నేటర్ సహేతుకంగా నమ్మే డైరెక్టర్‌ను ఎంచుకుంటారు. ఏ డిజిగ్నేటర్ ఆ బాధ్యత నిర్వహించడానికి సిద్ధంగా లేకపోయినా, నిర్వహించలేకపోయినా, colorado చట్టం ప్రకారం సాధారణ పద్ధతిలో ఖాళీ భర్తీ అవుతుంది.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = మా లక్ష్యానికి అనుగుణమైన వారస సంస్థలు (సక్సెసర్‌లు) మాత్రమే
 

@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = 创始
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = 治理承诺
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = 如果 jer 不再担任董事，我们的 articles of incorporation 规定由一位继任董事指定人（最初是我们的外部法律顾问 ramon rhymes）选出一位该指定人合理认为致力于同一公益目的（benefit purpose）并信守该文件所载同一套有约束力的约定的董事，来填补空缺。如果没有愿意且能够履职的指定人，该空缺按 colorado 法律的通常程序填补。
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = 仅限与使命一致的承继方
 
