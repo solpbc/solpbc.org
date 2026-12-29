@@ -259,7 +259,8 @@ html.js .copy-btn { display: inline-flex; }
 }
 .clear-box svg { width: 92px; height: 92px; display: block; }
 .clear-box .tag {
-  position: absolute; top: -.7rem; left: 50%; transform: translateX(-50%);
+  /* one line on the dashed edge, starting at its left, so a longer language runs past the box, not into the mark. */
+  position: absolute; top: -.7rem; left: .4rem; width: max-content;
   background: var(--bg); padding: 0 .4rem; font-size: .68rem; color: var(--accent);
 }
 .minsize { display: flex; align-items: flex-end; gap: .6rem; }
