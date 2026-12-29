@@ -182,7 +182,7 @@ solpbc.site.brands.n6214160 = { $tok }
 
 solpbc.site.brands.name = tên
 
-solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = tên gọi này là viết tắt của extraordinary. extro chịu ràng buộc bởi cùng các cam kết ràng buộc như jer, nằm trong articles of incorporation (văn bản thành lập công ty) của sol pbc.
+solpbc.site.brands.nameisintentionaloppositeintroextroisoutward = tên gọi này là viết tắt của extraordinary. giống như jer, extro cũng phải tuân theo chính những cam kết ràng buộc được ghi trong articles of incorporation (văn bản thành lập công ty) của sol pbc.
 
 solpbc.site.brands.notsurejustasktherescontactform = chưa chắc chắn? cứ hỏi: có biểu mẫu liên hệ tại [1]{ $dom1 }/contact[/1].
 
@@ -238,7 +238,7 @@ solpbc.site.brands.solpbc32pixels = sol pbc ở 32 pixel
 
 solpbc.site.brands.solpbcclearspacediagram = sơ đồ khoảng trống quanh logo sol pbc
 
-solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc là một public benefit corporation (công ty vì lợi ích cộng đồng) tại bang colorado, xây dựng các công cụ mã nguồn mở, tôn trọng quyền riêng tư cho quyền tự quyết về đời sống số, giúp mỗi cá nhân trực tiếp thu thập và rút ra hiểu biết từ dữ liệu cá nhân của họ. sản phẩm chủ lực của công ty là solstone, một nền tảng nhật ký cá nhân mã nguồn mở, ưu tiên trên máy của bạn. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn: một ký ức mà các tác nhân AI bạn dùng có thể làm việc từ đó, luôn riêng tư, chỉ là của bạn. các cam kết ràng buộc trong articles of incorporation (văn bản thành lập công ty) của sol pbc khóa chặt các cam kết về quyền riêng tư: mọi người kế nhiệm phải tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn, và dữ liệu của bạn không bao giờ bị bán. các cam kết ràng buộc không thể sửa đổi nếu thiếu chữ ký của chính nhà sáng lập, và sau nhà sáng lập, ngôn từ chỉ có thể mạnh hơn, không bao giờ yếu đi. do jer (tác giả của XMPP/Jabber) sáng lập năm 2026.
+solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc là một public benefit corporation (công ty vì lợi ích công cộng) tại bang Colorado, xây dựng các công cụ mã nguồn mở, tôn trọng quyền riêng tư, phục vụ quyền tự quyết về đời sống số, giúp mỗi cá nhân trực tiếp thu thập dữ liệu cá nhân của mình và rút ra hiểu biết từ dữ liệu đó. sản phẩm chủ lực của công ty là solstone, một nền tảng nhật ký cá nhân mã nguồn mở, ưu tiên lưu trữ và hoạt động trên máy của bạn. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn: một nguồn ký ức để các tác nhân AI bạn dùng có thể làm việc dựa trên đó. nhật ký của bạn luôn riêng tư, chỉ là của bạn. các cam kết ràng buộc trong articles of incorporation (văn bản thành lập công ty) của sol pbc khóa chặt những điều công ty đã cam kết về quyền riêng tư: mọi bên kế thừa phải tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn mức bảo vệ của các cam kết nói trên, và dữ liệu của bạn không bao giờ bị bán. các cam kết ràng buộc này không thể sửa đổi nếu thiếu chữ ký của chính nhà sáng lập, và sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của các cam kết chỉ có thể mạnh hơn, không bao giờ yếu đi. công ty do jer (tác giả của XMPP/Jabber) sáng lập năm 2026.
 
 solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc: public benefit corporation (công ty vì lợi ích công cộng) đứng sau solstone và vit.
 
@@ -405,7 +405,7 @@ solpbc.site.contact.send = { $state ->
     [sending] đang gửi…
 }
 
-solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc không theo dõi bạn, không dùng phân tích dữ liệu sử dụng, và đã nộp các cam kết ràng buộc về quyền riêng tư cho bang. email của bạn được gửi tới chúng tôi để chúng tôi trả lời bạn. [1]đọc chính sách quyền riêng tư[/1].
+solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc không theo dõi bạn, không phân tích dữ liệu sử dụng (analytics) và đã nộp các cam kết ràng buộc về quyền riêng tư cho bang. email bạn gửi sẽ tới chúng tôi để chúng tôi trả lời bạn. [1]đọc chính sách quyền riêng tư của chúng tôi[/1].
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = cảm ơn bạn đã liên hệ. jer sẽ phản hồi bạn.
 
@@ -421,29 +421,29 @@ solpbc.site.contact.yourmessagehasbeensentsolpbc = tin nhắn của bạn đã g
 
 solpbc.site.contact.yourname = tên của bạn
 
-solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = sau khi jer ngừng làm thành viên hội đồng quản trị, các cam kết ràng buộc chỉ có thể sửa đổi để làm cho các bảo vệ này mạnh hơn. mọi sửa đổi làm yếu đi đều bị chặn vĩnh viễn.
+solpbc.site.home.afterjerceasesserveasdirectorcovenantscan = sau khi jer không còn là thành viên hội đồng quản trị, các cam kết ràng buộc chỉ có thể sửa đổi để tăng cường những biện pháp bảo vệ này. mọi sửa đổi làm suy yếu những biện pháp bảo vệ này đều bị ngăn chặn vĩnh viễn.
 
-solpbc.site.home.anymergeracquisitionortransfercontroliscondit = mọi thương vụ sáp nhập, mua lại hoặc chuyển giao quyền kiểm soát đều có điều kiện: người kế nhiệm phải chịu ràng buộc pháp lý trong việc gìn giữ một benefit purpose (mục đích vì lợi ích cộng đồng) tương đương về cơ bản và phải tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn những cam kết ràng buộc trong Article 8 của articles of incorporation (văn bản thành lập công ty) của sol pbc. mọi thương vụ mua lại từ một pháp nhân không chịu ràng buộc bởi những bảo vệ này đều không được phép.
+solpbc.site.home.anymergeracquisitionortransfercontroliscondit = mọi thương vụ sáp nhập, mua lại hoặc chuyển giao quyền kiểm soát đều có điều kiện: bên kế thừa phải có nghĩa vụ pháp lý vừa gìn giữ một benefit purpose (mục đích vì lợi ích công cộng của công ty) tương đương về cơ bản, vừa tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn mức bảo vệ của các cam kết trong Article 8 thuộc articles of incorporation (văn bản thành lập công ty) của sol pbc. nếu các biện pháp bảo vệ này không có hiệu lực bắt buộc đối với một pháp nhân thì pháp nhân đó không được phép mua lại công ty.
 
-solpbc.site.home.continuitybeyondfounder = tính liên tục vượt khỏi nhà sáng lập
+solpbc.site.home.continuitybeyondfounder = tiếp nối sau thời nhà sáng lập
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = trong thời gian jer gìn giữ với tư cách thành viên hội đồng quản trị, các cam kết ràng buộc của công ty không thể sửa đổi nếu thiếu sự đồng ý bằng văn bản của chính jer. quyền này không thể ủy quyền.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = trong suốt thời gian jer giữ vai trò thành viên hội đồng quản trị, các cam kết ràng buộc của công ty không thể sửa đổi nếu không có sự đồng ý bằng văn bản của đích thân jer. quyền đồng ý này không thể ủy quyền cho người khác.
 
 solpbc.site.home.foundedjeremiemiller = do jeremie miller sáng lập
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = do [1]jeremie miller[/1] sáng lập và là người duy nhất vận hành
 
-solpbc.site.home.founderstewardship = sự gìn giữ của nhà sáng lập
+solpbc.site.home.founderstewardship = nhà sáng lập gìn giữ công ty
 
 solpbc.site.home.governancecommitments = các cam kết quản trị
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = nếu jer ngừng làm thành viên hội đồng quản trị, articles of incorporation (văn bản thành lập công ty) của chúng tôi yêu cầu có người chỉ định người kế nhiệm (ban đầu là cố vấn pháp lý bên ngoài của chúng tôi, ramon rhymes) để bổ sung vị trí trống bằng một thành viên hội đồng quản trị mà người chỉ định đó có cơ sở hợp lý để tin rằng gắn bó với cùng benefit purpose và cùng các cam kết ràng buộc đó. nếu không có người chỉ định nào sẵn lòng và có khả năng đảm nhiệm, vị trí trống sẽ được bổ sung theo quy trình thông thường theo luật bang colorado.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = nếu jer không còn là thành viên hội đồng quản trị, theo articles of incorporation (văn bản thành lập công ty) của chúng tôi, người có quyền chỉ định người kế nhiệm sẽ chọn một thành viên hội đồng quản trị mới để lấp vị trí trống đó. người có quyền chỉ định này ban đầu là cố vấn pháp lý bên ngoài của chúng tôi, ramon rhymes. người có quyền chỉ định phải có cơ sở hợp lý để tin rằng thành viên mới tận tâm với chính benefit purpose (mục đích vì lợi ích công cộng của công ty) và các cam kết ràng buộc của chúng tôi. nếu không có ai sẵn lòng và có khả năng giữ quyền chỉ định này, vị trí trống sẽ được lấp theo quy trình thông thường của luật bang Colorado.
 
-solpbc.site.home.missionalignedsuccessorsonly = chỉ người kế nhiệm cùng chí hướng với sứ mệnh
+solpbc.site.home.missionalignedsuccessorsonly = chỉ các bên kế thừa phù hợp với sứ mệnh
 
 solpbc.site.home.n2026solpbcsolpbcorgprivacybylawsarticles = © 2026 sol pbc · solpbc.org · [1]quyền riêng tư[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]liên hệ[/5] · sol pbc, solstone và vit là nhãn hiệu của sol pbc.
 
-solpbc.site.home.publicbenefitcorporationbindingchartercovenants = một public benefit corporation (công ty vì lợi ích cộng đồng) có các cam kết ràng buộc trong charter (tôn chỉ của công ty): dữ liệu của bạn không bao giờ bị bán; mọi thương vụ mua lại đều đi kèm điều kiện người kế nhiệm phải gìn giữ những bảo vệ này. công cụ AI mã nguồn mở, đặt quyền riêng tư lên trước.
+solpbc.site.home.publicbenefitcorporationbindingchartercovenants = một public benefit corporation (công ty vì lợi ích công cộng) có các cam kết ràng buộc trong charter (văn bản thành lập công ty): dữ liệu của bạn không bao giờ bị bán; mọi thương vụ mua lại đều đi kèm điều kiện là bên kế thừa phải gìn giữ các biện pháp bảo vệ dữ liệu này. công cụ AI mã nguồn mở, đặt quyền riêng tư lên trước.
 
 solpbc.site.home.readarticlesincorporationreadbylawsamendedrest = [1]đọc articles of incorporation[/1] · [2]đọc bylaws[/2] · [3]articles sửa đổi và hợp nhất (PDF, 01/05/2026)[/3] · [4]bản nộp thành lập ban đầu (PDF, 01/01/2026)[/4]
 
@@ -455,17 +455,17 @@ solpbc.site.home.solpbcdigitalselfdetermination = sol pbc · quyền tự quyế
 
 solpbc.site.home.solpbclogo = logo sol pbc
 
-solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc: một public benefit corporation (công ty vì lợi ích cộng đồng) thúc đẩy quyền tự quyết về đời sống số. các cam kết ràng buộc trong charter (tôn chỉ của công ty) bảo vệ dữ liệu của bạn. công cụ AI mã nguồn mở, đặt quyền riêng tư lên trước. do jeremie miller, tác giả của XMPP, sáng lập.
+solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc: một public benefit corporation (công ty vì lợi ích công cộng) thúc đẩy quyền tự quyết về đời sống số. các cam kết ràng buộc trong charter (văn bản thành lập công ty) bảo vệ dữ liệu của bạn. công cụ AI mã nguồn mở, đặt quyền riêng tư lên trước. công ty do jeremie miller, tác giả của XMPP, sáng lập.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc sẽ không bao giờ bán, không bao giờ cấp phép, không bao giờ cấp phép lại hoặc không bao giờ cho thuê dữ liệu của bạn, kể cả dữ liệu đã ẩn danh, đã tổng hợp hoặc đã gỡ thông tin nhận dạng. chấm hết.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc sẽ không bao giờ bán, cấp phép, cấp phép lại cho bên khác hay cho thuê dữ liệu của bạn, kể cả dữ liệu đã ẩn danh, đã tổng hợp hoặc đã gỡ thông tin nhận dạng. chấm hết.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] là nền tảng nhật ký cá nhân. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, kể cả email của bạn, và tất cả đi vào nhật ký của bạn: một ký ức mã nguồn mở, ưu tiên trên máy của bạn, mà các tác nhân AI bạn dùng có thể làm việc từ đó. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
-solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = mục đích vì lợi ích cộng đồng cụ thể của công ty là thúc đẩy [1]quyền tự quyết về đời sống số[/1] bằng cách cung cấp các công cụ và dịch vụ [2]mã nguồn mở[/2], [3]tôn trọng quyền riêng tư[/3], giúp mỗi cá nhân trực tiếp thu thập và rút ra hiểu biết từ [4]dữ liệu cá nhân[/4] của họ.
+solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = mục đích vì lợi ích công cộng cụ thể của công ty là thúc đẩy [1]quyền tự quyết về đời sống số[/1] bằng cách cung cấp các công cụ và dịch vụ [2]mã nguồn mở[/2], [3]tôn trọng quyền riêng tư[/3], giúp mỗi cá nhân trực tiếp thu thập [4]dữ liệu cá nhân[/4] của mình và rút ra hiểu biết từ dữ liệu đó.
 
-solpbc.site.home.strengtheningonly = chỉ làm mạnh thêm
+solpbc.site.home.strengtheningonly = mức bảo vệ chỉ có thể tăng
 
-solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = các cam kết này có ràng buộc pháp lý, đã nộp cho bộ trưởng bang colorado.
+solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = các cam kết này có ràng buộc pháp lý và đã được nộp cho Colorado Secretary of State.
 
 solpbc.site.home.trysolstone = dùng thử solstone →
 
@@ -485,7 +485,7 @@ solpbc.site.missing.brandassets = tài nguyên thương hiệu
 
 solpbc.site.missing.contactus = liên hệ với chúng tôi
 
-solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · dữ liệu của bạn không bao giờ bị bán, được bảo vệ bởi các cam kết ràng buộc trong charter (tôn chỉ của công ty). sol pbc, solstone và vit là nhãn hiệu của sol pbc.
+solpbc.site.missing.n2026solpbcyourdataisneversold = © 2026 [1]sol pbc[/1] · dữ liệu của bạn không bao giờ bị bán: các cam kết ràng buộc trong charter (văn bản thành lập công ty) bảo vệ dữ liệu của bạn. sol pbc, solstone và vit là nhãn hiệu của sol pbc.
 
 solpbc.site.missing.pagenotfound = không tìm thấy trang.
 
