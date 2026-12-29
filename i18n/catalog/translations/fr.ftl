@@ -425,7 +425,7 @@ solpbc.site.home.founderstewardship = mandat du fondateur
 
 solpbc.site.home.governancecommitments = engagements de gouvernance
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = si jer cesse d’exercer ses fonctions d’administrateur, nos articles of incorporation prévoient qu’une personne chargée de désigner son successeur (initialement notre avocat externe, ramon rhymes) pourvoit le siège vacant en choisissant un administrateur qu’elle estime raisonnablement attaché au même objectif d’intérêt public et aux mêmes engagements contraignants. si aucune personne chargée de cette désignation n’est disposée ni en mesure d’exercer ce rôle, le siège vacant est pourvu selon la procédure ordinaire prévue par le droit du colorado.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = si jer cesse d’exercer ses fonctions d’administrateur, nos articles of incorporation prévoient qu’une personne chargée de désigner son successeur (initialement notre avocat externe, ramon rhymes) pourvoit le siège vacant en choisissant un administrateur qu’elle estime raisonnablement attaché au même objectif d’intérêt public et aux mêmes engagements contraignants. si aucune personne chargée de cette désignation n’est à la fois disposée et apte à exercer ce rôle, le siège vacant est pourvu selon la procédure ordinaire prévue par le droit du colorado.
 
 solpbc.site.home.missionalignedsuccessorsonly = seuls les successeurs qui partagent la mission
 
