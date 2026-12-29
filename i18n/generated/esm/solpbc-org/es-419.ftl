@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = mandat
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = compromisos de gobernanza
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = si jer deja de ser director, la persona encargada de designar a su sucesor, nombrada en los articles of incorporation (documento constitutivo en Colorado) y que al inicio es nuestro abogado externo, ramon rhymes, cubre la vacante en la junta directiva eligiendo a un director comprometido con el mismo propósito de beneficio público y los mismos pactos vinculantes.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = solo sucesores alineados con la misión
 

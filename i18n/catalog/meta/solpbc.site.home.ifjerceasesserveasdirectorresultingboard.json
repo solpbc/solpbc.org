@@ -1,6 +1,6 @@
 {
-  "description": "if jer ceases to serve as a director, the resulting board vacancy is filled by a successor designator named in the articles of incorporation (initially our o...",
-  "context": "covenant, charter, or trademark wording. not rewritten. found as p.",
+  "description": "what the articles say happens to jer's board seat after jer: who fills it, the standard they apply, and the fallback.",
+  "context": "covenant wording, cleared by legal against article 8 section 8.4. found as p. \"they\" is the designator, not jer. the designator chooses the new director and does not take the seat. keep \"reasonably believe\": it is the designator's judgment, not a guarantee about the director. keep the last sentence: with no designator, the vacancy is filled by colorado's normal process, and the covenants still apply. do not say the designator is always the person named in the articles.",
   "surfaces": [
     "solpbc.org"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 280,
-  "source_revision": "c5a44ef25280559633dd48de324d658da0c874ac47db95a4798795a11e8e1e7d",
+  "max_length": 384,
+  "source_revision": "415af4f8c4d9cc4d4117e2925ebe4d2de3f3cdb4e982358b51142820b94ee88e",
   "risk": "consent",
   "auto_merge": false
 }

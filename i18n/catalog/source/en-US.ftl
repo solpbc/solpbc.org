@@ -420,7 +420,7 @@ solpbc.site.home.founderstewardship = founder stewardship
 
 solpbc.site.home.governancecommitments = governance commitments
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = if jer ceases to serve as a director, the resulting board vacancy is filled by a successor designator named in the articles of incorporation (initially our outside counsel, ramon rhymes), who selects a director committed to the same benefit purpose and the same binding covenants.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
 
 solpbc.site.home.missionalignedsuccessorsonly = mission-aligned successors only
 

@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = 創業
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = ガバナンスについての約束
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = jerが取締役でなくなった場合、それによって生じる取締役会の欠員は、articles of incorporation（基本定款）で指名された承継者指名人（当初は社外の弁護士、ramon rhymes）が補充します。承継者指名人は、同じbenefit purposeの実現に尽力し、法的拘束力のある同じ誓約を守る意志のある取締役を選びます。
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = 使命を共有する承継者のみ
 

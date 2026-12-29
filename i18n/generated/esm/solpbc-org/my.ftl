@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = တည
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = အုပ်ချုပ်မှုဆိုင်ရာ ကတိကဝတ်များ
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = jer ဒါရိုက်တာအဖြစ် တာဝန်ထမ်းဆောင်မှု ရပ်စဲလျှင် articles of incorporation မှာ အမည်ဖော်ပြထားသည့် ဆက်ခံသူ ရွေးချယ်ခွင့်ရှိသူက လစ်လပ်သွားသည့် ဘုတ်အဖွဲ့နေရာကို ဖြည့်ပေးသည်။ ကနဦးတွင် ပြင်ပဥပဒေအကြံပေး ramon rhymes က ဤတာဝန်ယူသည်။ တူညီသော အကျိုးပြုရည်ရွယ်ချက်နဲ့ တူညီသော စည်းနှောင်ချက်များကို လိုက်နာမည့် ဒါရိုက်တာကို ရွေးချယ်သည်။
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = ရည်ရွယ်ချက်တူသော ဆက်ခံသူများသာ
 

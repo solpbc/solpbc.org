@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = Gründ
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = Governance-Zusagen
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = wenn jer nicht mehr als Direktor amtiert, wählt die Person, die in den articles of incorporation (Gründungsurkunde) für die Bestimmung seiner Nachfolge benannt ist (zunächst unser externer Anwalt, ramon rhymes), für den frei gewordenen Sitz im Verwaltungsrat einen Direktor aus, der sich demselben öffentlichen Nutzenzweck und denselben bindenden Verpflichtungen verschrieben hat.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = nur an der Mission ausgerichtete Rechtsnachfolger
 

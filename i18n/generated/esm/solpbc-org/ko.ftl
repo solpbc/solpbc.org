@@ -436,7 +436,7 @@ m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = 창업
 
 m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = 지배구조에 관한 약속
 
-m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = jer가 이사로 재임하지 않게 되면, 그로 인해 생긴 이사회 공석은 articles of incorporation(콜로라도주법에 따른 기본정관)에 명시된 후임자 지명인(처음에는 저희 외부 법률 고문 ramon rhymes)이 채워요. 후임자 지명인은 같은 공익 목적에 헌신하고 같은 구속력 있는 확약을 지킬 이사를 선정해요.
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = if jer ceases to serve as a director, our articles of incorporation call for a successor designator (initially our outside counsel, ramon rhymes) to fill the vacancy with a director they reasonably believe is committed to the same benefit purpose and the same binding covenants. if no designator is willing and able to serve, the vacancy is filled the ordinary way under colorado law.
 
 m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = 사명을 같이하는 승계인만
 
