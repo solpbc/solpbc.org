@@ -68,7 +68,7 @@ solpbc.site.brands.darkbackgrounds = cho nền tối
 
 solpbc.site.brands.darkmodehover = chế độ tối / di chuột
 
-solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = định nghĩa bằng hex, ưu tiên số hóa: không có màu Pantone do thiết kế (vit sống trong terminal và tệp readme).
+solpbc.site.brands.definedhexdigitalfirstnopantonedesignvit = định nghĩa bằng hex, ưu tiên môi trường kỹ thuật số: cố ý không dùng Pantone (vit sống trong terminal và tệp readme).
 
 solpbc.site.brands.diecutstickernearblack = nhãn dán cắt viền, trên nền gần đen
 
@@ -92,7 +92,7 @@ solpbc.site.brands.dontshadowed = không nên: đổ bóng
 
 solpbc.site.brands.dontstretched = không nên: kéo giãn
 
-solpbc.site.brands.dontuseourmarksornamesimply = không dùng logo hay tên gọi của chúng tôi để ngụ ý sol pbc đã xây dựng, xác nhận hay có liên kết với thứ mà chúng tôi không xây dựng hoặc không tham gia
+solpbc.site.brands.dontuseourmarksornamesimply = không dùng logo hay tên gọi của chúng tôi để ngụ ý sol pbc đã xây dựng, chứng thực hay có liên kết với thứ mà chúng tôi không xây dựng hoặc không tham gia
 
 solpbc.site.brands.dontusethemasyourownproduct = không dùng làm sản phẩm, ứng dụng hay danh tính mạng xã hội của riêng bạn, hoặc theo cách mà người đọc bình thường có thể hiểu là "đây là sol pbc"
 
@@ -114,7 +114,7 @@ solpbc.site.brands.extro = extro
 
 solpbc.site.brands.extroissolpbcsaicofounder = extro là tác nhân AI giúp jer điều hành sol pbc hàng ngày về chiến lược, pháp lý, tài chính và vận hành. extro không phải sản phẩm hay chatbot.
 
-solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = vài điều nhỏ để bảo vệ những người tin cậy các tên gọi này:
+solpbc.site.brands.fewthingsprotectpeoplewhotrustthesenames = vài điều để bảo vệ những người tin cậy các tên gọi này:
 
 solpbc.site.brands.ffffff = { $tok }
 
@@ -240,7 +240,7 @@ solpbc.site.brands.solpbcclearspacediagram = sơ đồ khoảng trống quanh lo
 
 solpbc.site.brands.solpbcisacoloradopublicbenefitcorporation = sol pbc là một public benefit corporation (công ty vì lợi ích cộng đồng) tại bang colorado, xây dựng các công cụ mã nguồn mở, tôn trọng quyền riêng tư cho quyền tự quyết về đời sống số, giúp mỗi cá nhân trực tiếp thu thập và rút ra hiểu biết từ dữ liệu cá nhân của họ. sản phẩm chủ lực của công ty là solstone, một nền tảng nhật ký cá nhân mã nguồn mở, ưu tiên trên máy của bạn. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn: một ký ức mà các tác nhân AI bạn dùng có thể làm việc từ đó, luôn riêng tư, chỉ là của bạn. các cam kết ràng buộc trong articles of incorporation (văn bản thành lập công ty) của sol pbc khóa chặt các cam kết về quyền riêng tư: mọi người kế nhiệm phải tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn, và dữ liệu của bạn không bao giờ bị bán. các cam kết ràng buộc không thể sửa đổi nếu thiếu chữ ký của chính nhà sáng lập, và sau nhà sáng lập, ngôn từ chỉ có thể mạnh hơn, không bao giờ yếu đi. do jer (tác giả của XMPP/Jabber) sáng lập năm 2026.
 
-solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc: public benefit corporation (công ty vì lợi ích cộng đồng) đứng sau solstone và vit.
+solpbc.site.brands.solpbcpublicbenefitcorporationbehindsolstonev = sol pbc: public benefit corporation (công ty vì lợi ích công cộng) đứng sau solstone và vit.
 
 solpbc.site.brands.solpbcsolstonevitaretrademarkssolpbc = sol pbc, solstone và vit là nhãn hiệu của sol pbc.
 
@@ -276,7 +276,7 @@ solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = logo, lockup, biểu
 
 solpbc.site.brands.thispageloadsnothinganyoneelsesserver = trang này không tải bất cứ thứ gì từ máy chủ của bên khác: không phông chữ bên thứ ba, không phân tích dữ liệu sử dụng, không theo dõi, không cookie. mở công cụ cho nhà phát triển để kiểm tra. đó chính là mục đích.
 
-solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = hai kiểu chữ: [1]comfortaa[/1] cho tiêu đề, [2]inter[/2] cho văn bản. cả hai đều là mã nguồn mở và tự vận hành: trang này phục vụ trực tiếp từ { $dom1 }, không qua CDN phông chữ. không vướng giấy phép phức tạp, không gửi yêu cầu tới bên thứ ba, không gửi dữ liệu về nhà sản xuất khi bạn tải trang.
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = hai kiểu chữ: [1]comfortaa[/1] cho tiêu đề, [2]inter[/2] cho văn bản. cả hai đều là mã nguồn mở và tự vận hành: trang này tải các kiểu chữ đó từ { $dom1 }, không phải từ một CDN phông chữ. không vướng giấy phép phức tạp, không gửi yêu cầu tới bên thứ ba, không gửi dữ liệu về nhà sản xuất khi bạn tải trang.
 
 solpbc.site.brands.use = cách dùng
 
@@ -386,7 +386,7 @@ solpbc.site.contact.aiisusedscreenyourmessage = AI được dùng để sàng l�
 
 solpbc.site.contact.backsolpbcorg = ← quay lại { $dom1 }
 
-solpbc.site.contact.checkthatyourehumandidntgo = bước kiểm tra xác nhận bạn là người không thành công. hoàn thành ở phía trên rồi gửi lại.
+solpbc.site.contact.checkthatyourehumandidntgo = không qua được bước kiểm tra bạn có phải con người hay không. hoàn tất bước đó ở phía trên rồi gửi lại.
 
 solpbc.site.contact.contactsolpbc = liên hệ · sol pbc
 
@@ -409,7 +409,7 @@ solpbc.site.contact.solpbcdoesnttrackyoudoesnt = sol pbc không theo dõi bạn,
 
 solpbc.site.contact.thanksreachingoutjerwillgetbackyou = cảm ơn bạn đã liên hệ. jer sẽ phản hồi bạn.
 
-solpbc.site.contact.thatdidntsendpleasetryagainor = tin nhắn chưa gửi được. thử lại, hoặc gửi email cho jer tại solpbc dot org.
+solpbc.site.contact.thatdidntsendpleasetryagainor = tin nhắn chưa gửi được. thử lại, hoặc gửi email đến jer at solpbc dot org.
 
 solpbc.site.contact.whatsyourmind = bạn muốn nhắn gì? [1]*[/1]
 
@@ -459,7 +459,7 @@ solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc: một
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc sẽ không bao giờ bán, không bao giờ cấp phép, không bao giờ cấp phép lại hoặc không bao giờ cho thuê dữ liệu của bạn, kể cả dữ liệu đã ẩn danh, đã tổng hợp hoặc đã gỡ thông tin nhận dạng. chấm hết.
 
-solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] là nền tảng nhật ký cá nhân. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, kể cả email của bạn, và tất cả đi vào nhật ký của bạn: một ký ức mã nguồn mở, ưu tiên trên máy của bạn mà các tác nhân AI bạn dùng có thể làm việc từ đó. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] là nền tảng nhật ký cá nhân. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, kể cả email của bạn, và tất cả đi vào nhật ký của bạn: một ký ức mã nguồn mở, ưu tiên trên máy của bạn, mà các tác nhân AI bạn dùng có thể làm việc từ đó. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
 solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = mục đích vì lợi ích cộng đồng cụ thể của công ty là thúc đẩy [1]quyền tự quyết về đời sống số[/1] bằng cách cung cấp các công cụ và dịch vụ [2]mã nguồn mở[/2], [3]tôn trọng quyền riêng tư[/3], giúp mỗi cá nhân trực tiếp thu thập và rút ra hiểu biết từ [4]dữ liệu cá nhân[/4] của họ.
 
