@@ -120,7 +120,7 @@ solpbc.site.brands.ffffff = { $tok }
 
 solpbc.site.brands.flatnogradient = एकाच रंगाचा (ग्रेडिएंट नाही)
 
-solpbc.site.brands.foundations = मूलभूत गोष्टी
+solpbc.site.brands.foundations = मूलभूत तत्त्वे
 
 solpbc.site.brands.gradient = ग्रेडिएंट
 
@@ -282,7 +282,7 @@ solpbc.site.brands.use = वापर
 
 solpbc.site.brands.using = वापर
 
-solpbc.site.brands.usingthese = हे कसे वापरायचे
+solpbc.site.brands.usingthese = यांचा वापर
 
 solpbc.site.brands.v = { $tok }
 
@@ -459,7 +459,7 @@ solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc: ड�
 
 solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc तुमचा डेटा कधीही विकणार नाही, कधीही परवान्याने देणार नाही, कधीही उपपरवान्याने देणार नाही किंवा कधीही भाडेपट्ट्याने देणार नाही. ओळख काढून टाकलेला, एकत्रित केलेला किंवा व्यक्तीची ओळख पटवणारी माहिती काढून टाकलेला डेटाही यात येतो. याला अपवाद नाही.
 
-solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] हा वैयक्तिक जर्नल प्लॅटफॉर्म आहे. solstone ॲप तुम्ही त्याच्यासोबत जे शेअर करता ते घेते, त्यात तुमचा ईमेलही येतो, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. जर्नल म्हणजे तुम्ही वापरता ते एजंट जिच्या आधारे काम करू शकतात अशी ओपन सोर्स, लोकल-फर्स्ट स्मृती. तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
+solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] हे वैयक्तिक जर्नल प्लॅटफॉर्म आहे. solstone ॲप तुम्ही त्याच्यासोबत जे शेअर करता ते घेते, त्यात तुमचा ईमेलही येतो, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. जर्नल म्हणजे तुम्ही वापरता ते एजंट जिच्या आधारे काम करू शकतात अशी ओपन सोर्स, लोकल-फर्स्ट स्मृती. तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
 
 solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = व्यक्तींना स्वतःचा [4]वैयक्तिक डेटा[/4] थेट गोळा करता यावा आणि त्यातून समज मिळवता यावी, अशी [2]ओपन सोर्स[/2] आणि [3]गोपनीयतेचा आदर करणारी[/3] साधने आणि सेवा देऊन [1]डिजिटल स्वनिर्णय[/1] पुढे नेणे, हा या कंपनीचा सार्वजनिक हिताचा विशिष्ट उद्देश आहे.
 
