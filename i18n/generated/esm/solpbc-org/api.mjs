@@ -14,7 +14,7 @@ const LOCALES = {
   "it": { bundleLocale: "it", cardinal: "one-many" },
   "te": { bundleLocale: "te", cardinal: "en" },
   "th": { bundleLocale: "th", cardinal: "other" },
-  "my": { bundleLocale: "my", cardinal: "other" },
+  "my": { bundleLocale: "my-u-nu-latn", cardinal: "other" },
   "hi": { bundleLocale: "hi", cardinal: "one-zero" },
   "zh-Hans": { bundleLocale: "zh", cardinal: "other" },
   "fr": { bundleLocale: "fr", cardinal: "one-zero-many" },
@@ -22,6 +22,7 @@ const LOCALES = {
   "id": { bundleLocale: "id", cardinal: "other" },
   "ja": { bundleLocale: "ja", cardinal: "other" },
   "ko": { bundleLocale: "ko", cardinal: "other" },
+  "mr": { bundleLocale: "mr-u-nu-latn", cardinal: "en" },
 };
 
 const CATEGORIES = {

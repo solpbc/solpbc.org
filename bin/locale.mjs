@@ -13,6 +13,7 @@ const AUTONYMS = {
   it: 'italiano',
   ja: '日本語',
   ko: '한국어',
+  mr: 'मराठी',
   my: 'မြန်မာ',
   'pt-BR': 'português (Brasil)',
   te: 'తెలుగు',
