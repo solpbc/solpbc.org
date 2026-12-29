@@ -181,6 +181,9 @@ function pickerDisplayOrder(packaged) {
   });
 }
 
+// Hindi and Marathi letters join along the line above them. Letter spacing breaks that line.
+const headingStyles = (locale) => (['hi', 'mr'].includes(locale) ? 'html :is(h1, h2, h3) { letter-spacing: normal; }\n' : '');
+
 export function pickerStyles(route) {
   const isBrands = route.theme === 'brands';
   const isCentered = route.align === 'center';
@@ -542,7 +545,7 @@ export function buildPages(root, render, locale = SOURCE_LOCALE, options = {}) {
         if (multiLocale && source.includes('</footer>')) {
           source = source.replace(
             /^([ \t]*)<\/style>/m,
-            (_, indent) => `${pickerStyles(route).trimStart()}${indent}</style>`
+            (_, indent) => `${pickerStyles(route).trimStart()}${headingStyles(locale)}${indent}</style>`
           );
           const picker = buildPickerHTML(render, locale, packaged, route, prefixed);
           source = source.replace(
