@@ -427,17 +427,17 @@ solpbc.site.home.anymergeracquisitionortransfercontroliscondit = कोणते
 
 solpbc.site.home.continuitybeyondfounder = संस्थापकांनंतरचे सातत्य
 
-solpbc.site.home.duringjersstewardshipasdirectorcompanys = jer संचालक म्हणून कंपनीची जबाबदारी सांभाळत असताना, त्यांच्या वैयक्तिक, लेखी संमतीशिवाय कंपनीच्या बंधनकारक वचनांत बदल करता येत नाही. हा अधिकार दुसऱ्या कोणाकडेही सोपवता येत नाही.
+solpbc.site.home.duringjersstewardshipasdirectorcompanys = jer संचालक म्हणून कंपनीची जबाबदारी सांभाळतात त्या कार्यकाळात, त्यांच्या वैयक्तिक, लेखी संमतीशिवाय कंपनीच्या बंधनकारक वचनांत दुरुस्ती करता येत नाही. संमती देण्याचा हा हक्क दुसऱ्या कोणाकडेही सोपवता येत नाही.
 
 solpbc.site.home.foundedjeremiemiller = संस्थापक: jeremie miller
 
 solpbc.site.home.foundedsolelyoperatedjeremiemiller = स्थापना आणि संपूर्ण कामकाज: फक्त [1]jeremie miller[/1]
 
-solpbc.site.home.founderstewardship = संस्थापकांची कंपनीप्रति जबाबदारी
+solpbc.site.home.founderstewardship = कंपनीची जबाबदारी संस्थापकांकडे
 
-solpbc.site.home.governancecommitments = कंपनीच्या कारभाराबद्दलची बांधिलकी
+solpbc.site.home.governancecommitments = कंपनीच्या प्रशासनाबद्दलच्या बांधिलक्या
 
-solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer संचालक राहिले नाहीत, तर संचालक मंडळातील ती रिकामी जागा articles of incorporation (कंपनीच्या स्थापनेचा दस्तऐवज) मध्ये नाव दिलेली, उत्तराधिकारी नेमणारी व्यक्ती भरते (सुरुवातीला आमचे बाह्य कायदेशीर सल्लागार, ramon rhymes). ती व्यक्ती त्याच benefit purpose (कंपनीचा सार्वजनिक हिताचा उद्देश) आणि त्याच बंधनकारक वचनांशी बांधिलकी असलेले संचालक निवडते.
+solpbc.site.home.ifjerceasesserveasdirectorresultingboard = jer संचालक राहिले नाहीत, तर त्यामुळे संचालक मंडळात रिकामी झालेली जागा भरण्याचे काम articles of incorporation (कंपनीच्या स्थापनेचा दस्तऐवज) मध्ये नाव असलेली, उत्तराधिकारी नेमणारी व्यक्ती (सुरुवातीला आमचे बाह्य कायदेशीर सल्लागार, ramon rhymes) करते. ती व्यक्ती त्याच benefit purpose (कंपनीचा सार्वजनिक हिताचा उद्देश) आणि त्याच बंधनकारक वचनांशी बांधिलकी असलेल्या एका संचालकाची निवड करते.
 
 solpbc.site.home.missionalignedsuccessorsonly = फक्त कंपनीच्या उद्देशाशी सुसंगत उत्तराधिकारी संस्था
 
@@ -457,7 +457,7 @@ solpbc.site.home.solpbclogo = sol pbc चा लोगो
 
 solpbc.site.home.solpbcpublicbenefitcorporationadvancingdigital = sol pbc: डिजिटल स्वनिर्णय पुढे नेणारी public benefit corporation (सार्वजनिक हितासाठी स्थापन केलेली कंपनी). स्थापना दस्तऐवजातील बंधनकारक वचने तुमच्या डेटाचे संरक्षण करतात. ओपन सोर्स, गोपनीयतेला प्रथम स्थान देणारी AI साधने. संस्थापक: XMPP चे निर्माते jeremie miller.
 
-solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc तुमचा डेटा कधीही विकणार नाही, कधीही परवान्याने देणार नाही, कधीही उपपरवान्याने देणार नाही किंवा कधीही भाड्याने देणार नाही. ओळख काढून टाकलेला, एकत्रित केलेला किंवा व्यक्तीची ओळख पटवणारी माहिती काढलेला डेटाही यात येतो. याला अपवाद नाही.
+solpbc.site.home.solpbcwillneverselllicensesublicenseor = sol pbc तुमचा डेटा कधीही विकणार नाही, कधीही परवान्याने देणार नाही, कधीही उपपरवान्याने देणार नाही किंवा कधीही भाडेपट्ट्याने देणार नाही. ओळख काढून टाकलेला, एकत्रित केलेला किंवा व्यक्तीची ओळख पटवणारी माहिती काढून टाकलेला डेटाही यात येतो. याला अपवाद नाही.
 
 solpbc.site.home.solstoneisapersonaljournalplatformthesol = [1]solstone[/1] हा वैयक्तिक जर्नल प्लॅटफॉर्म आहे. solstone ॲप तुम्ही त्याच्यासोबत जे शेअर करता ते घेते, त्यात तुमचा ईमेलही येतो, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. जर्नल म्हणजे तुम्ही वापरता ते एजंट जिच्या आधारे काम करू शकतात अशी ओपन सोर्स, लोकल-फर्स्ट स्मृती. तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
 
@@ -465,7 +465,7 @@ solpbc.site.home.specificpublicbenefitpurposecorporationisadvan = व्यक�
 
 solpbc.site.home.strengtheningonly = फक्त अधिक मजबूत करणारे बदल
 
-solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = ही बांधिलकी कायद्याने बंधनकारक आहे, आणि colorado च्या secretary of state कडे अधिकृतपणे दाखल केलेली आहे.
+solpbc.site.home.thesecommitmentsarelegallybindingfiledcolorado = या बांधिलक्या कायद्याने बंधनकारक आहेत आणि colorado च्या secretary of state कडे अधिकृतपणे दाखल केलेल्या आहेत.
 
 solpbc.site.home.trysolstone = solstone वापरून पहा →
 
