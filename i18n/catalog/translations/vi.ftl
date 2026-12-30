@@ -136,7 +136,7 @@ solpbc.site.brands.lightergreendarkbackgrounds = màu xanh nhạt hơn, cho nề
 
 solpbc.site.brands.linksbodytextwhite = liên kết và phần nội dung trên nền trắng
 
-solpbc.site.brands.linksbodytextwhiteusevitgreentext = cho liên kết và phần nội dung trên nền trắng, dùng vit green text ({ $hex1 }, 5.48:1, AA). vit green deep ({ $hex2 }) dùng cho khẩu hiệu nhãn dán và điểm nhấn không phải chữ, không dùng cho phần nội dung; các màu xanh sáng hơn dùng cho logo và mảng màu.
+solpbc.site.brands.linksbodytextwhiteusevitgreentext = cho liên kết và phần nội dung trên nền trắng, dùng vit green text ({ $hex1 }, 5,48:1, AA). vit green deep ({ $hex2 }) dùng cho khẩu hiệu nhãn dán và điểm nhấn không phải chữ, không dùng cho phần nội dung; các màu xanh sáng hơn dùng cho logo và mảng màu.
 
 solpbc.site.brands.logoscolorsandwordsforsolpbcandvitan = logo, màu sắc và câu chữ cho sol pbc và vit, cùng liên kết tới trang thương hiệu của solstone. miễn phí dùng, không cần tài khoản hay email xin phép. trang này không tải bất cứ thứ gì từ máy chủ của bên khác.
 
@@ -276,7 +276,7 @@ solpbc.site.brands.thesolstonemarklockupsappiconcolorsand = logo, lockup, biểu
 
 solpbc.site.brands.thispageloadsnothinganyoneelsesserver = trang này không tải bất cứ thứ gì từ máy chủ của bên khác: không phông chữ bên thứ ba, không phân tích dữ liệu sử dụng, không theo dõi, không cookie. mở công cụ cho nhà phát triển để kiểm tra. đó chính là mục đích.
 
-solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = hai kiểu chữ: [1]comfortaa[/1] cho tiêu đề, [2]inter[/2] cho văn bản. cả hai đều là mã nguồn mở và tự vận hành: trang này tải các kiểu chữ đó từ { $dom1 }, không phải từ một CDN phông chữ. không vướng giấy phép phức tạp, không gửi yêu cầu tới bên thứ ba, không gửi dữ liệu về nhà sản xuất khi bạn tải trang.
+solpbc.site.brands.twotypefacescomfortaadisplayintertextbothare = hai kiểu chữ: [1]comfortaa[/1] cho tiêu đề, [2]inter[/2] cho văn bản. cả hai đều là mã nguồn mở và tự lưu trữ: trang này tải các kiểu chữ đó từ { $dom1 }, không phải từ một CDN phông chữ. không vướng giấy phép phức tạp, không gửi yêu cầu tới bên thứ ba, không gửi dữ liệu về nhà sản xuất khi bạn tải trang.
 
 solpbc.site.brands.use = cách dùng
 
