@@ -8,5 +8,10 @@ export const PRIVACY_LOCALES = [
   "id",
   "it",
   "ja",
+  "ko",
+  "my",
+  "pt-BR",
+  "te",
+  "th",
   "zh-Hans"
 ];
