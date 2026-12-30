@@ -15,7 +15,7 @@ import {
 import { negotiateAcceptLanguage } from './i18n/generated/esm/solpbc-org/api.mjs';
 import { PRIVACY_LOCALES } from './i18n/privacy/locales.mjs';
 
-const PACKAGED_LOCALES = ["en-US","de","es-419","fr","hi","id","it","ja","ko","mr","my","pt-BR","te","th","zh-Hans"];
+const PACKAGED_LOCALES = ["en-US","de","es-419","fr","hi","id","it","ja","ko","mr","my","pt-BR","te","th","vi","zh-Hans"];
 const MULTI_LOCALE = PACKAGED_LOCALES.length > 1;
 const PACKAGED_SLUGS = new Set(PACKAGED_LOCALES.map(localeSlug));
 const PRIVACY_LOCALE_SET = new Set(PRIVACY_LOCALES);

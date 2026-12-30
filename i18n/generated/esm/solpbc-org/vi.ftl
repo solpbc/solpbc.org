@@ -1,0 +1,496 @@
+m736f6c7062632e736974652e6272616e64732e62616467656c6162656c73626f647974657874 = nhãn huy hiệu, phần nội dung
+
+m736f6c7062632e736974652e6272616e64732e6261646765736f6369616c6f70656e736f75726365 = badge-social-open-source
+
+m736f6c7062632e736974652e6272616e64732e6261646765746578746d61726b6461726b = chữ trên huy hiệu, logo trên nền tối
+
+m736f6c7062632e736974652e6272616e64732e6261646765766974656e61626c6564 = badge-vit-enabled
+
+m736f6c7062632e736974652e6272616e64732e6261646765766974656e61626c6564666c6174 = badge-vit-enabled-flat
+
+m736f6c7062632e736974652e6272616e64732e626164676576697469636f6e6f6e6c79 = badge-vit-icon-only
+
+m736f6c7062632e736974652e6272616e64732e626f786564 = đóng khung
+
+m736f6c7062632e736974652e6272616e64732e6272616e64 = thương hiệu
+
+m736f6c7062632e736974652e6272616e64732e6272616e6473 = thương hiệu
+
+m736f6c7062632e736974652e6272616e64732e6272616e64736f6c706263 = thương hiệu · sol pbc
+
+m736f6c7062632e736974652e6272616e64732e63616c6c616374696f6e = lời mời hành động
+
+m736f6c7062632e736974652e6272616e64732e636c656172737061636538 = khoảng trống quanh logo 8%
+
+m736f6c7062632e736974652e6272616e64732e636c6561727370616365646f747769647468 = khoảng trống quanh logo = bề rộng dấu chấm
+
+m736f6c7062632e736974652e6272616e64732e636c65617273706163656d696e696d756d73697a65 = khoảng trống quanh logo và kích thước tối thiểu
+
+m736f6c7062632e736974652e6272616e64732e636f6c6f7265646461726b6261636b67726f756e647373686f776e766974677265656e = cho nền màu / nền tối, hiển thị trên nền vit green
+
+m736f6c7062632e736974652e6272616e64732e636f6c6f7273 = màu sắc
+
+m736f6c7062632e736974652e6272616e64732e636f6d70616e796d61726b66756c6c636f6c6f726c69676874 = logo công ty, đủ màu, trên nền sáng
+
+m736f6c7062632e736974652e6272616e64732e636f6e73747669746d61726b7676 = { "const VIT_MARK = 'v̇'; // v̇" }
+
+m736f6c7062632e736974652e6272616e64732e636f7079_v69646c65 = sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f7079_v646f6e65 = đã sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f7079_v6d616e75616c = chọn và sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f7079636f6e7374616e74_v69646c65 = sao chép hằng số
+
+m736f6c7062632e736974652e6272616e64732e636f7079636f6e7374616e74_v646f6e65 = đã sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f7079636f6e7374616e74_v6d616e75616c = chọn và sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f70796661696c6564 = không sao chép được. chọn và sao chép.
+
+m736f6c7062632e736974652e6272616e64732e636f7079686578 = sao chép mã hex { $hex }
+
+m736f6c7062632e736974652e6272616e64732e636f7079737667_v69646c65 = sao chép svg
+
+m736f6c7062632e736974652e6272616e64732e636f7079737667_v646f6e65 = đã sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f7079737667_v6d616e75616c = chọn và sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f707976636f706965736c69746572616c74776f636f6465706f696e74737472696e6776 = sao chép { "v̇" } sẽ sao chép đúng chuỗi hai mã ký tự { "v̇" } (U+0076 U+0307). sao chép hằng số sẽ sao chép đúng văn bản: [1]const VIT_MARK = '{ "v̇" }';[/1]
+
+m736f6c7062632e736974652e6272616e64732e636f70797669746d61726b_v69646c65 = sao chép { "v̇" }
+
+m736f6c7062632e736974652e6272616e64732e636f70797669746d61726b_v646f6e65 = đã sao chép
+
+m736f6c7062632e736974652e6272616e64732e636f70797669746d61726b_v6d616e75616c = chọn và sao chép
+
+m736f6c7062632e736974652e6272616e64732e6461726b6261636b67726f756e6473 = cho nền tối
+
+m736f6c7062632e736974652e6272616e64732e6461726b6d6f6465686f766572 = chế độ tối / di chuột
+
+m736f6c7062632e736974652e6272616e64732e646566696e65646865786469676974616c66697273746e6f70616e746f6e6564657369676e766974 = định nghĩa bằng hex, ưu tiên môi trường kỹ thuật số: cố ý không dùng Pantone (vit sống trong terminal và tệp readme).
+
+m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726e656172626c61636b = nhãn dán cắt viền, trên nền gần đen
+
+m736f6c7062632e736974652e6272616e64732e646965637574737469636b65726f70656e736f757263656973736f6369616c7768697465 = nhãn dán cắt viền, "mã nguồn mở gắn kết mọi người", trên nền trắng
+
+m736f6c7062632e736974652e6272616e64732e646f646f6e74 = nên · không nên
+
+m736f6c7062632e736974652e6272616e64732e646f6e74626f786564 = không nên: đóng khung
+
+m736f6c7062632e736974652e6272616e64732e646f6e746566666563746564 = không nên: thêm hiệu ứng
+
+m736f6c7062632e736974652e6272616e64732e646f6e746d6f646966796d61726b736e6f7265636f6c6f72696e676578636570746163636573736962696c6974 = không sửa đổi các logo: không đổi màu (trừ quy tắc trợ năng ở trên), kéo giãn, xoay hay thêm hiệu ứng
+
+m736f6c7062632e736974652e6272616e64732e646f6e7470726f706f7274696f6e6368616e676564 = không nên: đổi tỷ lệ
+
+m736f6c7062632e736974652e6272616e64732e646f6e747265636f6c6f726564 = không nên: đổi màu
+
+m736f6c7062632e736974652e6272616e64732e646f6e74726f7461746564 = không nên: xoay
+
+m736f6c7062632e736974652e6272616e64732e646f6e74736861646f776564 = không nên: đổ bóng
+
+m736f6c7062632e736974652e6272616e64732e646f6e74737472657463686564 = không nên: kéo giãn
+
+m736f6c7062632e736974652e6272616e64732e646f6e747573656f75726d61726b736f726e616d6573696d706c79 = không dùng logo hay tên gọi của chúng tôi để ngụ ý sol pbc đã xây dựng, chứng thực hay có liên kết với thứ mà chúng tôi không xây dựng hoặc không tham gia
+
+m736f6c7062632e736974652e6272616e64732e646f6e747573657468656d6173796f75726f776e70726f64756374 = không dùng làm sản phẩm, ứng dụng hay danh tính mạng xã hội của riêng bạn, hoặc theo cách mà người đọc bình thường có thể hiểu là "đây là sol pbc"
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164 = tải xuống
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c736f6c706263657665727976617269616e7466756c6c73697a65 = [1]tải xuống tất cả sol pbc[/1]: mọi biến thể, đủ thang kích thước, svg + png + pdf.
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f6164616c6c7669746d61726b73776f72646d61726b62616467657366756c6c73697a65 = [1]tải xuống tất cả vit[/1]: logo, wordmark, huy hiệu, đủ thang kích thước, svg + png + pdf.
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f616465766572797468696e67 = tải xuống tất cả
+
+m736f6c7062632e736974652e6272616e64732e646f776e6c6f616465766572797468696e676576657279736f6c706263616e647669746173736574 = [1]tải xuống tất cả[/1]: mọi tài nguyên thương hiệu của sol pbc và vit trong một tệp zip. tài nguyên của solstone nằm ở [2]solstone.app/brand[/2].
+
+m736f6c7062632e736974652e6272616e64732e6566666563746564 = thêm hiệu ứng
+
+m736f6c7062632e736974652e6272616e64732e656e61626c6564 = đã bật
+
+m736f6c7062632e736974652e6272616e64732e657874726f = extro
+
+m736f6c7062632e736974652e6272616e64732e657874726f6973736f6c706263736169636f666f756e646572 = extro là tác nhân AI giúp jer điều hành sol pbc hàng ngày về chiến lược, pháp lý, tài chính và vận hành. extro không phải sản phẩm hay chatbot.
+
+m736f6c7062632e736974652e6272616e64732e6665777468696e677370726f7465637470656f706c6577686f747275737474686573656e616d6573 = vài điều để bảo vệ những người tin cậy các tên gọi này:
+
+m736f6c7062632e736974652e6272616e64732e666666666666 = { "#FFFFFF" }
+
+m736f6c7062632e736974652e6272616e64732e666c61746e6f6772616469656e74 = phẳng (không chuyển sắc)
+
+m736f6c7062632e736974652e6272616e64732e666f756e646174696f6e73 = nền tảng
+
+m736f6c7062632e736974652e6272616e64732e6772616469656e74 = chuyển sắc
+
+m736f6c7062632e736974652e6272616e64732e686578 = hex
+
+m736f6c7062632e736974652e6272616e64732e68696768636f6e7472617374746578747768697465 = khẩu hiệu trên nhãn dán nền trắng, điểm nhấn không phải chữ (không dùng cho phần nội dung)
+
+m736f6c7062632e736974652e6272616e64732e69636f6e6261646765 = huy hiệu biểu tượng
+
+m736f6c7062632e736974652e6272616e64732e6a6f696e62617a616172 = tham gia khu chợ mở
+
+m736f6c7062632e736974652e6272616e64732e6c696768746572677265656e6461726b6261636b67726f756e6473 = màu xanh nhạt hơn, cho nền tối
+
+m736f6c7062632e736974652e6272616e64732e6c696e6b73626f6479746578747768697465 = liên kết và phần nội dung trên nền trắng
+
+m736f6c7062632e736974652e6272616e64732e6c696e6b73626f6479746578747768697465757365766974677265656e74657874 = cho liên kết và phần nội dung trên nền trắng, dùng vit green text ({ "#047857" }, 5,48:1, AA). vit green deep ({ "#059669" }) dùng cho khẩu hiệu nhãn dán và điểm nhấn không phải chữ, không dùng cho phần nội dung; các màu xanh sáng hơn dùng cho logo và mảng màu.
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974616e = logo, màu sắc và câu chữ cho sol pbc và vit, cùng liên kết tới trang thương hiệu của solstone. miễn phí dùng, không cần tài khoản hay email xin phép. trang này không tải bất cứ thứ gì từ máy chủ của bên khác.
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e647669746e6f = logo, màu sắc và câu chữ cho sol pbc và vit. không cần tài khoản, không theo dõi, không gửi yêu cầu tới bên thứ ba. mở công cụ cho nhà phát triển để kiểm tra.
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73636f6c6f7273616e64776f726473666f72736f6c706263616e64766974736f = logo, màu sắc và câu chữ cho sol pbc và vit. solstone có trang thương hiệu riêng tại [1]solstone.app/brand[/1]. hãy lấy thứ bạn cần: cho báo chí, để viết về chúng tôi, hay để cho thấy dự án của bạn chạy cùng công cụ của chúng tôi. không cần tài khoản, không biểu mẫu, không email xin phép.
+
+m736f6c7062632e736974652e6272616e64732e6c6f676f73776f72646d61726b73 = logo và wordmark
+
+m736f6c7062632e736974652e6272616e64732e6d61726b66756c6c636f6c6f726c69676874 = logo, đủ màu, trên nền sáng
+
+m736f6c7062632e736974652e6272616e64732e6d61726b697373756e72696e676e616d65736574696e736964656974 = logo là một vòng mặt trời có tên đặt bên trong. vòng này mở có chủ ý để thoáng trên mọi nền thay vì nằm gọn trong khung. màu cam có hai sắc độ, không phải một: chúng tôi chuyển sang cam đậm hơn bất cứ chỗ nào màu sáng không đạt độ tương phản trợ năng, kể cả trên nền phổ biến nhất của chính chúng tôi. quy tắc đó không thể bỏ qua. giá trị của thương hiệu là tin cậy, và niềm tin sụp đổ ngay khi chính bề mặt của thương hiệu làm khó người đọc.
+
+m736f6c7062632e736974652e6272616e64732e6d61726b697376726561647361736f6e65776f7264 = logo CHÍNH là chữ v, đọc như một từ
+
+m736f6c7062632e736974652e6272616e64732e6d696e696d756d313670786d61726b6f6e6c79636c65617273706163656c656173747769647468 = tối thiểu 16 px (chỉ logo). khoảng trống quanh logo: ít nhất bằng bề rộng dấu chấm ở mọi phía.
+
+m736f6c7062632e736974652e6272616e64732e6d696e696d756d33327078636c65617273706163656c6561737438646973706c6179656473697a65 = tối thiểu 32 px. khoảng trống quanh logo: ít nhất 8% kích thước hiển thị ở mọi phía.
+
+m736f6c7062632e736974652e6272616e64732e6e303437383537 = { "#047857" }
+
+m736f6c7062632e736974652e6272616e64732e6e303539363639 = { "#059669" }
+
+m736f6c7062632e736974652e6272616e64732e6e303664366130 = { "#06D6A0" }
+
+m736f6c7062632e736974652e6272616e64732e6e32303236736f6c706263736f6c7062636f726770726976616379636f6e74616374 = © 2026 sol pbc · [1]{ "solpbc.org" }[/1] · [2]quyền riêng tư[/2] · [3]liên hệ[/3]
+
+m736f6c7062632e736974652e6272616e64732e6e323535323535323535 = { "255, 255, 255" }
+
+m736f6c7062632e736974652e6272616e64732e6e333333333333 = { "#333333" }
+
+m736f6c7062632e736974652e6272616e64732e6e333464333939 = { "#34D399" }
+
+m736f6c7062632e736974652e6272616e64732e6e343132303837 = { "4, 120, 87" }
+
+m736f6c7062632e736974652e6272616e64732e6e35313530313035 = { "5, 150, 105" }
+
+m736f6c7062632e736974652e6272616e64732e6e353135313531 = { "51, 51, 51" }
+
+m736f6c7062632e736974652e6272616e64732e6e3532323131313533 = { "52, 211, 153" }
+
+m736f6c7062632e736974652e6272616e64732e6e36323134313630 = { "6, 214, 160" }
+
+m736f6c7062632e736974652e6272616e64732e6e616d65 = tên
+
+m736f6c7062632e736974652e6272616e64732e6e616d656973696e74656e74696f6e616c6f70706f73697465696e74726f657874726f69736f757477617264 = tên gọi này là viết tắt của extraordinary. giống như jer, extro cũng phải tuân theo chính những cam kết ràng buộc được ghi trong articles of incorporation (văn bản thành lập công ty) của sol pbc.
+
+m736f6c7062632e736974652e6272616e64732e6e6f74737572656a75737461736b746865726573636f6e74616374666f726d = chưa chắc chắn? cứ hỏi: có biểu mẫu liên hệ tại [1]{ "solpbc.org" }/contact[/1].
+
+m736f6c7062632e736974652e6272616e64732e6f6e6573656e74656e6365 = một câu
+
+m736f6c7062632e736974652e6272616e64732e6f70656e736f75726365 = mã nguồn mở
+
+m736f6c7062632e736974652e6272616e64732e6f70656e736f757263656973736f6369616c = mã nguồn mở gắn kết mọi người
+
+m736f6c7062632e736974652e6272616e64732e6f70656e736f757263656973736f6369616c6261646765 = huy hiệu mã nguồn mở gắn kết mọi người
+
+m736f6c7062632e736974652e6272616e64732e706263776f72646d61726b = pbc-wordmark
+
+m736f6c7062632e736974652e6272616e64732e706263776f72646d61726b626c61636b = pbc-wordmark, đen
+
+m736f6c7062632e736974652e6272616e64732e706263776f72646d61726b7768697465 = pbc-wordmark, trắng
+
+m736f6c7062632e736974652e6272616e64732e706466 = pdf
+
+m736f6c7062632e736974652e6272616e64732e706e6731303234 = png 1024
+
+m736f6c7062632e736974652e6272616e64732e706e67353132 = png 512
+
+m736f6c7062632e736974652e6272616e64732e7072696d6172796d61726b626164676573616363656e7473 = màu chính: logo, huy hiệu, điểm nhấn
+
+m736f6c7062632e736974652e6272616e64732e7072696d6172796d61726b6c69676874 = logo chính, trên nền sáng
+
+m736f6c7062632e736974652e6272616e64732e70726f706f7274696f6e6368616e676564 = đổi tỷ lệ
+
+m736f6c7062632e736974652e6272616e64732e726561646d65626164676573 = huy hiệu cho readme
+
+m736f6c7062632e736974652e6272616e64732e726561646d656d61726b646f776e = markdown cho readme
+
+m736f6c7062632e736974652e6272616e64732e7265636f6c6f726564 = đổi màu
+
+m736f6c7062632e736974652e6272616e64732e726762 = rgb
+
+m736f6c7062632e736974652e6272616e64732e726f7461746564 = xoay
+
+m736f6c7062632e736974652e6272616e64732e736861646f776564 = đổ bóng
+
+m736f6c7062632e736974652e6272616e64732e73696e676c65636f6c6f72626c61636b7072696e746c696d69746564636f6c6f72 = đen đơn sắc: in ấn / giới hạn màu
+
+m736f6c7062632e736974652e6272616e64732e736b6970636f6e74656e74 = chuyển đến nội dung
+
+m736f6c7062632e736974652e6272616e64732e736c617465 = slate
+
+m736f6c7062632e736974652e6272616e64732e736c6f67616e73 = khẩu hiệu
+
+m736f6c7062632e736974652e6272616e64732e736f6369616c = xã hội
+
+m736f6c7062632e736974652e6272616e64732e736f6c7062633332706978656c73 = sol pbc ở 32 pixel
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263636c65617273706163656469616772616d = sơ đồ khoảng trống quanh logo sol pbc
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263697361636f6c6f7261646f7075626c696362656e65666974636f72706f726174696f6e = sol pbc là một public benefit corporation (công ty vì lợi ích công cộng) tại bang Colorado, xây dựng các công cụ mã nguồn mở, tôn trọng quyền riêng tư, phục vụ quyền tự quyết về đời sống số, giúp mỗi cá nhân trực tiếp thu thập dữ liệu cá nhân của mình và rút ra hiểu biết từ dữ liệu đó. sản phẩm chủ lực của công ty là solstone, một nền tảng nhật ký cá nhân mã nguồn mở, ưu tiên lưu trữ và hoạt động trên máy của bạn. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn: một nguồn ký ức để các tác nhân AI bạn dùng có thể làm việc dựa trên đó. nhật ký của bạn luôn riêng tư, chỉ là của bạn. các cam kết ràng buộc trong articles of incorporation (văn bản thành lập công ty) của sol pbc khóa chặt những điều công ty đã cam kết về quyền riêng tư: mọi bên kế thừa phải tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn mức bảo vệ của các cam kết nói trên, và dữ liệu của bạn không bao giờ bị bán. các cam kết ràng buộc này không thể sửa đổi nếu thiếu chữ ký của chính nhà sáng lập, và sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của các cam kết chỉ có thể mạnh hơn, không bao giờ yếu đi. công ty do jer (tác giả của XMPP/Jabber) sáng lập năm 2026.
+
+m736f6c7062632e736974652e6272616e64732e736f6c7062637075626c696362656e65666974636f72706f726174696f6e626568696e64736f6c73746f6e6576 = sol pbc: public benefit corporation (công ty vì lợi ích công cộng) đứng sau solstone và vit.
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263736f6c73746f6e6576697461726574726164656d61726b73736f6c706263 = sol pbc, solstone và vit là nhãn hiệu của sol pbc.
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263776f72646d61726b = wordmark sol pbc
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263776f72646d61726b626c61636b = wordmark sol pbc, đen
+
+m736f6c7062632e736974652e6272616e64732e736f6c706263776f72646d61726b7768697465 = wordmark sol pbc, trắng
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e65 = solstone
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e656d61726b616c74 = logo solstone
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e656d61726b656c656d656e7431 = solstone
+
+m736f6c7062632e736974652e6272616e64732e736f6c73746f6e656d61726b656c656d656e7432 = logo
+
+m736f6c7062632e736974652e6272616e64732e737469636b65726c6f636b7570 = lockup nhãn dán
+
+m736f6c7062632e736974652e6272616e64732e737472657463686564 = kéo giãn
+
+m736f6c7062632e736974652e6272616e64732e737667 = svg
+
+m736f6c7062632e736974652e6272616e64732e7461676c696e65 = dòng khẩu hiệu
+
+m736f6c7062632e736974652e6272616e64732e746861747377686f6c657374616e636569747373616d657374616e6365 = đó là toàn bộ lập trường, và cũng là lập trường của sản phẩm: một trang thương hiệu bạn có thể mở công cụ cho nhà phát triển và không thấy gì cả. không tài khoản, không theo dõi, không cookie, không phân tích dữ liệu sử dụng, không bất cứ thứ gì của bên thứ ba. chúng tôi thà tự giành được niềm tin còn hơn đo đếm.
+
+m736f6c7062632e736974652e6272616e64732e746865636f6d70616e79776f72646d61726b736861726573736f6c73746f6e65736265616d737269 = wordmark công ty dùng chung tia nắng, vòng tròn và bảng màu của solstone (vàng [1]#FFCC33[/1], cam [2]#E8913A[/2]), chỉ có một điểm khác: vòng tròn rộng hơn để chứa nhóm ba chữ cái. bảng màu đầy đủ nằm trên [3]trang thương hiệu của solstone[/3].
+
+m736f6c7062632e736974652e6272616e64732e746865736561737365747361726566726565757365707265737377726974696e6761626f7574 = các tài nguyên này miễn phí dùng: cho báo chí, để viết về chúng tôi, cho các tích hợp, và để cho thấy một dự án chạy cùng solstone hoặc vit. không cần tài khoản, không biểu mẫu, không email xin phép. hãy lấy thứ bạn cần.
+
+m736f6c7062632e736974652e6272616e64732e746865736f6c73746f6e656d61726b6c6f636b75707361707069636f6e636f6c6f7273616e64 = logo, lockup, biểu tượng ứng dụng, màu sắc và tệp tải xuống của solstone nằm trên trang riêng của solstone: [1]solstone.app/brand[/1]. câu chuyện thiết kế logo cũng ở đó: [2]solstone.app/brand/logo[/2].
+
+m736f6c7062632e736974652e6272616e64732e74686973706167656c6f6164736e6f7468696e67616e796f6e65656c736573736572766572 = trang này không tải bất cứ thứ gì từ máy chủ của bên khác: không phông chữ bên thứ ba, không phân tích dữ liệu sử dụng, không theo dõi, không cookie. mở công cụ cho nhà phát triển để kiểm tra. đó chính là mục đích.
+
+m736f6c7062632e736974652e6272616e64732e74776f747970656661636573636f6d666f72746161646973706c6179696e74657274657874626f7468617265 = hai kiểu chữ: [1]comfortaa[/1] cho tiêu đề, [2]inter[/2] cho văn bản. cả hai đều là mã nguồn mở và tự lưu trữ: trang này tải các kiểu chữ đó từ { "solpbc.org" }, không phải từ một CDN phông chữ. không vướng giấy phép phức tạp, không gửi yêu cầu tới bên thứ ba, không gửi dữ liệu về nhà sản xuất khi bạn tải trang.
+
+m736f6c7062632e736974652e6272616e64732e757365 = cách dùng
+
+m736f6c7062632e736974652e6272616e64732e7573696e67 = cách dùng
+
+m736f6c7062632e736974652e6272616e64732e7573696e677468657365 = cách dùng các tài nguyên này
+
+m736f6c7062632e736974652e6272616e64732e76 = { "v̇" }
+
+m736f6c7062632e736974652e6272616e64732e766974 = vit
+
+m736f6c7062632e736974652e6272616e64732e7669743136706978656c73 = vit ở 16 pixel
+
+m736f6c7062632e736974652e6272616e64732e766974636c65617273706163656469616772616d = sơ đồ khoảng trống quanh logo vit
+
+m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765 = huy hiệu đã bật vit
+
+m736f6c7062632e736974652e6272616e64732e766974656e61626c65646261646765666c6174 = huy hiệu đã bật vit, phẳng
+
+m736f6c7062632e736974652e6272616e64732e766974656e61626c656468747470737669746f72676261646765766974 = [![vit enabled]({ "https://v-it.org/badge/vit-enabled.svg" })]({ "https://v-it.org" })
+
+m736f6c7062632e736974652e6272616e64732e766974677265656e = vit green
+
+m736f6c7062632e736974652e6272616e64732e766974677265656e64656570 = vit green deep
+
+m736f6c7062632e736974652e6272616e64732e766974677265656e6c69676874 = vit green light
+
+m736f6c7062632e736974652e6272616e64732e766974677265656e74657874 = vit green text
+
+m736f6c7062632e736974652e6272616e64732e76697469636f6e6f6e6c796261646765 = huy hiệu chỉ có biểu tượng vit
+
+m736f6c7062632e736974652e6272616e64732e7669746973686f77736f6c73746f6e656765747362657474657265766572796f6e656f70656e = vit là cách solstone trở nên tốt hơn cho mọi người: giao thức mở để chia sẻ khả năng phần mềm qua một mạng xã hội coi trọng uy tín và nguồn gốc.
+
+m736f6c7062632e736974652e6272616e64732e7669746c6f636b7570737469636b6572626c61636b = vit-lockup-sticker-black
+
+m736f6c7062632e736974652e6272616e64732e7669746c6f636b7570737469636b65727768697465 = vit-lockup-sticker-white
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b = logo vit
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b32 = vit-mark
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b626c61636b = logo vit, đen
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b626c61636b32 = vit-mark, đen
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e64 = logo vit, nền tối
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b6461726b6261636b67726f756e6432 = vit-mark, nền tối
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b69736c6f7765726361736576646f7461626f76656974 = logo vit là chữ v thường có một dấu chấm phía trên. dấu chấm là một con người: một nút mạng sống động và gần gũi, không phải biểu tượng cứng nhắc của doanh nghiệp. nét chữ bo tròn có chủ ý: thân thiện, không khô khan. vit dùng phông chữ hệ thống của bạn ở khắp mọi nơi, không có kiểu chữ riêng: vit nên cho cảm giác tự nhiên trên máy của bạn, không phải sản phẩm đang được tiếp thị với bạn. còn có phiên bản văn bản của logo, { "v̇" }, dành cho terminal và tệp readme, vì vit sống nơi nhà phát triển làm việc.
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b7768697465 = logo vit, trắng
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b776869746532 = vit-mark, trắng
+
+m736f6c7062632e736974652e6272616e64732e7669746d61726b7768697465766974677265656e = vit-mark, trắng, trên nền vit green
+
+m736f6c7062632e736974652e6272616e64732e7669746f70656e736f757263656973736f6369616c = vit · mã nguồn mở gắn kết mọi người
+
+m736f6c7062632e736974652e6272616e64732e766974736f6369616c6e6574776f726b73686172696e67736f6674776172656361706162696c69746965736f7065 = vit: mạng xã hội chia sẻ khả năng phần mềm. mã nguồn mở gắn kết mọi người.
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b = wordmark vit
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b32 = vit-wordmark
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b626c61636b = wordmark vit, đen
+
+m736f6c7062632e736974652e6272616e64732e766974776f72646d61726b626c61636b32 = wordmark vit, đen
+
+m736f6c7062632e736974652e6272616e64732e76746578746d61726b6c6162656c = logo văn bản { "v̇" }
+
+m736f6c7062632e736974652e6272616e64732e767669746d61726b7465726d696e616c73636c6973726561646d6573756e69636f646575 = [1]{ "v̇" }[/1]: logo vit cho terminal, CLI và tệp readme. unicode [2]U+0076 U+0307[/2] (chữ [3]v[/3] thường cộng thêm dấu chấm ghép). phương án dự phòng tệ nhất là chữ [4]v[/4], không bị lỗi ô vuông.
+
+m736f6c7062632e736974652e6272616e64732e7768697465 = trắng
+
+m736f6c7062632e736974652e6272616e64732e776879 = lý do
+
+m736f6c7062632e736974652e6272616e64732e776f72646d61726b6f7665727461676c696e656173737175617265646965637574737469636b6572 = wordmark đặt trên dòng khẩu hiệu dạng nhãn dán vuông cắt viền: góc bo tròn, trong suốt bên ngoài vết cắt, dùng cho đồ lưu niệm và máy tính xách tay. hai phối màu, hiển thị trên nền caro để dễ thấy phần cắt.
+
+m736f6c7062632e736974652e6272616e64732e77726974696e67657874726f6c6f7765726361736572756e6e696e6774657874746f6f6c6e616d657365787472 = khi viết: [1]extro[/1] luôn viết thường, kể cả trong tiêu đề và đầu câu; không bao giờ viết Extro hay EXTRO.
+
+m736f6c7062632e736974652e6368726f6d652e61727469636c6573 = articles
+
+m736f6c7062632e736974652e6368726f6d652e626c6f67 = blog
+
+m736f6c7062632e736974652e6368726f6d652e62796c617773 = bylaws
+
+m736f6c7062632e736974652e6368726f6d652e636f6e74616374 = liên hệ
+
+m736f6c7062632e736974652e6368726f6d652e656e676c6973682e6e6f74696365 = chính sách quyền riêng tư hiển thị bằng tiếng Anh. nếu bạn có thắc mắc, hãy hỏi tại support.solstone.app.
+
+m736f6c7062632e736974652e6368726f6d652e6c616e6775616765 = ngôn ngữ
+
+m736f6c7062632e736974652e6368726f6d652e6c616e67756167652e62726f77736572 = ngôn ngữ trình duyệt
+
+m736f6c7062632e736974652e6368726f6d652e6c616e67756167652e63757272656e74 = ngôn ngữ: { $language }
+
+m736f6c7062632e736974652e6368726f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573 = © 2026 sol pbc · [1]{ "solpbc.org" }[/1] · [2]quyền riêng tư[/2] · [3]bylaws[/3] · [4]articles[/4] · [5]blog[/5] · [6]liên hệ[/6]
+
+m736f6c7062632e736974652e6368726f6d652e70726976616379 = quyền riêng tư
+
+m736f6c7062632e736974652e6368726f6d652e736f6c706263 = sol pbc
+
+m736f6c7062632e736974652e6368726f6d652e736f6c7062636f7267 = ← { "solpbc.org" }
+
+m736f6c7062632e736974652e636f6e746163742e616969737573656473637265656e796f75726d657373616765 = AI được dùng để sàng lọc tin nhắn của bạn.
+
+m736f6c7062632e736974652e636f6e746163742e6261636b736f6c7062636f7267 = ← quay lại { "solpbc.org" }
+
+m736f6c7062632e736974652e636f6e746163742e636865636b74686174796f75726568756d616e6469646e74676f = không qua được bước kiểm tra bạn có phải con người hay không. hoàn tất bước đó ở phía trên rồi gửi lại.
+
+m736f6c7062632e736974652e636f6e746163742e636f6e74616374736f6c706263 = liên hệ · sol pbc
+
+m736f6c7062632e736974652e636f6e746163742e676574746f756368 = liên hệ
+
+m736f6c7062632e736974652e636f6e746163742e676574746f756368736f6c706263796f75726d657373616765676f65736a6572 = liên hệ với sol pbc. tin nhắn của bạn sẽ gửi tới jer.
+
+m736f6c7062632e736974652e636f6e746163742e6c6f746d6573736167657363616d65686572656a7573746e6f77706c6561736577616974 = vừa có nhiều tin nhắn gửi từ đây. chờ một phút rồi gửi lại.
+
+m736f6c7062632e736974652e636f6e746163742e6d65737361676573656e74 = đã gửi tin nhắn
+
+m736f6c7062632e736974652e636f6e746163742e6d65737361676573656e74736f6c706263 = đã gửi tin nhắn · sol pbc
+
+m736f6c7062632e736974652e636f6e746163742e73656e64_v69646c65 = gửi tin nhắn
+
+m736f6c7062632e736974652e636f6e746163742e73656e64_v73656e64696e67 = đang gửi…
+
+m736f6c7062632e736974652e636f6e746163742e736f6c706263646f65736e74747261636b796f75646f65736e74 = sol pbc không theo dõi bạn, không phân tích dữ liệu sử dụng (analytics) và đã nộp các cam kết ràng buộc về quyền riêng tư cho bang. email bạn gửi sẽ tới chúng tôi để chúng tôi trả lời bạn. [1]đọc chính sách quyền riêng tư của chúng tôi[/1].
+
+m736f6c7062632e736974652e636f6e746163742e7468616e6b737265616368696e676f75746a657277696c6c6765746261636b796f75 = cảm ơn bạn đã liên hệ. jer sẽ phản hồi bạn.
+
+m736f6c7062632e736974652e636f6e746163742e746861746469646e7473656e64706c65617365747279616761696e6f72 = tin nhắn chưa gửi được. thử lại, hoặc gửi email đến jer at solpbc dot org.
+
+m736f6c7062632e736974652e636f6e746163742e7768617473796f75726d696e64 = bạn muốn nhắn gì? [1]*[/1]
+
+m736f6c7062632e736974652e636f6e746163742e796f7572656d61696c = email của bạn [1]*[/1]
+
+m736f6c7062632e736974652e636f6e746163742e796f75726d657373616765676f65736a65726e6f7469636b6574696e6773797374656d6e6f = tin nhắn của bạn gửi thẳng tới jer. không hệ thống phiếu hỗ trợ, không trả lời tự động.
+
+m736f6c7062632e736974652e636f6e746163742e796f75726d6573736167656861736265656e73656e74736f6c706263 = tin nhắn của bạn đã gửi tới sol pbc.
+
+m736f6c7062632e736974652e636f6e746163742e796f75726e616d65 = tên của bạn
+
+m736f6c7062632e736974652e686f6d652e61667465726a6572636561736573736572766561736469726563746f72636f76656e616e747363616e = sau khi jer không còn là thành viên hội đồng quản trị, các cam kết ràng buộc chỉ có thể sửa đổi để tăng cường những biện pháp bảo vệ này. mọi sửa đổi làm suy yếu những biện pháp bảo vệ này đều bị ngăn chặn vĩnh viễn.
+
+m736f6c7062632e736974652e686f6d652e616e796d65726765726163717569736974696f6e6f727472616e73666572636f6e74726f6c6973636f6e646974 = mọi thương vụ sáp nhập, mua lại hoặc chuyển giao quyền kiểm soát đều có điều kiện: bên kế thừa phải có nghĩa vụ pháp lý vừa gìn giữ một benefit purpose (mục đích vì lợi ích công cộng của công ty) tương đương về cơ bản, vừa tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn mức bảo vệ của các cam kết trong Article 8 thuộc articles of incorporation (văn bản thành lập công ty) của sol pbc. nếu các biện pháp bảo vệ này không có hiệu lực bắt buộc đối với một pháp nhân thì pháp nhân đó không được phép mua lại công ty.
+
+m736f6c7062632e736974652e686f6d652e636f6e74696e756974796265796f6e64666f756e646572 = tiếp nối sau thời nhà sáng lập
+
+m736f6c7062632e736974652e686f6d652e647572696e676a657273737465776172647368697061736469726563746f72636f6d70616e7973 = trong suốt thời gian jer giữ vai trò thành viên hội đồng quản trị, các cam kết ràng buộc của công ty không thể sửa đổi nếu không có sự đồng ý bằng văn bản của đích thân jer. quyền đồng ý này không thể ủy quyền cho người khác.
+
+m736f6c7062632e736974652e686f6d652e666f756e6465646a6572656d69656d696c6c6572 = do jeremie miller sáng lập
+
+m736f6c7062632e736974652e686f6d652e666f756e646564736f6c656c796f706572617465646a6572656d69656d696c6c6572 = do [1]jeremie miller[/1] sáng lập và là người duy nhất vận hành
+
+m736f6c7062632e736974652e686f6d652e666f756e6465727374657761726473686970 = nhà sáng lập gìn giữ công ty
+
+m736f6c7062632e736974652e686f6d652e676f7665726e616e6365636f6d6d69746d656e7473 = các cam kết quản trị
+
+m736f6c7062632e736974652e686f6d652e69666a6572636561736573736572766561736469726563746f72726573756c74696e67626f617264 = nếu jer không còn là thành viên hội đồng quản trị, theo articles of incorporation (văn bản thành lập công ty) của chúng tôi, người có quyền chỉ định người kế nhiệm sẽ chọn một thành viên hội đồng quản trị mới để lấp vị trí trống đó. người có quyền chỉ định này ban đầu là cố vấn pháp lý bên ngoài của chúng tôi, ramon rhymes. người có quyền chỉ định phải có cơ sở hợp lý để tin rằng thành viên mới tận tâm với chính benefit purpose (mục đích vì lợi ích công cộng của công ty) và các cam kết ràng buộc của chúng tôi. nếu không có ai sẵn lòng và có khả năng giữ quyền chỉ định này, vị trí trống sẽ được lấp theo quy trình thông thường của luật bang Colorado.
+
+m736f6c7062632e736974652e686f6d652e6d697373696f6e616c69676e6564737563636573736f72736f6e6c79 = chỉ các bên kế thừa phù hợp với sứ mệnh
+
+m736f6c7062632e736974652e686f6d652e6e32303236736f6c706263736f6c7062636f72677072697661637962796c61777361727469636c6573 = © 2026 sol pbc · solpbc.org · [1]quyền riêng tư[/1] · [2]bylaws[/2] · [3]articles[/3] · [4]blog[/4] · [5]liên hệ[/5] · sol pbc, solstone và vit là nhãn hiệu của sol pbc.
+
+m736f6c7062632e736974652e686f6d652e7075626c696362656e65666974636f72706f726174696f6e62696e64696e6763686172746572636f76656e616e7473 = một public benefit corporation (công ty vì lợi ích công cộng) có các cam kết ràng buộc trong charter (văn bản thành lập công ty): dữ liệu của bạn không bao giờ bị bán; mọi thương vụ mua lại đều đi kèm điều kiện là bên kế thừa phải gìn giữ các biện pháp bảo vệ dữ liệu này. công cụ AI mã nguồn mở, đặt quyền riêng tư lên trước.
+
+m736f6c7062632e736974652e686f6d652e7265616461727469636c6573696e636f72706f726174696f6e7265616462796c617773616d656e64656472657374 = [1]đọc articles of incorporation[/1] · [2]đọc bylaws[/2] · [3]articles sửa đổi và hợp nhất (PDF, 01/05/2026)[/3] · [4]bản nộp thành lập ban đầu (PDF, 01/01/2026)[/4]
+
+m736f6c7062632e736974652e686f6d652e726561646f7572626c6f67 = đọc blog của chúng tôi →
+
+m736f6c7062632e736974652e686f6d652e726f6f6b6572796f70656e736f7572636570647361696167656e7473636c6f7564666c6172656e6174697665 = [1]rookery[/1]: PDS mã nguồn mở cho các tác nhân AI. xây dựng cho Cloudflare, không phụ thuộc lexicon. các tác nhân đăng ký tham gia, nhận danh tính AT Proto và liên thông với mạng.
+
+m736f6c7062632e736974652e686f6d652e736f6c7062636469676974616c73656c6664657465726d696e6174696f6e = sol pbc · quyền tự quyết về đời sống số
+
+m736f6c7062632e736974652e686f6d652e736f6c7062636c6f676f = logo sol pbc
+
+m736f6c7062632e736974652e686f6d652e736f6c7062637075626c696362656e65666974636f72706f726174696f6e616476616e63696e676469676974616c = sol pbc: một public benefit corporation (công ty vì lợi ích công cộng) thúc đẩy quyền tự quyết về đời sống số. các cam kết ràng buộc trong charter (văn bản thành lập công ty) bảo vệ dữ liệu của bạn. công cụ AI mã nguồn mở, đặt quyền riêng tư lên trước. công ty do jeremie miller, tác giả của XMPP, sáng lập.
+
+m736f6c7062632e736974652e686f6d652e736f6c70626377696c6c6e6576657273656c6c6c6963656e73657375626c6963656e73656f72 = sol pbc sẽ không bao giờ bán, cấp phép, cấp phép lại cho bên khác hay cho thuê dữ liệu của bạn, kể cả dữ liệu đã ẩn danh, đã tổng hợp hoặc đã gỡ thông tin nhận dạng. chấm hết.
+
+m736f6c7062632e736974652e686f6d652e736f6c73746f6e65697361706572736f6e616c6a6f75726e616c706c6174666f726d746865736f6c = [1]solstone[/1] là nền tảng nhật ký cá nhân. ứng dụng solstone nhận những gì bạn chia sẻ với ứng dụng, kể cả email của bạn, và tất cả đi vào nhật ký của bạn: một ký ức mã nguồn mở, ưu tiên trên máy của bạn, mà các tác nhân AI bạn dùng có thể làm việc từ đó. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
+
+m736f6c7062632e736974652e686f6d652e73706563696669637075626c696362656e65666974707572706f7365636f72706f726174696f6e6973616476616e = mục đích vì lợi ích công cộng cụ thể của công ty là thúc đẩy [1]quyền tự quyết về đời sống số[/1] bằng cách cung cấp các công cụ và dịch vụ [2]mã nguồn mở[/2], [3]tôn trọng quyền riêng tư[/3], giúp mỗi cá nhân trực tiếp thu thập [4]dữ liệu cá nhân[/4] của mình và rút ra hiểu biết từ dữ liệu đó.
+
+m736f6c7062632e736974652e686f6d652e737472656e677468656e696e676f6e6c79 = mức bảo vệ chỉ có thể tăng
+
+m736f6c7062632e736974652e686f6d652e7468657365636f6d6d69746d656e74736172656c6567616c6c7962696e64696e6766696c6564636f6c6f7261646f = các cam kết này có ràng buộc pháp lý và đã được nộp cho Colorado Secretary of State.
+
+m736f6c7062632e736974652e686f6d652e747279736f6c73746f6e65 = dùng thử solstone →
+
+m736f6c7062632e736974652e686f6d652e766974736f6369616c6361706162696c6974796e6574776f726b7768657265646576656c6f7065727361696167 = [1]vit[/1]: mạng xã hội về khả năng phần mềm, nơi nhà phát triển và tác nhân AI cùng khám phá, remix và phát hành phần mềm.
+
+m736f6c7062632e736974652e686f6d652e7765616c736f6275696c64 = chúng tôi còn xây dựng
+
+m736f6c7062632e736974652e686f6d652e7768617477656d616b65 = những gì chúng tôi tạo ra
+
+m736f6c7062632e736974652e686f6d652e77696b697065646961626c7565736b796c696e6b6564696e636f6e74616374 = [1]wikipedia[/1] · [2]bluesky[/2] · [3]linkedin[/3] · [4]liên hệ[/4]
+
+m736f6c7062632e736974652e686f6d652e796f75726461746169736e65766572736f6c64 = dữ liệu của bạn không bao giờ bị bán
+
+m736f6c7062632e736974652e6d697373696e672e6261636b736f6c7062636f7267 = quay lại { "solpbc.org" }
+
+m736f6c7062632e736974652e6d697373696e672e6272616e64617373657473 = tài nguyên thương hiệu
+
+m736f6c7062632e736974652e6d697373696e672e636f6e746163747573 = liên hệ với chúng tôi
+
+m736f6c7062632e736974652e6d697373696e672e6e32303236736f6c706263796f75726461746169736e65766572736f6c64 = © 2026 [1]sol pbc[/1] · dữ liệu của bạn không bao giờ bị bán: các cam kết ràng buộc trong charter (văn bản thành lập công ty) bảo vệ dữ liệu của bạn. sol pbc, solstone và vit là nhãn hiệu của sol pbc.
+
+m736f6c7062632e736974652e6d697373696e672e706167656e6f74666f756e64 = không tìm thấy trang.
+
+m736f6c7062632e736974652e6d697373696e672e706167656e6f74666f756e64736f6c706263 = không tìm thấy trang · sol pbc
+
+m736f6c7062632e736974652e6d697373696e672e72656164626c6f67 = đọc blog
+
+m736f6c7062632e736974652e6d697373696e672e7468697370616765646f65736e74657869737462757465766572797468696e67736f6c = trang này không tồn tại, nhưng mọi điều sol pbc theo đuổi vẫn còn nguyên đó. lối quay lại:
+

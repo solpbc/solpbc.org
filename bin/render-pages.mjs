@@ -160,6 +160,7 @@ const PICKER_LOCALE_ORDER = [
   'fr',
   'it',
   'pt-BR',
+  'vi',
   'mr',
   'hi',
   'te',

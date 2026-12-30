@@ -23,6 +23,7 @@ const LOCALES = {
   "ja": { bundleLocale: "ja", cardinal: "other" },
   "ko": { bundleLocale: "ko", cardinal: "other" },
   "mr": { bundleLocale: "mr-u-nu-latn", cardinal: "en" },
+  "vi": { bundleLocale: "vi", cardinal: "other" },
 };
 
 const CATEGORIES = {

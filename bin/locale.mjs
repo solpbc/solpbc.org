@@ -18,6 +18,7 @@ const AUTONYMS = {
   'pt-BR': 'português (Brasil)',
   te: 'తెలుగు',
   th: 'ไทย',
+  vi: 'Tiếng Việt',
   'zh-Hans': '中文（简体）',
 };
 
